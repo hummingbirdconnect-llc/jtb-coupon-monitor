@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-11-28T16:04:44.869366+09:00",
-  "completed_at": "2026-11-28T16:04:48.689867+09:00",
-  "official_fetched_at": "2026-11-28T16:04:48.689873+09:00",
+  "started_at": "2026-11-29T07:23:13.808540+09:00",
+  "completed_at": "2026-11-29T07:23:17.709584+09:00",
+  "official_fetched_at": "2026-11-29T07:23:17.709590+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -110,5 +110,5 @@
   "coupon_count": 43,
   "content_hash": "3a6b14028cc70266713ce917a749b4317c4f5bf317791a23a6ef0ae4c04cc33c",
   "error": "",
-  "freshness_status": "fresh"
+  "freshness_status": "stale"
 }

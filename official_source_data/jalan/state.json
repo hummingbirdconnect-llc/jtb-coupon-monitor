@@ -1,7 +1,7 @@
 {
   "provider_id": "jalan",
-  "observed_hash": "a49037dafa43998a2e86f376e67940e78dea662569edf8157773ad5569df1a61",
-  "last_checked_at": "2026-11-28T16:04:44.868469+09:00",
+  "observed_hash": "9208fd242ba393ed2122879aa1a3b847a6d27a4fb3671a7674e1e43e37089239",
+  "last_checked_at": "2026-11-29T07:23:13.804361+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -101,14 +101,14 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 6830,
-      "content_hash": "c8a8d0a716e5a171deecfbc831fc9015d684527157eb625e618f1c677bce918e"
+      "text_chars": 6868,
+      "content_hash": "1ef81b4e6a9bfec8ac15967ba2c1de3460df9f180afdd3697161a008c055e847"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-11-28T07:21:58.563016+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "9208fd242ba393ed2122879aa1a3b847a6d27a4fb3671a7674e1e43e37089239",
+  "queued_candidate_id": "jalan-9208fd242ba393ed",
+  "queued_at": "2026-11-29T07:23:13.807438+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-11-28T09:09:38.946229+09:00",
   "last_audit_candidate_id": "jalan-a49037dafa43998a",
   "processed_hash": "a49037dafa43998a2e86f376e67940e78dea662569edf8157773ad5569df1a61",
