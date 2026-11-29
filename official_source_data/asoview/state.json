@@ -1,7 +1,7 @@
 {
   "provider_id": "asoview",
-  "observed_hash": "08b10f317685ce10d09d10040cae6c292edbd114e472df66fe9fe29a770ef80e",
-  "last_checked_at": "2026-11-29T07:23:21.009163+09:00",
+  "observed_hash": "6135b60ca81e123077c1e189cd9f6e1f546f3f58f5bdd227402f4accd440c46c",
+  "last_checked_at": "2026-11-29T16:03:59.624721+09:00",
   "sources": [
     {
       "url": "https://www.asoview.com/coupon/",
@@ -14,14 +14,14 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 1106,
-      "content_hash": "4194b39a37196bd48c4059835a08a7a57cbdb5aae7429a64121d6f59412ac7be"
+      "text_chars": 1270,
+      "content_hash": "a43b3e823e2a5feecd86913643b9a9e9f7ca93bcb5c7ff5069f4d03e4a4befd3"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-11-29T07:23:21.010033+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "6135b60ca81e123077c1e189cd9f6e1f546f3f58f5bdd227402f4accd440c46c",
+  "queued_candidate_id": "asoview-6135b60ca81e1230",
+  "queued_at": "2026-11-29T16:03:59.625452+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-11-29T09:09:59.581338+09:00",
   "last_audit_candidate_id": "asoview-08b10f317685ce10",
   "processed_hash": "08b10f317685ce10d09d10040cae6c292edbd114e472df66fe9fe29a770ef80e",
