@@ -1,10 +1,41 @@
 {
-  "last_updated": "2026-11-30T15:50:57.204976+09:00",
+  "last_updated": "2026-12-01T07:05:56.461915+09:00",
   "ids": {
     "51613be99557": {
       "category": "海外航空券・AirZ（海外航空券＋ホテル）",
       "title": "【BLACK FRIDAY】オンライン予約限定！1グループ2,000円引き",
       "discount": "2,000円引き",
+      "region_codes": [
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
+      ],
+      "region_labels": [
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
+      ]
+    },
+    "8064ec7f7034": {
+      "category": "添乗員同行スイスツアー",
+      "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スイスツアーお1人様10,000円引き",
+      "discount": "10,000円引き",
       "region_codes": [
         "kanto",
         "hokkaido",
