@@ -2,9 +2,9 @@
   "provider_id": "tobu_top_tours",
   "provider_label": "東武トップツアーズ",
   "check_type": "official_page_candidate",
-  "started_at": "2026-11-30T16:03:48.834435+09:00",
-  "completed_at": "2026-11-30T16:03:52.533406+09:00",
-  "official_fetched_at": "2026-11-30T16:03:52.533412+09:00",
+  "started_at": "2026-12-01T07:21:47.548683+09:00",
+  "completed_at": "2026-12-01T07:21:51.450487+09:00",
+  "official_fetched_at": "2026-12-01T07:21:51.450494+09:00",
   "source_results": [
     {
       "url": "https://tobutoptours.jp/members_new/coupon/",
@@ -32,7 +32,7 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 2208,
-      "content_hash": "858a0c941532dc7e6fc548841e6aae6cf93d33c3c30a529737d67672db7faf27"
+      "content_hash": "466ee832e190c0fac89ef8db1307dcbb8a3acec517a90487b998a46bcfb09d4d"
     }
   ],
   "failed_source_count": 0,
@@ -49,12 +49,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "f3ea8381ac34eb9463e0eb2fbc041cd918738a14fda7051715bef3c9beec4a52",
+  "content_hash": "01c8598494fb273b108d84ab2e57fc84e3d027a3c89920b40acd19f736bce6a2",
   "data_date": "2026-11-30",
   "latest_file": "coupons_2026-11-30.json",
   "coupon_count": 9,
-  "audit_candidate_id": "tobu_top_tours-f3ea8381ac34eb94",
-  "audit_candidate_path": "codex_audit_queue/tobu_top_tours/tobu_top_tours-f3ea8381ac34eb94.json",
+  "audit_candidate_id": "tobu_top_tours-01c8598494fb273b",
+  "audit_candidate_path": "codex_audit_queue/tobu_top_tours/tobu_top_tours-01c8598494fb273b.json",
   "error": "",
   "freshness_status": "fresh"
 }
