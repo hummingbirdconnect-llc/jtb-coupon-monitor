@@ -32,15 +32,15 @@
       "content_hash": "5dbc29a8d2741ee8c7a94810b6d7ae806083a5b1d11443b5c012449f1eb962cd"
     }
   ],
-  "queued_hash": "45f8c0443de813df0b01cba10d035105c21def2d08ab8af62b5409f1fa996a46",
-  "queued_candidate_id": "tobu_top_tours-45f8c0443de813df",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2026-11-30T07:21:59.578620+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2026-11-28T09:09:38.947879+09:00",
-  "last_audit_candidate_id": "tobu_top_tours-3d1a94fd58d369ae",
-  "processed_hash": "3d1a94fd58d369aee6aa100bdcb17dce3b589943f74468a202b064cc6b01dac1",
-  "last_processed_at": "2026-11-28T09:09:38.947879+09:00",
-  "last_changed_at": "2026-11-28T09:09:38.947879+09:00",
-  "latest_file": "coupons_2026-11-28.json",
-  "semantic_hash": "0674ae2635d8a33d4c40ef8ded7b1f6c99fc23b2c1e5d4de3daf3586fe13e029"
+  "last_audit_status": "processed",
+  "last_audited_at": "2026-11-30T09:10:21.829528+09:00",
+  "last_audit_candidate_id": "tobu_top_tours-45f8c0443de813df",
+  "processed_hash": "45f8c0443de813df0b01cba10d035105c21def2d08ab8af62b5409f1fa996a46",
+  "last_processed_at": "2026-11-30T09:10:21.829528+09:00",
+  "last_changed_at": "2026-11-30T09:10:21.829528+09:00",
+  "latest_file": "coupons_2026-11-30.json",
+  "semantic_hash": "b2ae7392c8b8166992c2cba713b661bd27466c465e4db8a87d674d50e28ee291"
 }

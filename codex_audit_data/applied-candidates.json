@@ -930,6 +930,27 @@
       "recommendation": "draft",
       "applied_at": "2026-11-29T09:09:59.584207+09:00",
       "result_path": "codex_audit_results/jalan/jalan-9208fd242ba393ed.json"
+    },
+    "asoview-ad51616b3bef54ad": {
+      "provider_id": "asoview",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-11-30T09:10:21.825373+09:00",
+      "result_path": "codex_audit_results/asoview/asoview-ad51616b3bef54ad.json"
+    },
+    "jalan-66f39a86623802d4": {
+      "provider_id": "jalan",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-11-30T09:10:21.828492+09:00",
+      "result_path": "codex_audit_results/jalan/jalan-66f39a86623802d4.json"
+    },
+    "tobu_top_tours-45f8c0443de813df": {
+      "provider_id": "tobu_top_tours",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-11-30T09:10:21.829858+09:00",
+      "result_path": "codex_audit_results/tobu_top_tours/tobu_top_tours-45f8c0443de813df.json"
     }
   }
 }

@@ -18,15 +18,15 @@
       "content_hash": "5e85ce016be3073b693b8fb45ab3df06564b82ae3ee5f985eddd67ef94c86671"
     }
   ],
-  "queued_hash": "ad51616b3bef54ad9ff7104247d77f8e2fe36d60ba47a8724471b3b116003791",
-  "queued_candidate_id": "asoview-ad51616b3bef54ad",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2026-11-30T07:21:56.163803+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2026-11-29T09:09:59.581338+09:00",
-  "last_audit_candidate_id": "asoview-08b10f317685ce10",
-  "processed_hash": "08b10f317685ce10d09d10040cae6c292edbd114e472df66fe9fe29a770ef80e",
-  "last_processed_at": "2026-11-29T09:09:59.581338+09:00",
-  "last_changed_at": "2026-11-29T09:09:59.581338+09:00",
-  "latest_file": "coupons_2026-11-29.json",
-  "semantic_hash": "b79bebddda812c4f06a459595d2ae46907bf0d097071b5fc4ffa9100c33fa9f1"
+  "last_audit_status": "processed",
+  "last_audited_at": "2026-11-30T09:10:21.824811+09:00",
+  "last_audit_candidate_id": "asoview-ad51616b3bef54ad",
+  "processed_hash": "ad51616b3bef54ad9ff7104247d77f8e2fe36d60ba47a8724471b3b116003791",
+  "last_processed_at": "2026-11-30T09:10:21.824811+09:00",
+  "last_changed_at": "2026-11-30T09:10:21.824811+09:00",
+  "latest_file": "coupons_2026-11-30.json",
+  "semantic_hash": "4d2e91caa89876235dd91c90ba08daf3c68f459e5979dcd35aafd6358e659c27"
 }
