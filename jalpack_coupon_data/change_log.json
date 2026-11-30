@@ -1,29 +1,5 @@
 [
   {
-    "date": "2026-08-21",
-    "type": "ステータス変更 配布終了→配布中",
-    "id": "jalpack-domestic-timesale",
-    "category": "公式クーポン",
-    "title": "期間限定タイムセールクーポン（国内）",
-    "discount": "最大30,000円割引"
-  },
-  {
-    "date": "2026-08-22",
-    "type": "消失",
-    "id": "jalpack-domestic-birthday",
-    "category": "公式クーポン",
-    "title": "バースデークーポン（国内）",
-    "discount": "15,000円割引 / 8,000円割引"
-  },
-  {
-    "date": "2026-08-23",
-    "type": "新規",
-    "id": "jalpack-domestic-birthday",
-    "category": "公式クーポン",
-    "title": "バースデークーポン（国内）",
-    "discount": "15,000円割引 / 8,000円割引"
-  },
-  {
     "date": "2026-09-11",
     "type": "ステータス変更 配布中→配布終了",
     "id": "jalpack-domestic-timesale",
@@ -70,5 +46,13 @@
     "category": "公式クーポン",
     "title": "期間限定タイムセールクーポン（国内）",
     "discount": "最大50,000円 / 3,000円 / 100円 / 1,500円"
+  },
+  {
+    "date": "2026-11-30",
+    "type": "ステータス変更 配布終了→配布中",
+    "id": "jalpack-overseas-timesale",
+    "category": "公式クーポン",
+    "title": "海外タイムセールクーポン",
+    "discount": "5,000円/10,000円/20,000円/40,000円割引"
   }
 ]

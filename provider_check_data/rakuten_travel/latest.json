@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-11-30T07:21:47.709248+09:00",
-  "completed_at": "2026-11-30T07:21:53.244798+09:00",
-  "official_fetched_at": "2026-11-30T07:21:53.244801+09:00",
+  "started_at": "2026-11-30T16:03:43.666682+09:00",
+  "completed_at": "2026-11-30T16:03:46.182330+09:00",
+  "official_fetched_at": "2026-11-30T16:03:46.182336+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -73,8 +73,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 3819,
-      "content_hash": "f3cfa9f74e2bef1b4cf88a23711dcb5c4a75f94fd442e73fbf24163b6d01b6e5"
+      "text_chars": 2451,
+      "content_hash": "e8e86911db85983a846f1a2f44cd515e462b8dd14576bd25bb049e8b16defebc"
     },
     {
       "url": "https://travel.rakuten.co.jp/camp/rakutencard/coupon/",
@@ -101,14 +101,16 @@
   "count_scope_label": "クーポン",
   "count_scope_detail": "",
   "ai_used": false,
-  "codex_audit_required": false,
+  "codex_audit_required": true,
   "wp_review_eligible": false,
-  "status": "unchanged",
-  "change_kind": "unchanged",
+  "status": "audit_pending",
+  "change_kind": "update",
+  "content_hash": "3a16925ba6076df54abdebab3031d7a5b611169ed49dc54e0f303df409e7b876",
   "data_date": "2026-11-27",
   "latest_file": "coupons_2026-11-27.json",
   "coupon_count": 43,
-  "content_hash": "3a6b14028cc70266713ce917a749b4317c4f5bf317791a23a6ef0ae4c04cc33c",
+  "audit_candidate_id": "rakuten_travel-3a16925ba6076df5",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-3a16925ba6076df5.json",
   "error": "",
   "freshness_status": "stale"
 }

@@ -15,7 +15,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611jtbcpnew/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 1224,
+    "stock_remaining": 1148,
     "stock_total": 3570,
     "stock_tiers": [
       {
@@ -35,7 +35,7 @@
         "discount_amount": 1000,
         "minimum_charge": 20000,
         "coupon_count": 3300,
-        "stock_count": 1224,
+        "stock_count": 1148,
         "sold_out": false,
         "reserve_from": "2026-11-17T00:00:00+09:00",
         "reserve_to": "2026-12-02T00:00:00+09:00",
@@ -119,19 +119,19 @@
     "booking_period": "2026/11/17(火) ～ 2026/12/1(火)",
     "stay_period": "2026/11/18(水) ～ 2027/3/31(水)",
     "store_available": true,
-    "stock_status": "配布中",
+    "stock_status": "配布終了",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611black/page.asp",
-    "stock_end_reason": "",
-    "stock_remaining": 257,
-    "stock_total": 11450,
+    "stock_end_reason": "品切れ",
+    "stock_remaining": 0,
+    "stock_total": 11400,
     "stock_tiers": [
       {
         "password": "h312",
         "discount_amount": 5000,
         "minimum_charge": 100000,
-        "coupon_count": 7100,
-        "stock_count": 178,
-        "sold_out": false,
+        "coupon_count": 7040,
+        "stock_count": 0,
+        "sold_out": true,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2026-12-02T00:00:00+09:00",
         "closed_by_period": false,
@@ -142,8 +142,8 @@
         "discount_amount": 10000,
         "minimum_charge": 150000,
         "coupon_count": 3800,
-        "stock_count": 79,
-        "sold_out": false,
+        "stock_count": 0,
+        "sold_out": true,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2026-12-02T00:00:00+09:00",
         "closed_by_period": false,
@@ -153,7 +153,7 @@
         "password": "h314",
         "discount_amount": 30000,
         "minimum_charge": 400000,
-        "coupon_count": 550,
+        "coupon_count": 560,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-11-17T10:00:00+09:00",
@@ -236,7 +236,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611black2/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 676,
+    "stock_remaining": 574,
     "stock_total": 5000,
     "stock_tiers": [
       {
@@ -244,7 +244,7 @@
         "discount_amount": 1000,
         "minimum_charge": 8000,
         "coupon_count": 5000,
-        "stock_count": 676,
+        "stock_count": 574,
         "sold_out": false,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2026-12-02T00:00:00+09:00",
@@ -323,7 +323,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611mdscp/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 8848,
+    "stock_remaining": 8530,
     "stock_total": 15000,
     "stock_tiers": [
       {
@@ -331,7 +331,7 @@
         "discount_amount": 5000,
         "minimum_charge": 100000,
         "coupon_count": 5000,
-        "stock_count": 3523,
+        "stock_count": 3461,
         "sold_out": false,
         "reserve_from": "2026-11-11T00:00:00+09:00",
         "reserve_to": "2026-12-17T00:00:00+09:00",
@@ -343,7 +343,7 @@
         "discount_amount": 3000,
         "minimum_charge": 70000,
         "coupon_count": 5000,
-        "stock_count": 3821,
+        "stock_count": 3760,
         "sold_out": false,
         "reserve_from": "2026-11-11T00:00:00+09:00",
         "reserve_to": "2026-12-17T00:00:00+09:00",
@@ -355,7 +355,7 @@
         "discount_amount": 1000,
         "minimum_charge": 30000,
         "coupon_count": 5000,
-        "stock_count": 1504,
+        "stock_count": 1309,
         "sold_out": false,
         "reserve_from": "2026-11-11T00:00:00+09:00",
         "reserve_to": "2026-12-17T00:00:00+09:00",
@@ -415,119 +415,6 @@
     }
   },
   {
-    "id": "2610premiumcp",
-    "category": "国内",
-    "title": "【JTBが厳選した高級旅館・ホテル予約で使える】年末年始・3連休も利用可能な国内ツアークーポン",
-    "discount": "最大5,000円引",
-    "area": "全国",
-    "regions": [
-      "全国"
-    ],
-    "type": "ツアー",
-    "booking_period": "2026/10/5(月) ～ 2026/11/29(日)",
-    "stay_period": "2026/10/6(火) ～ 2027/3/31(水)",
-    "store_available": false,
-    "stock_status": "配布終了",
-    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2610premiumcp/page.asp",
-    "stock_end_reason": "予約受付の終了",
-    "stock_remaining": 0,
-    "stock_total": 4500,
-    "stock_tiers": [
-      {
-        "password": "h093",
-        "discount_amount": 5000,
-        "minimum_charge": 150000,
-        "coupon_count": 2000,
-        "stock_count": 665,
-        "sold_out": false,
-        "reserve_from": "2026-09-25T00:00:00+09:00",
-        "reserve_to": "2026-11-30T00:00:00+09:00",
-        "closed_by_period": true,
-        "not_started": false
-      },
-      {
-        "password": "h094",
-        "discount_amount": 3000,
-        "minimum_charge": 100000,
-        "coupon_count": 1500,
-        "stock_count": 587,
-        "sold_out": false,
-        "reserve_from": "2026-09-25T00:00:00+09:00",
-        "reserve_to": "2026-11-30T00:00:00+09:00",
-        "closed_by_period": true,
-        "not_started": false
-      },
-      {
-        "password": "h095",
-        "discount_amount": 2000,
-        "minimum_charge": 70000,
-        "coupon_count": 1000,
-        "stock_count": 364,
-        "sold_out": false,
-        "reserve_from": "2026-09-25T00:00:00+09:00",
-        "reserve_to": "2026-11-30T00:00:00+09:00",
-        "closed_by_period": true,
-        "not_started": false
-      }
-    ],
-    "stock_source": "password_stock_api",
-    "detail_data": {
-      "coupon_codes": [
-        "precp"
-      ],
-      "passwords": [
-        "h093",
-        "h094",
-        "h095"
-      ],
-      "conditions": [],
-      "notes": [
-        "なし 泊数指定なし 先着 300枚 150,000円以上のご利用で 5,000 円引 クーポンコード precp パスワ"
-      ],
-      "booking_regions": "全国の対象施設",
-      "usage_conditions": {
-        "出発対象期間": "2026/10/6(火) ～ 2027/3/31(水)",
-        "適用除外日※1": "なし",
-        "予約対象期間": "2026/10/5(月) ～ 2026/11/29(日)",
-        "予約対象地域": "全国の対象施設",
-        "利用者条件": "JTBトラベルメンバー会員限定",
-        "居住地条件※2": "なし"
-      },
-      "eligible_users": "JTBトラベルメンバー会員限定",
-      "available_plans": [
-        "JR＋宿泊プラン",
-        "飛行機＋宿泊プラン"
-      ],
-      "booking_channels": "",
-      "residence_condition": "なし",
-      "departure_area": "",
-      "target_brand": "",
-      "target_products": "",
-      "discount_rules": [
-        "150,000円以上のご利用で 5,000 円引",
-        "100,000円以上のご利用で 3,000 円引",
-        "70,000円以上のご利用で 2,000 円引"
-      ],
-      "booking_period": "2026/10/5(月) ～ 2026/11/29(日)",
-      "stay_period": "2026/10/6(火) ～ 2027/3/31(水)"
-    },
-    "article_categories": [
-      "国内旅行",
-      "新幹線ツアー"
-    ],
-    "classification_evidence": {
-      "国内旅行": {
-        "field": "category",
-        "text": "国内"
-      },
-      "新幹線ツアー": {
-        "field": "available_plans",
-        "text": "JR＋宿泊プラン",
-        "note": "JR＋宿泊が利用可能。具体的な列車は対象プランで確認"
-      }
-    }
-  },
-  {
     "id": "2609young",
     "category": "国内",
     "title": "【U-29旅応援！】　国内ツアーで使える割引クーポン＜1～3月出発＞",
@@ -543,7 +430,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609young/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 1409,
+    "stock_remaining": 1392,
     "stock_total": 2333,
     "stock_tiers": [
       {
@@ -551,7 +438,7 @@
         "discount_amount": 3000,
         "minimum_charge": 70000,
         "coupon_count": 2333,
-        "stock_count": 1409,
+        "stock_count": 1392,
         "sold_out": false,
         "reserve_from": "2026-09-25T10:00:00+09:00",
         "reserve_to": "2027-01-18T00:00:00+09:00",
@@ -610,113 +497,6 @@
         "field": "available_plans",
         "text": "JR＋宿泊プラン",
         "note": "JR＋宿泊が利用可能。具体的な列車は対象プランで確認"
-      }
-    }
-  },
-  {
-    "id": "2607jalhp",
-    "category": "国内",
-    "title": "＜12～3月出発＞【平日出発限定】往復JAL便利用のツアーで使える割引クーポン",
-    "discount": "最大12,000円引",
-    "area": "全国",
-    "regions": [
-      "全国"
-    ],
-    "type": "ツアー",
-    "booking_period": "2026/7/31(金) ～ 2026/11/30(月)",
-    "stay_period": "2026/12/1(火) ～ 2027/3/31(水)",
-    "store_available": true,
-    "stock_status": "配布終了",
-    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2607jalhp/page.asp",
-    "stock_end_reason": "品切れ",
-    "stock_remaining": 0,
-    "stock_total": 800,
-    "stock_tiers": [
-      {
-        "password": "g896",
-        "discount_amount": 6000,
-        "minimum_charge": 60000,
-        "coupon_count": 500,
-        "stock_count": 0,
-        "sold_out": true,
-        "reserve_from": "2026-07-31T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "g897",
-        "discount_amount": 10000,
-        "minimum_charge": 100000,
-        "coupon_count": 200,
-        "stock_count": 0,
-        "sold_out": true,
-        "reserve_from": "2026-07-31T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "g898",
-        "discount_amount": 12000,
-        "minimum_charge": 150000,
-        "coupon_count": 100,
-        "stock_count": 0,
-        "sold_out": true,
-        "reserve_from": "2026-07-31T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      }
-    ],
-    "stock_source": "password_stock_api",
-    "detail_data": {
-      "coupon_codes": [
-        "jalhp"
-      ],
-      "passwords": [
-        "g896",
-        "g897",
-        "g898"
-      ],
-      "conditions": [],
-      "notes": [
-        "以上 泊数指定なし 先着 500枚 60,000円以上のご利用で 6,000 円引 クーポンコード jalhp パスワー"
-      ],
-      "booking_regions": "全国の対象施設",
-      "usage_conditions": {
-        "出発対象期間": "2026/12/1(火) ～ 2027/3/31(水)",
-        "適用除外日※1": "土曜日、日曜日、12/26～1/3",
-        "予約対象期間": "2026/7/31(金) ～ 2026/11/30(月)",
-        "予約対象地域": "全国の対象施設",
-        "利用者条件": "JTBトラベルメンバー会員限定",
-        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-        "居住地条件※2": "なし"
-      },
-      "eligible_users": "JTBトラベルメンバー会員限定",
-      "available_plans": [
-        "飛行機＋宿泊プラン"
-      ],
-      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-      "residence_condition": "なし",
-      "departure_area": "",
-      "target_brand": "",
-      "target_products": "",
-      "discount_rules": [
-        "60,000円以上のご利用で 6,000 円引",
-        "100,000円以上のご利用で 10,000 円引",
-        "150,000円以上のご利用で 12,000 円引"
-      ],
-      "booking_period": "2026/7/31(金) ～ 2026/11/30(月)",
-      "stay_period": "2026/12/1(火) ～ 2027/3/31(水)"
-    },
-    "article_categories": [
-      "国内旅行"
-    ],
-    "classification_evidence": {
-      "国内旅行": {
-        "field": "category",
-        "text": "国内"
       }
     }
   },
@@ -815,7 +595,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611airhayawari/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 3681,
+    "stock_remaining": 3660,
     "stock_total": 4000,
     "stock_tiers": [
       {
@@ -823,7 +603,7 @@
         "discount_amount": 5000,
         "minimum_charge": 0,
         "coupon_count": 4000,
-        "stock_count": 3681,
+        "stock_count": 3660,
         "sold_out": false,
         "reserve_from": "2026-11-19T10:00:00+09:00",
         "reserve_to": "2027-04-01T00:00:00+09:00",
@@ -939,7 +719,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2601green/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 896,
+    "stock_remaining": 893,
     "stock_total": 1700,
     "stock_tiers": [
       {
@@ -947,7 +727,7 @@
         "discount_amount": 8000,
         "minimum_charge": 0,
         "coupon_count": 1500,
-        "stock_count": 819,
+        "stock_count": 816,
         "sold_out": false,
         "reserve_from": "2026-01-20T10:00:00+09:00",
         "reserve_to": "2027-03-31T00:00:00+09:00",
@@ -1066,7 +846,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611prince/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 1102,
+    "stock_remaining": 1095,
     "stock_total": 1540,
     "stock_tiers": [
       {
@@ -1086,7 +866,7 @@
         "discount_amount": 5000,
         "minimum_charge": 60000,
         "coupon_count": 400,
-        "stock_count": 309,
+        "stock_count": 307,
         "sold_out": false,
         "reserve_from": "2026-11-04T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -1110,7 +890,7 @@
         "discount_amount": 3000,
         "minimum_charge": 30000,
         "coupon_count": 400,
-        "stock_count": 245,
+        "stock_count": 240,
         "sold_out": false,
         "reserve_from": "2026-11-04T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -1177,135 +957,6 @@
       ],
       "booking_period": "2026/11/4(水) ～ 2027/2/28(日)",
       "stay_period": "2026/12/1(火) ～ 2027/2/28(日)"
-    },
-    "article_categories": [
-      "国内旅行",
-      "新幹線ツアー"
-    ],
-    "classification_evidence": {
-      "国内旅行": {
-        "field": "category",
-        "text": "国内"
-      },
-      "新幹線ツアー": {
-        "field": "available_plans",
-        "text": "JR＋宿泊プラン",
-        "note": "JR＋宿泊が利用可能。具体的な列車は対象プランで確認"
-      }
-    }
-  },
-  {
-    "id": "2609mercu",
-    "category": "国内",
-    "title": "グランドメルキュール＆メルキュールホテルで使える！割引クーポン",
-    "discount": "最大5,000円引",
-    "area": "全国",
-    "regions": [
-      "全国"
-    ],
-    "type": "宿泊・ツアー",
-    "booking_period": "2026/9/1(火) ～ 2026/11/30(月)",
-    "stay_period": "2026/9/1(火) ～ 2027/2/28(日)",
-    "store_available": true,
-    "stock_status": "配布終了",
-    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609mercu/page.asp",
-    "stock_end_reason": "",
-    "stock_remaining": 118,
-    "stock_total": 1105,
-    "stock_tiers": [
-      {
-        "password": "h015",
-        "discount_amount": 3000,
-        "minimum_charge": 20000,
-        "coupon_count": 500,
-        "stock_count": 68,
-        "sold_out": false,
-        "reserve_from": "2026-09-01T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "h014",
-        "discount_amount": 3000,
-        "minimum_charge": 20000,
-        "coupon_count": 500,
-        "stock_count": 2,
-        "sold_out": false,
-        "reserve_from": "2026-09-01T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "h013",
-        "discount_amount": 5000,
-        "minimum_charge": 35000,
-        "coupon_count": 30,
-        "stock_count": 0,
-        "sold_out": true,
-        "reserve_from": "2026-09-01T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "h016",
-        "discount_amount": 2000,
-        "minimum_charge": 12000,
-        "coupon_count": 75,
-        "stock_count": 48,
-        "sold_out": false,
-        "reserve_from": "2026-09-01T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      }
-    ],
-    "stock_source": "password_stock_api",
-    "detail_data": {
-      "coupon_codes": [
-        "mercu"
-      ],
-      "passwords": [
-        "h015",
-        "h014",
-        "h013",
-        "h016"
-      ],
-      "conditions": [],
-      "notes": [
-        "【メルキュール】 先着 500枚 20,000円以上のご利用で 3,000 円引 クーポンコード mercu パスワー"
-      ],
-      "booking_regions": "全国の対象施設",
-      "usage_conditions": {
-        "宿泊対象期間": "2026/9/1(火) ～ 2027/2/28(日)",
-        "適用除外日※1": "12/30～1/3",
-        "予約対象期間": "2026/9/1(火) ～ 2026/11/30(月)",
-        "予約対象地域": "全国の対象施設",
-        "利用者条件": "JTBトラベルメンバー会員限定",
-        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-        "居住地条件※2": "なし"
-      },
-      "eligible_users": "JTBトラベルメンバー会員限定",
-      "available_plans": [
-        "JTB宿泊プラン",
-        "るるぶトラベルプラン",
-        "JR＋宿泊プラン",
-        "飛行機＋宿泊プラン"
-      ],
-      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-      "residence_condition": "なし",
-      "departure_area": "",
-      "target_brand": "",
-      "target_products": "",
-      "discount_rules": [
-        "20,000円以上のご利用で 3,000 円引",
-        "35,000円以上のご利用で 5,000 円引",
-        "12,000円以上のご利用で 2,000 円引"
-      ],
-      "booking_period": "2026/9/1(火) ～ 2026/11/30(月)",
-      "stay_period": "2026/9/1(火) ～ 2027/2/28(日)"
     },
     "article_categories": [
       "国内旅行",
@@ -1483,7 +1134,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611kyoritsu/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 980,
+    "stock_remaining": 972,
     "stock_total": 1500,
     "stock_tiers": [
       {
@@ -1491,7 +1142,7 @@
         "discount_amount": 2000,
         "minimum_charge": 0,
         "coupon_count": 1500,
-        "stock_count": 980,
+        "stock_count": 972,
         "sold_out": false,
         "reserve_from": "2026-11-02T10:00:00+09:00",
         "reserve_to": "2027-04-01T00:00:00+09:00",
@@ -1570,7 +1221,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2606ooedo/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 388,
+    "stock_remaining": 381,
     "stock_total": 3927,
     "stock_tiers": [
       {
@@ -1578,7 +1229,7 @@
         "discount_amount": 2000,
         "minimum_charge": 15000,
         "coupon_count": 2198,
-        "stock_count": 388,
+        "stock_count": 381,
         "sold_out": false,
         "reserve_from": "2026-06-19T10:00:00+09:00",
         "reserve_to": "2027-02-01T00:00:00+09:00",
@@ -1691,7 +1342,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611anadp/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 29,
+    "stock_remaining": 28,
     "stock_total": 29,
     "stock_tiers": [
       {
@@ -1723,7 +1374,7 @@
         "discount_amount": 20000,
         "minimum_charge": 100000,
         "coupon_count": 20,
-        "stock_count": 20,
+        "stock_count": 19,
         "sold_out": false,
         "reserve_from": "2026-11-06T10:00:00+09:00",
         "reserve_to": "2027-01-03T00:00:00+09:00",
@@ -1953,7 +1604,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611monterey/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 853,
+    "stock_remaining": 850,
     "stock_total": 863,
     "stock_tiers": [
       {
@@ -1973,7 +1624,7 @@
         "discount_amount": 10000,
         "minimum_charge": 80000,
         "coupon_count": 85,
-        "stock_count": 85,
+        "stock_count": 84,
         "sold_out": false,
         "reserve_from": "2026-11-27T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -1985,7 +1636,7 @@
         "discount_amount": 3000,
         "minimum_charge": 30000,
         "coupon_count": 620,
-        "stock_count": 615,
+        "stock_count": 614,
         "sold_out": false,
         "reserve_from": "2026-11-27T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -1997,7 +1648,7 @@
         "discount_amount": 5000,
         "minimum_charge": 50000,
         "coupon_count": 108,
-        "stock_count": 107,
+        "stock_count": 106,
         "sold_out": false,
         "reserve_from": "2026-11-27T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -2093,7 +1744,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609sunsunski/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 105,
+    "stock_remaining": 97,
     "stock_total": 750,
     "stock_tiers": [
       {
@@ -2101,7 +1752,7 @@
         "discount_amount": 20000,
         "minimum_charge": 250000,
         "coupon_count": 200,
-        "stock_count": 48,
+        "stock_count": 47,
         "sold_out": false,
         "reserve_from": "2026-09-16T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -2113,7 +1764,7 @@
         "discount_amount": 10000,
         "minimum_charge": 120000,
         "coupon_count": 100,
-        "stock_count": 16,
+        "stock_count": 14,
         "sold_out": false,
         "reserve_from": "2026-09-16T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -2137,7 +1788,7 @@
         "discount_amount": 5000,
         "minimum_charge": 60000,
         "coupon_count": 300,
-        "stock_count": 41,
+        "stock_count": 36,
         "sold_out": false,
         "reserve_from": "2026-09-16T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -2392,7 +2043,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2610dohoku/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 54,
+    "stock_remaining": 53,
     "stock_total": 210,
     "stock_tiers": [
       {
@@ -2424,7 +2075,7 @@
         "discount_amount": 3000,
         "minimum_charge": 10000,
         "coupon_count": 150,
-        "stock_count": 54,
+        "stock_count": 53,
         "sold_out": false,
         "reserve_from": "2026-10-06T00:00:00+09:00",
         "reserve_to": "2027-01-23T00:00:00+09:00",
@@ -2499,7 +2150,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611douto/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 50,
+    "stock_remaining": 48,
     "stock_total": 98,
     "stock_tiers": [
       {
@@ -2519,7 +2170,7 @@
         "discount_amount": 5000,
         "minimum_charge": 30000,
         "coupon_count": 78,
-        "stock_count": 41,
+        "stock_count": 39,
         "sold_out": false,
         "reserve_from": "2026-11-05T00:00:00+09:00",
         "reserve_to": "2027-04-01T00:00:00+09:00",
@@ -2735,15 +2386,15 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609iwate/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 51,
-    "stock_total": 3307,
+    "stock_remaining": 65,
+    "stock_total": 3312,
     "stock_tiers": [
       {
         "password": "g995",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 245,
-        "stock_count": 1,
+        "coupon_count": 250,
+        "stock_count": 8,
         "sold_out": false,
         "reserve_from": "2026-09-01T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
@@ -2755,7 +2406,7 @@
         "discount_amount": 50,
         "minimum_charge": 0,
         "coupon_count": 440,
-        "stock_count": 1,
+        "stock_count": 2,
         "sold_out": false,
         "reserve_from": "2026-09-01T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
@@ -2803,7 +2454,7 @@
         "discount_amount": 50,
         "minimum_charge": 0,
         "coupon_count": 825,
-        "stock_count": 3,
+        "stock_count": 7,
         "sold_out": false,
         "reserve_from": "2026-09-01T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
@@ -2815,7 +2466,7 @@
         "discount_amount": 50,
         "minimum_charge": 0,
         "coupon_count": 880,
-        "stock_count": 23,
+        "stock_count": 25,
         "sold_out": false,
         "reserve_from": "2026-09-01T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
@@ -3069,15 +2720,15 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609goton/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 7,
-    "stock_total": 1065,
+    "stock_remaining": 21,
+    "stock_total": 1080,
     "stock_tiers": [
       {
         "password": "h029",
         "discount_amount": 30,
         "minimum_charge": 0,
-        "coupon_count": 255,
-        "stock_count": 4,
+        "coupon_count": 260,
+        "stock_count": 8,
         "sold_out": false,
         "reserve_from": "2026-08-27T00:00:00+09:00",
         "reserve_to": "2026-12-29T00:00:00+09:00",
@@ -3088,8 +2739,8 @@
         "password": "h030",
         "discount_amount": 30,
         "minimum_charge": 0,
-        "coupon_count": 445,
-        "stock_count": 1,
+        "coupon_count": 450,
+        "stock_count": 6,
         "sold_out": false,
         "reserve_from": "2026-08-27T00:00:00+09:00",
         "reserve_to": "2026-12-29T00:00:00+09:00",
@@ -3100,9 +2751,9 @@
         "password": "h031",
         "discount_amount": 30,
         "minimum_charge": 0,
-        "coupon_count": 155,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 160,
+        "stock_count": 5,
+        "sold_out": false,
         "reserve_from": "2026-08-27T00:00:00+09:00",
         "reserve_to": "2026-12-29T00:00:00+09:00",
         "closed_by_period": false,
@@ -3336,7 +2987,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611higashi/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 411,
+    "stock_remaining": 412,
     "stock_total": 460,
     "stock_tiers": [
       {
@@ -3344,7 +2995,7 @@
         "discount_amount": 5000,
         "minimum_charge": 40000,
         "coupon_count": 260,
-        "stock_count": 213,
+        "stock_count": 214,
         "sold_out": false,
         "reserve_from": "2026-11-05T00:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -3437,7 +3088,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2610gunma/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 182,
+    "stock_remaining": 180,
     "stock_total": 416,
     "stock_tiers": [
       {
@@ -3481,7 +3132,7 @@
         "discount_amount": 3000,
         "minimum_charge": 35000,
         "coupon_count": 120,
-        "stock_count": 65,
+        "stock_count": 63,
         "sold_out": false,
         "reserve_from": "2026-09-25T00:00:00+09:00",
         "reserve_to": "2027-04-01T00:00:00+09:00",
@@ -3684,7 +3335,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2610tochigi/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 826,
+    "stock_remaining": 823,
     "stock_total": 1000,
     "stock_tiers": [
       {
@@ -3692,7 +3343,7 @@
         "discount_amount": 1000,
         "minimum_charge": 6000,
         "coupon_count": 1000,
-        "stock_count": 826,
+        "stock_count": 823,
         "sold_out": false,
         "reserve_from": "2026-09-07T00:00:00+09:00",
         "reserve_to": "2027-02-27T00:00:00+09:00",
@@ -3980,7 +3631,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609hankyu/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 6,
+    "stock_remaining": 7,
     "stock_total": 140,
     "stock_tiers": [
       {
@@ -4000,7 +3651,7 @@
         "discount_amount": 3000,
         "minimum_charge": 20000,
         "coupon_count": 100,
-        "stock_count": 6,
+        "stock_count": 7,
         "sold_out": false,
         "reserve_from": "2026-08-28T00:00:00+09:00",
         "reserve_to": "2027-01-01T00:00:00+09:00",
@@ -4712,7 +4363,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2605ito2/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 5,
+    "stock_remaining": 7,
     "stock_total": 423,
     "stock_tiers": [
       {
@@ -4732,8 +4383,8 @@
         "discount_amount": 20,
         "minimum_charge": 6000,
         "coupon_count": 244,
-        "stock_count": 0,
-        "sold_out": true,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-08-25T10:00:00+09:00",
         "reserve_to": "2026-12-11T00:00:00+09:00",
         "closed_by_period": false,
@@ -4745,7 +4396,7 @@
         "minimum_charge": 9000,
         "coupon_count": 82,
         "stock_count": 1,
-        "sold_out": true,
+        "sold_out": false,
         "reserve_from": "2026-08-25T10:00:00+09:00",
         "reserve_to": "2026-12-11T00:00:00+09:00",
         "closed_by_period": false,
@@ -4757,7 +4408,7 @@
         "minimum_charge": 12000,
         "coupon_count": 34,
         "stock_count": 1,
-        "sold_out": true,
+        "sold_out": false,
         "reserve_from": "2026-08-25T10:00:00+09:00",
         "reserve_to": "2026-12-11T00:00:00+09:00",
         "closed_by_period": false,
@@ -4928,10 +4579,10 @@
     "booking_period": "2026/11/13(金) ～ 2027/2/28(日)",
     "stay_period": "2026/12/1(火) ～ 2027/2/28(日)",
     "store_available": false,
-    "stock_status": "配布終了",
+    "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611chubu/page.asp",
-    "stock_end_reason": "品切れ",
-    "stock_remaining": 0,
+    "stock_end_reason": "",
+    "stock_remaining": 2,
     "stock_total": 226,
     "stock_tiers": [
       {
@@ -4939,8 +4590,8 @@
         "discount_amount": 5000,
         "minimum_charge": 30000,
         "coupon_count": 161,
-        "stock_count": 0,
-        "sold_out": true,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-11-02T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
         "closed_by_period": false,
@@ -5138,7 +4789,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609shiga/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 22,
+    "stock_remaining": 21,
     "stock_total": 100,
     "stock_tiers": [
       {
@@ -5146,7 +4797,7 @@
         "discount_amount": 15,
         "minimum_charge": 40000,
         "coupon_count": 100,
-        "stock_count": 22,
+        "stock_count": 21,
         "sold_out": false,
         "reserve_from": "2026-08-07T00:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -5210,126 +4861,6 @@
     }
   },
   {
-    "id": "2606kintetsu",
-    "category": "国内",
-    "title": "近鉄・都ホテルズのおすすめ施設で使える割引クーポン",
-    "discount": "最大5,000円引",
-    "area": "三重県・京都府・大阪府・兵庫県・奈良県",
-    "regions": [
-      "三重県",
-      "京都府",
-      "大阪府",
-      "兵庫県",
-      "奈良県"
-    ],
-    "type": "宿泊・ツアー",
-    "booking_period": "2026/6/1(月) ～ 2026/11/30(月)",
-    "stay_period": "2026/6/1(月) ～ 2026/11/30(月)",
-    "store_available": true,
-    "stock_status": "配布終了",
-    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2606kintetsu/page.asp",
-    "stock_end_reason": "",
-    "stock_remaining": 9,
-    "stock_total": 800,
-    "stock_tiers": [
-      {
-        "password": "g699",
-        "discount_amount": 5000,
-        "minimum_charge": 30000,
-        "coupon_count": 200,
-        "stock_count": 1,
-        "sold_out": false,
-        "reserve_from": "2026-06-01T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "g700",
-        "discount_amount": 3000,
-        "minimum_charge": 0,
-        "coupon_count": 500,
-        "stock_count": 8,
-        "sold_out": false,
-        "reserve_from": "2026-06-01T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "g698",
-        "discount_amount": 5000,
-        "minimum_charge": 50000,
-        "coupon_count": 100,
-        "stock_count": 0,
-        "sold_out": true,
-        "reserve_from": "2026-06-01T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      }
-    ],
-    "stock_source": "password_stock_api",
-    "detail_data": {
-      "coupon_codes": [
-        "kinte"
-      ],
-      "passwords": [
-        "g699",
-        "g700",
-        "g698"
-      ],
-      "conditions": [],
-      "notes": [
-        "近鉄・都ホテルズ】 先着 200枚 30,000円以上のご利用で 5,000 円引 クーポンコード kinte パスワー"
-      ],
-      "booking_regions": "三重県・京都府・大阪府・兵庫県・奈良県の対象施設",
-      "usage_conditions": {
-        "宿泊対象期間": "2026/6/1(月) ～ 2026/11/30(月)",
-        "適用除外日※1": "なし",
-        "予約対象期間": "2026/6/1(月) ～ 2026/11/30(月)",
-        "予約対象地域": "三重県・京都府・大阪府・兵庫県・奈良県の対象施設",
-        "利用者条件": "JTBトラベルメンバー会員限定",
-        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-        "居住地条件※2": "なし"
-      },
-      "eligible_users": "JTBトラベルメンバー会員限定",
-      "available_plans": [
-        "JTB宿泊プラン",
-        "るるぶトラベルプラン",
-        "JR＋宿泊プラン",
-        "飛行機＋宿泊プラン"
-      ],
-      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-      "residence_condition": "なし",
-      "departure_area": "",
-      "target_brand": "",
-      "target_products": "",
-      "discount_rules": [
-        "30,000円以上のご利用で 5,000 円引",
-        "下限代金なし 3,000 円引",
-        "50,000円以上のご利用で 5,000 円引"
-      ],
-      "booking_period": "2026/6/1(月) ～ 2026/11/30(月)",
-      "stay_period": "2026/6/1(月) ～ 2026/11/30(月)"
-    },
-    "article_categories": [
-      "国内旅行",
-      "新幹線ツアー"
-    ],
-    "classification_evidence": {
-      "国内旅行": {
-        "field": "category",
-        "text": "国内"
-      },
-      "新幹線ツアー": {
-        "field": "available_plans",
-        "text": "JR＋宿泊プラン",
-        "note": "JR＋宿泊が利用可能。具体的な列車は対象プランで確認"
-      }
-    }
-  },
-  {
     "id": "2608kyotm",
     "category": "国内",
     "title": "【京の味覚を愉しむ】おすすめ施設で使える割引クーポン",
@@ -5345,7 +4876,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2608kyotm/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 40,
+    "stock_remaining": 39,
     "stock_total": 101,
     "stock_tiers": [
       {
@@ -5365,7 +4896,7 @@
         "discount_amount": 10000,
         "minimum_charge": 40000,
         "coupon_count": 51,
-        "stock_count": 18,
+        "stock_count": 17,
         "sold_out": false,
         "reserve_from": "2026-07-03T00:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -5453,7 +4984,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2608hankyu/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 20,
+    "stock_remaining": 17,
     "stock_total": 174,
     "stock_tiers": [
       {
@@ -5485,7 +5016,7 @@
         "discount_amount": 2500,
         "minimum_charge": 0,
         "coupon_count": 84,
-        "stock_count": 20,
+        "stock_count": 17,
         "sold_out": false,
         "reserve_from": "2026-07-31T10:00:00+09:00",
         "reserve_to": "2027-01-01T00:00:00+09:00",
@@ -5568,7 +5099,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611usjcp/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 1151,
+    "stock_remaining": 1146,
     "stock_total": 1200,
     "stock_tiers": [
       {
@@ -5576,7 +5107,7 @@
         "discount_amount": 2500,
         "minimum_charge": 50000,
         "coupon_count": 240,
-        "stock_count": 225,
+        "stock_count": 223,
         "sold_out": false,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2027-02-28T00:00:00+09:00",
@@ -5588,7 +5119,7 @@
         "discount_amount": 2500,
         "minimum_charge": 50000,
         "coupon_count": 240,
-        "stock_count": 215,
+        "stock_count": 213,
         "sold_out": false,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2027-02-28T00:00:00+09:00",
@@ -5600,7 +5131,7 @@
         "discount_amount": 2500,
         "minimum_charge": 50000,
         "coupon_count": 240,
-        "stock_count": 236,
+        "stock_count": 235,
         "sold_out": false,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2027-02-28T00:00:00+09:00",
@@ -6050,7 +5581,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611hyogo/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 141,
+    "stock_remaining": 129,
     "stock_total": 375,
     "stock_tiers": [
       {
@@ -6058,7 +5589,7 @@
         "discount_amount": 15,
         "minimum_charge": 10000,
         "coupon_count": 375,
-        "stock_count": 141,
+        "stock_count": 129,
         "sold_out": false,
         "reserve_from": "2026-11-24T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -6138,7 +5669,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611kobeakashi/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 256,
+    "stock_remaining": 254,
     "stock_total": 300,
     "stock_tiers": [
       {
@@ -6146,7 +5677,7 @@
         "discount_amount": 1000,
         "minimum_charge": 7500,
         "coupon_count": 100,
-        "stock_count": 84,
+        "stock_count": 83,
         "sold_out": false,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -6158,7 +5689,7 @@
         "discount_amount": 2000,
         "minimum_charge": 16000,
         "coupon_count": 200,
-        "stock_count": 172,
+        "stock_count": 171,
         "sold_out": false,
         "reserve_from": "2026-11-17T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -6239,7 +5770,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2610tottori/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 125,
+    "stock_remaining": 124,
     "stock_total": 315,
     "stock_tiers": [
       {
@@ -6271,7 +5802,7 @@
         "discount_amount": 6000,
         "minimum_charge": 40000,
         "coupon_count": 100,
-        "stock_count": 70,
+        "stock_count": 69,
         "sold_out": false,
         "reserve_from": "2026-10-23T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -6369,7 +5900,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611shimane/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 309,
+    "stock_remaining": 308,
     "stock_total": 380,
     "stock_tiers": [
       {
@@ -6377,7 +5908,7 @@
         "discount_amount": 20000,
         "minimum_charge": 120000,
         "coupon_count": 50,
-        "stock_count": 26,
+        "stock_count": 27,
         "sold_out": false,
         "reserve_from": "2026-11-06T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -6389,7 +5920,7 @@
         "discount_amount": 10000,
         "minimum_charge": 60000,
         "coupon_count": 130,
-        "stock_count": 111,
+        "stock_count": 109,
         "sold_out": false,
         "reserve_from": "2026-11-06T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -6659,7 +6190,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2610yamaguchi/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 59,
+    "stock_remaining": 58,
     "stock_total": 305,
     "stock_tiers": [
       {
@@ -6667,7 +6198,7 @@
         "discount_amount": 12000,
         "minimum_charge": 80000,
         "coupon_count": 150,
-        "stock_count": 15,
+        "stock_count": 14,
         "sold_out": false,
         "reserve_from": "2026-10-01T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -6987,16 +6518,16 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609kyushufukuoka/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 10,
-    "stock_total": 3285,
+    "stock_remaining": 15,
+    "stock_total": 3308,
     "stock_tiers": [
       {
         "password": "W191",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 340,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 350,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-16T00:00:00+09:00",
         "closed_by_period": false,
@@ -7006,7 +6537,7 @@
         "password": "W192",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 640,
+        "coupon_count": 648,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
@@ -7019,8 +6550,8 @@
         "discount_amount": 50,
         "minimum_charge": 0,
         "coupon_count": 240,
-        "stock_count": 2,
-        "sold_out": false,
+        "stock_count": 0,
+        "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-16T00:00:00+09:00",
         "closed_by_period": false,
@@ -7030,8 +6561,8 @@
         "password": "W194",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 114,
-        "stock_count": 6,
+        "coupon_count": 110,
+        "stock_count": 3,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-16T00:00:00+09:00",
@@ -7054,9 +6585,9 @@
         "password": "W196",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 375,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 380,
+        "stock_count": 5,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-15T00:00:00+09:00",
         "closed_by_period": false,
@@ -7066,9 +6597,9 @@
         "password": "W197",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 678,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 680,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-15T00:00:00+09:00",
         "closed_by_period": false,
@@ -7114,7 +6645,7 @@
         "password": "W201",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 180,
+        "coupon_count": 181,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
@@ -7126,8 +6657,8 @@
         "password": "W202",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 333,
-        "stock_count": 0,
+        "coupon_count": 334,
+        "stock_count": 1,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-14T00:00:00+09:00",
@@ -7263,17 +6794,17 @@
     "booking_period": "2026/9/24(木) ～ 2026/12/25(金)",
     "stay_period": "2026/10/1(木) ～ 2026/12/25(金)",
     "store_available": false,
-    "stock_status": "配布終了",
+    "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609kyushusaga/page.asp",
-    "stock_end_reason": "品切れ",
-    "stock_remaining": 0,
-    "stock_total": 114,
+    "stock_end_reason": "",
+    "stock_remaining": 7,
+    "stock_total": 140,
     "stock_tiers": [
       {
         "password": "W206",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 10,
+        "coupon_count": 15,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-09-24T12:00:00+09:00",
@@ -7285,7 +6816,7 @@
         "password": "W207",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 29,
+        "coupon_count": 40,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-09-24T12:00:00+09:00",
@@ -7297,7 +6828,7 @@
         "password": "W208",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 10,
+        "coupon_count": 12,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-09-24T12:00:00+09:00",
@@ -7309,7 +6840,7 @@
         "password": "W209",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 5,
+        "coupon_count": 7,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-09-24T12:00:00+09:00",
@@ -7321,9 +6852,9 @@
         "password": "W210",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 4,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 5,
+        "stock_count": 1,
+        "sold_out": false,
         "reserve_from": "2026-09-24T12:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
         "closed_by_period": false,
@@ -7333,9 +6864,9 @@
         "password": "W211",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 11,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 12,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-09-24T12:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
         "closed_by_period": false,
@@ -7345,9 +6876,9 @@
         "password": "W212",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 30,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 32,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-09-24T12:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
         "closed_by_period": false,
@@ -7357,9 +6888,9 @@
         "password": "W213",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 5,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 7,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-09-24T12:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
         "closed_by_period": false,
@@ -7541,19 +7072,19 @@
     "booking_period": "2026/9/30(水) ～ 2026/12/25(金)",
     "stay_period": "2026/10/1(木) ～ 2026/12/25(金)",
     "store_available": false,
-    "stock_status": "配布終了",
+    "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609kyushunagasaki/page.asp",
-    "stock_end_reason": "品切れ",
-    "stock_remaining": 0,
-    "stock_total": 840,
+    "stock_end_reason": "",
+    "stock_remaining": 67,
+    "stock_total": 999,
     "stock_tiers": [
       {
         "password": "W221",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 75,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 90,
+        "stock_count": 5,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
         "closed_by_period": false,
@@ -7563,9 +7094,9 @@
         "password": "W222",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 215,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 280,
+        "stock_count": 12,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
         "closed_by_period": false,
@@ -7575,9 +7106,9 @@
         "password": "W223",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 71,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 90,
+        "stock_count": 8,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
         "closed_by_period": false,
@@ -7587,9 +7118,9 @@
         "password": "W224",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 35,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 50,
+        "stock_count": 8,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
         "closed_by_period": false,
@@ -7599,9 +7130,9 @@
         "password": "W225",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 30,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 40,
+        "stock_count": 5,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
         "closed_by_period": false,
@@ -7611,9 +7142,9 @@
         "password": "W226",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 55,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 65,
+        "stock_count": 8,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
         "closed_by_period": false,
@@ -7623,9 +7154,9 @@
         "password": "W227",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 150,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 160,
+        "stock_count": 9,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
         "closed_by_period": false,
@@ -7635,8 +7166,8 @@
         "password": "W228",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 40,
-        "stock_count": 0,
+        "coupon_count": 45,
+        "stock_count": 5,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
@@ -7647,8 +7178,8 @@
         "password": "W229",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 17,
-        "stock_count": 0,
+        "coupon_count": 18,
+        "stock_count": 1,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
@@ -7659,8 +7190,8 @@
         "password": "W230",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 7,
-        "stock_count": 0,
+        "coupon_count": 8,
+        "stock_count": 1,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
@@ -7671,9 +7202,9 @@
         "password": "W231",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 27,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 30,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-24T00:00:00+09:00",
         "closed_by_period": false,
@@ -7683,9 +7214,9 @@
         "password": "W232",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 82,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 85,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-24T00:00:00+09:00",
         "closed_by_period": false,
@@ -7695,9 +7226,9 @@
         "password": "W233",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 25,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 27,
+        "stock_count": 1,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-24T00:00:00+09:00",
         "closed_by_period": false,
@@ -7911,14 +7442,14 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609kyushukumamoto/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 4,
-    "stock_total": 4072,
+    "stock_remaining": 6,
+    "stock_total": 4071,
     "stock_tiers": [
       {
         "password": "W266",
         "discount_amount": 60,
         "minimum_charge": 0,
-        "coupon_count": 393,
+        "coupon_count": 392,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-22T10:00:00+09:00",
@@ -7979,7 +7510,7 @@
         "discount_amount": 60,
         "minimum_charge": 0,
         "coupon_count": 280,
-        "stock_count": 2,
+        "stock_count": 1,
         "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
@@ -7991,8 +7522,8 @@
         "discount_amount": 60,
         "minimum_charge": 0,
         "coupon_count": 413,
-        "stock_count": 0,
-        "sold_out": true,
+        "stock_count": 1,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-26T00:00:00+09:00",
         "closed_by_period": false,
@@ -8051,8 +7582,8 @@
         "discount_amount": 60,
         "minimum_charge": 0,
         "coupon_count": 349,
-        "stock_count": 0,
-        "sold_out": true,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-10-22T10:00:00+09:00",
         "reserve_to": "2026-12-24T00:00:00+09:00",
         "closed_by_period": false,
@@ -8190,16 +7721,16 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609kyushumiyazaki/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 1,
-    "stock_total": 77,
+    "stock_remaining": 4,
+    "stock_total": 80,
     "stock_tiers": [
       {
         "password": "W256",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 19,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 21,
+        "stock_count": 2,
+        "sold_out": false,
         "reserve_from": "2026-10-05T12:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
         "closed_by_period": false,
@@ -8221,9 +7752,9 @@
         "password": "W258",
         "discount_amount": 50,
         "minimum_charge": 0,
-        "coupon_count": 6,
-        "stock_count": 0,
-        "sold_out": true,
+        "coupon_count": 7,
+        "stock_count": 1,
+        "sold_out": false,
         "reserve_from": "2026-10-05T12:00:00+09:00",
         "reserve_to": "2026-12-25T00:00:00+09:00",
         "closed_by_period": false,
@@ -8393,17 +7924,17 @@
     "booking_period": "2026/10/20(火) ～ 2027/1/31(日)",
     "stay_period": "2026/10/20(火) ～ 2027/1/31(日)",
     "store_available": true,
-    "stock_status": "配布終了",
+    "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609kyushukagoshima/page.asp",
-    "stock_end_reason": "品切れ",
-    "stock_remaining": 0,
-    "stock_total": 2907,
+    "stock_end_reason": "",
+    "stock_remaining": 1,
+    "stock_total": 2922,
     "stock_tiers": [
       {
         "password": "W282",
         "discount_amount": 60,
         "minimum_charge": 0,
-        "coupon_count": 207,
+        "coupon_count": 210,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-20T13:00:00+09:00",
@@ -8415,7 +7946,7 @@
         "password": "W283",
         "discount_amount": 60,
         "minimum_charge": 0,
-        "coupon_count": 775,
+        "coupon_count": 778,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-20T13:00:00+09:00",
@@ -8463,7 +7994,7 @@
         "password": "W287",
         "discount_amount": 60,
         "minimum_charge": 0,
-        "coupon_count": 122,
+        "coupon_count": 124,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-20T13:00:00+09:00",
@@ -8475,7 +8006,7 @@
         "password": "W288",
         "discount_amount": 60,
         "minimum_charge": 0,
-        "coupon_count": 310,
+        "coupon_count": 315,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-20T13:00:00+09:00",
@@ -8524,8 +8055,8 @@
         "discount_amount": 60,
         "minimum_charge": 0,
         "coupon_count": 157,
-        "stock_count": 0,
-        "sold_out": true,
+        "stock_count": 1,
+        "sold_out": false,
         "reserve_from": "2026-10-20T13:00:00+09:00",
         "reserve_to": "2027-01-30T00:00:00+09:00",
         "closed_by_period": false,
@@ -8535,7 +8066,7 @@
         "password": "W293",
         "discount_amount": 60,
         "minimum_charge": 0,
-        "coupon_count": 418,
+        "coupon_count": 420,
         "stock_count": 0,
         "sold_out": true,
         "reserve_from": "2026-10-20T13:00:00+09:00",
@@ -8675,7 +8206,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2607jalka/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 25,
+    "stock_remaining": 24,
     "stock_total": 100,
     "stock_tiers": [
       {
@@ -8683,7 +8214,7 @@
         "discount_amount": 12000,
         "minimum_charge": 120000,
         "coupon_count": 100,
-        "stock_count": 25,
+        "stock_count": 24,
         "sold_out": false,
         "reserve_from": "2026-07-31T10:00:00+09:00",
         "reserve_to": "2027-01-30T00:00:00+09:00",
@@ -9071,7 +8602,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609okinawamonterey/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 246,
+    "stock_remaining": 243,
     "stock_total": 600,
     "stock_tiers": [
       {
@@ -9091,7 +8622,7 @@
         "discount_amount": 5000,
         "minimum_charge": 50000,
         "coupon_count": 250,
-        "stock_count": 6,
+        "stock_count": 5,
         "sold_out": false,
         "reserve_from": "2026-09-07T10:00:00+09:00",
         "reserve_to": "2027-04-01T00:00:00+09:00",
@@ -9103,7 +8634,7 @@
         "discount_amount": 3000,
         "minimum_charge": 30000,
         "coupon_count": 250,
-        "stock_count": 240,
+        "stock_count": 238,
         "sold_out": false,
         "reserve_from": "2026-09-07T10:00:00+09:00",
         "reserve_to": "2027-04-01T00:00:00+09:00",
@@ -9458,99 +8989,6 @@
     }
   },
   {
-    "id": "2609okinawa",
-    "category": "国内",
-    "title": "☆【沖縄】12月～1月出発☆年末年始にも使える旅行割引クーポン",
-    "discount": "最大25,000円引",
-    "area": "沖縄県",
-    "regions": [
-      "沖縄県"
-    ],
-    "type": "ツアー",
-    "booking_period": "2026/9/14(月) ～ 2026/11/30(月)",
-    "stay_period": "2026/12/1(火) ～ 2027/1/31(日)",
-    "store_available": true,
-    "stock_status": "配布終了",
-    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609okinawa/page.asp",
-    "stock_end_reason": "品切れ",
-    "stock_remaining": 0,
-    "stock_total": 150,
-    "stock_tiers": [
-      {
-        "password": "h055",
-        "discount_amount": 25000,
-        "minimum_charge": 400000,
-        "coupon_count": 90,
-        "stock_count": 0,
-        "sold_out": true,
-        "reserve_from": "2026-09-14T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      },
-      {
-        "password": "h056",
-        "discount_amount": 15000,
-        "minimum_charge": 250000,
-        "coupon_count": 60,
-        "stock_count": 0,
-        "sold_out": true,
-        "reserve_from": "2026-09-14T10:00:00+09:00",
-        "reserve_to": "2026-12-01T00:00:00+09:00",
-        "closed_by_period": false,
-        "not_started": false
-      }
-    ],
-    "stock_source": "password_stock_api",
-    "detail_data": {
-      "coupon_codes": [
-        "okina"
-      ],
-      "passwords": [
-        "h055",
-        "h056"
-      ],
-      "conditions": [],
-      "notes": [
-        "以上 泊数指定なし 先着 90枚 400,000円以上のご利用で 25,000 円引 クーポンコード okina パスワ"
-      ],
-      "booking_regions": "沖縄県の対象施設",
-      "usage_conditions": {
-        "出発対象期間": "2026/12/1(火) ～ 2027/1/31(日)",
-        "適用除外日※1": "なし",
-        "予約対象期間": "2026/9/14(月) ～ 2026/11/30(月)",
-        "予約対象地域": "沖縄県の対象施設",
-        "利用者条件": "JTBトラベルメンバー会員限定",
-        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-        "居住地条件※2": "なし"
-      },
-      "eligible_users": "JTBトラベルメンバー会員限定",
-      "available_plans": [
-        "飛行機＋宿泊プラン"
-      ],
-      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
-      "residence_condition": "なし",
-      "departure_area": "",
-      "target_brand": "",
-      "target_products": "",
-      "discount_rules": [
-        "400,000円以上のご利用で 25,000 円引",
-        "250,000円以上のご利用で 15,000 円引"
-      ],
-      "booking_period": "2026/9/14(月) ～ 2026/11/30(月)",
-      "stay_period": "2026/12/1(火) ～ 2027/1/31(日)"
-    },
-    "article_categories": [
-      "国内旅行"
-    ],
-    "classification_evidence": {
-      "国内旅行": {
-        "field": "category",
-        "text": "国内"
-      }
-    }
-  },
-  {
     "id": "2609akifuyu",
     "category": "国内",
     "title": "JTBのおすすめ施設で使える秋冬旅割引クーポン",
@@ -9610,7 +9048,7 @@
         "discount_amount": 2000,
         "minimum_charge": 14000,
         "coupon_count": 350,
-        "stock_count": 20,
+        "stock_count": 21,
         "sold_out": true,
         "reserve_from": "2026-09-10T10:00:00+09:00",
         "reserve_to": "2026-11-17T00:00:00+09:00",
@@ -9694,33 +9132,57 @@
     }
   },
   {
-    "id": "2607young",
+    "id": "2610premiumcp",
     "category": "国内",
-    "title": "【U-29旅応援！】　国内ツアーで使える割引クーポン",
-    "discount": "3,000円引",
+    "title": "【JTBが厳選した高級旅館・ホテル予約で使える】年末年始・3連休も利用可能な国内ツアークーポン",
+    "discount": "最大5,000円引",
     "area": "全国",
     "regions": [
       "全国"
     ],
     "type": "ツアー",
-    "booking_period": "2026/7/22(水) ～ 2026/9/24(木)",
-    "stay_period": "2026/9/1(火) ～ 2026/11/30(月)",
-    "store_available": true,
+    "booking_period": "2026/10/5(月) ～ 2026/11/29(日)",
+    "stay_period": "2026/10/6(火) ～ 2027/3/31(水)",
+    "store_available": false,
     "stock_status": "配布終了",
-    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2607young/page.asp",
+    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2610premiumcp/page.asp",
     "stock_end_reason": "予約受付の終了",
     "stock_remaining": 0,
-    "stock_total": 2670,
+    "stock_total": 4500,
     "stock_tiers": [
       {
-        "password": "g874",
+        "password": "h093",
+        "discount_amount": 5000,
+        "minimum_charge": 150000,
+        "coupon_count": 2000,
+        "stock_count": 665,
+        "sold_out": true,
+        "reserve_from": "2026-09-25T00:00:00+09:00",
+        "reserve_to": "2026-11-30T00:00:00+09:00",
+        "closed_by_period": true,
+        "not_started": false
+      },
+      {
+        "password": "h094",
         "discount_amount": 3000,
+        "minimum_charge": 100000,
+        "coupon_count": 1500,
+        "stock_count": 587,
+        "sold_out": true,
+        "reserve_from": "2026-09-25T00:00:00+09:00",
+        "reserve_to": "2026-11-30T00:00:00+09:00",
+        "closed_by_period": true,
+        "not_started": false
+      },
+      {
+        "password": "h095",
+        "discount_amount": 2000,
         "minimum_charge": 70000,
-        "coupon_count": 2670,
-        "stock_count": 345,
-        "sold_out": false,
-        "reserve_from": "2026-07-22T10:00:00+09:00",
-        "reserve_to": "2026-09-25T00:00:00+09:00",
+        "coupon_count": 1000,
+        "stock_count": 364,
+        "sold_out": true,
+        "reserve_from": "2026-09-25T00:00:00+09:00",
+        "reserve_to": "2026-11-30T00:00:00+09:00",
         "closed_by_period": true,
         "not_started": false
       }
@@ -9728,40 +9190,43 @@
     "stock_source": "password_stock_api",
     "detail_data": {
       "coupon_codes": [
-        "young"
+        "precp"
       ],
       "passwords": [
-        "g874"
+        "h093",
+        "h094",
+        "h095"
       ],
       "conditions": [],
       "notes": [
-        "以上 泊数指定なし 先着 2,670枚 70,000円以上のご利用で 3,000 円引 クーポンコード young パス"
+        "なし 泊数指定なし 先着 300枚 150,000円以上のご利用で 5,000 円引 クーポンコード precp パスワ"
       ],
       "booking_regions": "全国の対象施設",
       "usage_conditions": {
-        "出発対象期間": "2026/9/1(火) ～ 2026/11/30(月)",
+        "出発対象期間": "2026/10/6(火) ～ 2027/3/31(水)",
         "適用除外日※1": "なし",
-        "予約対象期間": "2026/7/22(水) ～ 2026/9/24(木)",
+        "予約対象期間": "2026/10/5(月) ～ 2026/11/29(日)",
         "予約対象地域": "全国の対象施設",
-        "利用者条件": "JTBトラベルメンバー会員限定 ※代表者が10代・20代（18歳～29歳）の方限定",
-        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+        "利用者条件": "JTBトラベルメンバー会員限定",
         "居住地条件※2": "なし"
       },
-      "eligible_users": "JTBトラベルメンバー会員限定 ※代表者が10代・20代（18歳～29歳）の方限定",
+      "eligible_users": "JTBトラベルメンバー会員限定",
       "available_plans": [
         "JR＋宿泊プラン",
         "飛行機＋宿泊プラン"
       ],
-      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+      "booking_channels": "",
       "residence_condition": "なし",
       "departure_area": "",
       "target_brand": "",
       "target_products": "",
       "discount_rules": [
-        "70,000円以上のご利用で 3,000 円引"
+        "150,000円以上のご利用で 5,000 円引",
+        "100,000円以上のご利用で 3,000 円引",
+        "70,000円以上のご利用で 2,000 円引"
       ],
-      "booking_period": "2026/7/22(水) ～ 2026/9/24(木)",
-      "stay_period": "2026/9/1(火) ～ 2026/11/30(月)"
+      "booking_period": "2026/10/5(月) ～ 2026/11/29(日)",
+      "stay_period": "2026/10/6(火) ～ 2027/3/31(水)"
     },
     "article_categories": [
       "国内旅行",
@@ -9776,6 +9241,113 @@
         "field": "available_plans",
         "text": "JR＋宿泊プラン",
         "note": "JR＋宿泊が利用可能。具体的な列車は対象プランで確認"
+      }
+    }
+  },
+  {
+    "id": "2607jalhp",
+    "category": "国内",
+    "title": "＜12～3月出発＞【平日出発限定】往復JAL便利用のツアーで使える割引クーポン",
+    "discount": "最大12,000円引",
+    "area": "全国",
+    "regions": [
+      "全国"
+    ],
+    "type": "ツアー",
+    "booking_period": "2026/7/31(金) ～ 2026/11/30(月)",
+    "stay_period": "2026/12/1(火) ～ 2027/3/31(水)",
+    "store_available": true,
+    "stock_status": "配布終了",
+    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2607jalhp/page.asp",
+    "stock_end_reason": "品切れ",
+    "stock_remaining": 0,
+    "stock_total": 800,
+    "stock_tiers": [
+      {
+        "password": "g896",
+        "discount_amount": 6000,
+        "minimum_charge": 60000,
+        "coupon_count": 500,
+        "stock_count": 0,
+        "sold_out": true,
+        "reserve_from": "2026-07-31T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "g897",
+        "discount_amount": 10000,
+        "minimum_charge": 100000,
+        "coupon_count": 200,
+        "stock_count": 0,
+        "sold_out": true,
+        "reserve_from": "2026-07-31T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "g898",
+        "discount_amount": 12000,
+        "minimum_charge": 150000,
+        "coupon_count": 100,
+        "stock_count": 0,
+        "sold_out": true,
+        "reserve_from": "2026-07-31T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      }
+    ],
+    "stock_source": "password_stock_api",
+    "detail_data": {
+      "coupon_codes": [
+        "jalhp"
+      ],
+      "passwords": [
+        "g896",
+        "g897",
+        "g898"
+      ],
+      "conditions": [],
+      "notes": [
+        "以上 泊数指定なし 先着 500枚 60,000円以上のご利用で 6,000 円引 クーポンコード jalhp パスワー"
+      ],
+      "booking_regions": "全国の対象施設",
+      "usage_conditions": {
+        "出発対象期間": "2026/12/1(火) ～ 2027/3/31(水)",
+        "適用除外日※1": "土曜日、日曜日、12/26～1/3",
+        "予約対象期間": "2026/7/31(金) ～ 2026/11/30(月)",
+        "予約対象地域": "全国の対象施設",
+        "利用者条件": "JTBトラベルメンバー会員限定",
+        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+        "居住地条件※2": "なし"
+      },
+      "eligible_users": "JTBトラベルメンバー会員限定",
+      "available_plans": [
+        "飛行機＋宿泊プラン"
+      ],
+      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+      "residence_condition": "なし",
+      "departure_area": "",
+      "target_brand": "",
+      "target_products": "",
+      "discount_rules": [
+        "60,000円以上のご利用で 6,000 円引",
+        "100,000円以上のご利用で 10,000 円引",
+        "150,000円以上のご利用で 12,000 円引"
+      ],
+      "booking_period": "2026/7/31(金) ～ 2026/11/30(月)",
+      "stay_period": "2026/12/1(火) ～ 2027/3/31(水)"
+    },
+    "article_categories": [
+      "国内旅行"
+    ],
+    "classification_evidence": {
+      "国内旅行": {
+        "field": "category",
+        "text": "国内"
       }
     }
   },
@@ -9891,6 +9463,135 @@
       ],
       "booking_period": "2026/4/1(水) ～ 2026/6/30(火)",
       "stay_period": "2026/4/1(水) ～ 2026/12/31(月)"
+    },
+    "article_categories": [
+      "国内旅行",
+      "新幹線ツアー"
+    ],
+    "classification_evidence": {
+      "国内旅行": {
+        "field": "category",
+        "text": "国内"
+      },
+      "新幹線ツアー": {
+        "field": "available_plans",
+        "text": "JR＋宿泊プラン",
+        "note": "JR＋宿泊が利用可能。具体的な列車は対象プランで確認"
+      }
+    }
+  },
+  {
+    "id": "2609mercu",
+    "category": "国内",
+    "title": "グランドメルキュール＆メルキュールホテルで使える！割引クーポン",
+    "discount": "最大5,000円引",
+    "area": "全国",
+    "regions": [
+      "全国"
+    ],
+    "type": "宿泊・ツアー",
+    "booking_period": "2026/9/1(火) ～ 2026/11/30(月)",
+    "stay_period": "2026/9/1(火) ～ 2027/2/28(日)",
+    "store_available": true,
+    "stock_status": "配布終了",
+    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609mercu/page.asp",
+    "stock_end_reason": "",
+    "stock_remaining": 114,
+    "stock_total": 1105,
+    "stock_tiers": [
+      {
+        "password": "h015",
+        "discount_amount": 3000,
+        "minimum_charge": 20000,
+        "coupon_count": 500,
+        "stock_count": 65,
+        "sold_out": false,
+        "reserve_from": "2026-09-01T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "h014",
+        "discount_amount": 3000,
+        "minimum_charge": 20000,
+        "coupon_count": 500,
+        "stock_count": 1,
+        "sold_out": false,
+        "reserve_from": "2026-09-01T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "h013",
+        "discount_amount": 5000,
+        "minimum_charge": 35000,
+        "coupon_count": 30,
+        "stock_count": 0,
+        "sold_out": true,
+        "reserve_from": "2026-09-01T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "h016",
+        "discount_amount": 2000,
+        "minimum_charge": 12000,
+        "coupon_count": 75,
+        "stock_count": 48,
+        "sold_out": false,
+        "reserve_from": "2026-09-01T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      }
+    ],
+    "stock_source": "password_stock_api",
+    "detail_data": {
+      "coupon_codes": [
+        "mercu"
+      ],
+      "passwords": [
+        "h015",
+        "h014",
+        "h013",
+        "h016"
+      ],
+      "conditions": [],
+      "notes": [
+        "【メルキュール】 先着 500枚 20,000円以上のご利用で 3,000 円引 クーポンコード mercu パスワー"
+      ],
+      "booking_regions": "全国の対象施設",
+      "usage_conditions": {
+        "宿泊対象期間": "2026/9/1(火) ～ 2027/2/28(日)",
+        "適用除外日※1": "12/30～1/3",
+        "予約対象期間": "2026/9/1(火) ～ 2026/11/30(月)",
+        "予約対象地域": "全国の対象施設",
+        "利用者条件": "JTBトラベルメンバー会員限定",
+        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+        "居住地条件※2": "なし"
+      },
+      "eligible_users": "JTBトラベルメンバー会員限定",
+      "available_plans": [
+        "JTB宿泊プラン",
+        "るるぶトラベルプラン",
+        "JR＋宿泊プラン",
+        "飛行機＋宿泊プラン"
+      ],
+      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+      "residence_condition": "なし",
+      "departure_area": "",
+      "target_brand": "",
+      "target_products": "",
+      "discount_rules": [
+        "20,000円以上のご利用で 3,000 円引",
+        "35,000円以上のご利用で 5,000 円引",
+        "12,000円以上のご利用で 2,000 円引"
+      ],
+      "booking_period": "2026/9/1(火) ～ 2026/11/30(月)",
+      "stay_period": "2026/9/1(火) ～ 2027/2/28(日)"
     },
     "article_categories": [
       "国内旅行",
@@ -10056,6 +9757,219 @@
       ],
       "booking_period": "2026/7/31(金) ～ 2026/10/30(金)",
       "stay_period": "2026/10/1(木) ～ 2026/12/29(火)"
+    },
+    "article_categories": [
+      "国内旅行",
+      "新幹線ツアー"
+    ],
+    "classification_evidence": {
+      "国内旅行": {
+        "field": "category",
+        "text": "国内"
+      },
+      "新幹線ツアー": {
+        "field": "available_plans",
+        "text": "JR＋宿泊プラン",
+        "note": "JR＋宿泊が利用可能。具体的な列車は対象プランで確認"
+      }
+    }
+  },
+  {
+    "id": "2609okinawa",
+    "category": "国内",
+    "title": "☆【沖縄】12月～1月出発☆年末年始にも使える旅行割引クーポン",
+    "discount": "最大25,000円引",
+    "area": "沖縄県",
+    "regions": [
+      "沖縄県"
+    ],
+    "type": "ツアー",
+    "booking_period": "2026/9/14(月) ～ 2026/11/30(月)",
+    "stay_period": "2026/12/1(火) ～ 2027/1/31(日)",
+    "store_available": true,
+    "stock_status": "配布終了",
+    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609okinawa/page.asp",
+    "stock_end_reason": "品切れ",
+    "stock_remaining": 0,
+    "stock_total": 150,
+    "stock_tiers": [
+      {
+        "password": "h055",
+        "discount_amount": 25000,
+        "minimum_charge": 400000,
+        "coupon_count": 90,
+        "stock_count": 0,
+        "sold_out": true,
+        "reserve_from": "2026-09-14T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "h056",
+        "discount_amount": 15000,
+        "minimum_charge": 250000,
+        "coupon_count": 60,
+        "stock_count": 0,
+        "sold_out": true,
+        "reserve_from": "2026-09-14T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      }
+    ],
+    "stock_source": "password_stock_api",
+    "detail_data": {
+      "coupon_codes": [
+        "okina"
+      ],
+      "passwords": [
+        "h055",
+        "h056"
+      ],
+      "conditions": [],
+      "notes": [
+        "以上 泊数指定なし 先着 90枚 400,000円以上のご利用で 25,000 円引 クーポンコード okina パスワ"
+      ],
+      "booking_regions": "沖縄県の対象施設",
+      "usage_conditions": {
+        "出発対象期間": "2026/12/1(火) ～ 2027/1/31(日)",
+        "適用除外日※1": "なし",
+        "予約対象期間": "2026/9/14(月) ～ 2026/11/30(月)",
+        "予約対象地域": "沖縄県の対象施設",
+        "利用者条件": "JTBトラベルメンバー会員限定",
+        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+        "居住地条件※2": "なし"
+      },
+      "eligible_users": "JTBトラベルメンバー会員限定",
+      "available_plans": [
+        "飛行機＋宿泊プラン"
+      ],
+      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+      "residence_condition": "なし",
+      "departure_area": "",
+      "target_brand": "",
+      "target_products": "",
+      "discount_rules": [
+        "400,000円以上のご利用で 25,000 円引",
+        "250,000円以上のご利用で 15,000 円引"
+      ],
+      "booking_period": "2026/9/14(月) ～ 2026/11/30(月)",
+      "stay_period": "2026/12/1(火) ～ 2027/1/31(日)"
+    },
+    "article_categories": [
+      "国内旅行"
+    ],
+    "classification_evidence": {
+      "国内旅行": {
+        "field": "category",
+        "text": "国内"
+      }
+    }
+  },
+  {
+    "id": "2606kintetsu",
+    "category": "国内",
+    "title": "近鉄・都ホテルズのおすすめ施設で使える割引クーポン",
+    "discount": "最大5,000円引",
+    "area": "三重県・京都府・大阪府・兵庫県・奈良県",
+    "regions": [
+      "三重県",
+      "京都府",
+      "大阪府",
+      "兵庫県",
+      "奈良県"
+    ],
+    "type": "宿泊・ツアー",
+    "booking_period": "2026/6/1(月) ～ 2026/11/30(月)",
+    "stay_period": "2026/6/1(月) ～ 2026/11/30(月)",
+    "store_available": true,
+    "stock_status": "配布終了",
+    "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2606kintetsu/page.asp",
+    "stock_end_reason": "",
+    "stock_remaining": 9,
+    "stock_total": 800,
+    "stock_tiers": [
+      {
+        "password": "g699",
+        "discount_amount": 5000,
+        "minimum_charge": 30000,
+        "coupon_count": 200,
+        "stock_count": 1,
+        "sold_out": false,
+        "reserve_from": "2026-06-01T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "g700",
+        "discount_amount": 3000,
+        "minimum_charge": 0,
+        "coupon_count": 500,
+        "stock_count": 8,
+        "sold_out": false,
+        "reserve_from": "2026-06-01T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      },
+      {
+        "password": "g698",
+        "discount_amount": 5000,
+        "minimum_charge": 50000,
+        "coupon_count": 100,
+        "stock_count": 0,
+        "sold_out": true,
+        "reserve_from": "2026-06-01T10:00:00+09:00",
+        "reserve_to": "2026-12-01T00:00:00+09:00",
+        "closed_by_period": false,
+        "not_started": false
+      }
+    ],
+    "stock_source": "password_stock_api",
+    "detail_data": {
+      "coupon_codes": [
+        "kinte"
+      ],
+      "passwords": [
+        "g699",
+        "g700",
+        "g698"
+      ],
+      "conditions": [],
+      "notes": [
+        "近鉄・都ホテルズ】 先着 200枚 30,000円以上のご利用で 5,000 円引 クーポンコード kinte パスワー"
+      ],
+      "booking_regions": "三重県・京都府・大阪府・兵庫県・奈良県の対象施設",
+      "usage_conditions": {
+        "宿泊対象期間": "2026/6/1(月) ～ 2026/11/30(月)",
+        "適用除外日※1": "なし",
+        "予約対象期間": "2026/6/1(月) ～ 2026/11/30(月)",
+        "予約対象地域": "三重県・京都府・大阪府・兵庫県・奈良県の対象施設",
+        "利用者条件": "JTBトラベルメンバー会員限定",
+        "利用可能箇所": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+        "居住地条件※2": "なし"
+      },
+      "eligible_users": "JTBトラベルメンバー会員限定",
+      "available_plans": [
+        "JTB宿泊プラン",
+        "るるぶトラベルプラン",
+        "JR＋宿泊プラン",
+        "飛行機＋宿泊プラン"
+      ],
+      "booking_channels": "Web予約・JTB店舗・JTB提携販売店・旅の予約センター・JTBリモートコンシェルジュ・JCBトラベル",
+      "residence_condition": "なし",
+      "departure_area": "",
+      "target_brand": "",
+      "target_products": "",
+      "discount_rules": [
+        "30,000円以上のご利用で 5,000 円引",
+        "下限代金なし 3,000 円引",
+        "50,000円以上のご利用で 5,000 円引"
+      ],
+      "booking_period": "2026/6/1(月) ～ 2026/11/30(月)",
+      "stay_period": "2026/6/1(月) ～ 2026/11/30(月)"
     },
     "article_categories": [
       "国内旅行",

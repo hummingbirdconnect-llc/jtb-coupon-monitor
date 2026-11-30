@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T07:20:44.892794+09:00",
+  "last_updated": "2026-11-30T16:02:45.731074+09:00",
   "ids": {
     "2611jtbcpnew": {
       "category": "国内",
@@ -13,7 +13,7 @@
       "title": "【ブラックフライデー】国内ツアーで使える割引クーポン",
       "discount": "最大30,000円引",
       "area": "全国",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "2611black2": {
       "category": "国内",
@@ -29,26 +29,12 @@
       "area": "全国",
       "stock_status": "配布中"
     },
-    "2610premiumcp": {
-      "category": "国内",
-      "title": "【JTBが厳選した高級旅館・ホテル予約で使える】年末年始・3連休も利用可能な国内ツアークーポン",
-      "discount": "最大5,000円引",
-      "area": "全国",
-      "stock_status": "配布終了"
-    },
     "2609young": {
       "category": "国内",
       "title": "【U-29旅応援！】　国内ツアーで使える割引クーポン＜1～3月出発＞",
       "discount": "3,000円引",
       "area": "全国",
       "stock_status": "配布中"
-    },
-    "2607jalhp": {
-      "category": "国内",
-      "title": "＜12～3月出発＞【平日出発限定】往復JAL便利用のツアーで使える割引クーポン",
-      "discount": "最大12,000円引",
-      "area": "全国",
-      "stock_status": "配布終了"
     },
     "2610airhayawari": {
       "category": "国内",
@@ -77,13 +63,6 @@
       "discount": "最大8,000円引",
       "area": "全国",
       "stock_status": "配布中"
-    },
-    "2609mercu": {
-      "category": "国内",
-      "title": "グランドメルキュール＆メルキュールホテルで使える！割引クーポン",
-      "discount": "最大5,000円引",
-      "area": "全国",
-      "stock_status": "配布終了"
     },
     "2607tokyu": {
       "category": "国内",
@@ -279,7 +258,7 @@
       "title": "【中部８県】おすすめの旅館・ホテルで使える割引クーポン",
       "discount": "最大5,000円引",
       "area": "長野県・岐阜県・静岡県・愛知県・三重県・富山県・石川県・福井県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2608notoairport": {
       "category": "国内",
@@ -294,13 +273,6 @@
       "discount": "最大15％引",
       "area": "滋賀県",
       "stock_status": "配布中"
-    },
-    "2606kintetsu": {
-      "category": "国内",
-      "title": "近鉄・都ホテルズのおすすめ施設で使える割引クーポン",
-      "discount": "最大5,000円引",
-      "area": "三重県・京都府・大阪府・兵庫県・奈良県",
-      "stock_status": "配布終了"
     },
     "2608kyotm": {
       "category": "国内",
@@ -412,14 +384,14 @@
       "title": "九州ふっこう応援割 さがキャンペーン",
       "discount": "最大50％引",
       "area": "佐賀県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2609kyushunagasaki": {
       "category": "国内",
       "title": "九州ふっこう応援割 ながさきキャンペーン",
       "discount": "最大50％引",
       "area": "長崎県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2610nagasakimarriott": {
       "category": "国内",
@@ -447,7 +419,7 @@
       "title": "鹿児島ふっこう応援割",
       "discount": "最大60％引",
       "area": "鹿児島県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2607jalka": {
       "category": "国内",
@@ -498,13 +470,6 @@
       "area": "沖縄県",
       "stock_status": "配布終了"
     },
-    "2609okinawa": {
-      "category": "国内",
-      "title": "☆【沖縄】12月～1月出発☆年末年始にも使える旅行割引クーポン",
-      "discount": "最大25,000円引",
-      "area": "沖縄県",
-      "stock_status": "配布終了"
-    },
     "2609akifuyu": {
       "category": "国内",
       "title": "JTBのおすすめ施設で使える秋冬旅割引クーポン",
@@ -512,14 +477,28 @@
       "area": "全国",
       "stock_status": "配布終了"
     },
-    "2607young": {
+    "2610premiumcp": {
       "category": "国内",
-      "title": "【U-29旅応援！】　国内ツアーで使える割引クーポン",
-      "discount": "3,000円引",
+      "title": "【JTBが厳選した高級旅館・ホテル予約で使える】年末年始・3連休も利用可能な国内ツアークーポン",
+      "discount": "最大5,000円引",
+      "area": "全国",
+      "stock_status": "配布終了"
+    },
+    "2607jalhp": {
+      "category": "国内",
+      "title": "＜12～3月出発＞【平日出発限定】往復JAL便利用のツアーで使える割引クーポン",
+      "discount": "最大12,000円引",
       "area": "全国",
       "stock_status": "配布終了"
     },
     "2604mercu": {
+      "category": "国内",
+      "title": "グランドメルキュール＆メルキュールホテルで使える！割引クーポン",
+      "discount": "最大5,000円引",
+      "area": "全国",
+      "stock_status": "配布終了"
+    },
+    "2609mercu": {
       "category": "国内",
       "title": "グランドメルキュール＆メルキュールホテルで使える！割引クーポン",
       "discount": "最大5,000円引",
@@ -538,6 +517,20 @@
       "title": "<10～12月出発>【早期割引60】共立リゾート41施設で使える割引クーポン",
       "discount": "2,000円引",
       "area": "全国",
+      "stock_status": "配布終了"
+    },
+    "2609okinawa": {
+      "category": "国内",
+      "title": "☆【沖縄】12月～1月出発☆年末年始にも使える旅行割引クーポン",
+      "discount": "最大25,000円引",
+      "area": "沖縄県",
+      "stock_status": "配布終了"
+    },
+    "2606kintetsu": {
+      "category": "国内",
+      "title": "近鉄・都ホテルズのおすすめ施設で使える割引クーポン",
+      "discount": "最大5,000円引",
+      "area": "三重県・京都府・大阪府・兵庫県・奈良県",
       "stock_status": "配布終了"
     },
     "2611sum": {
