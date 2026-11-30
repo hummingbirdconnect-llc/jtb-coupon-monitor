@@ -340,12 +340,6 @@
     "code": "mdscp"
    },
    {
-    "key": "jtb/2610premiumcp",
-    "title": "【JTBが厳選した高級旅館・ホテル予約で使える】年末年始・3連休も利用可能な国内ツアークーポン",
-    "basis": "コード一致",
-    "code": "precp"
-   },
-   {
     "key": "jtb/2601green",
     "title": "【2026年4月以降出発】往復JR新幹線グリーン車で行く　華やぎ・優雅・ラグジュアリー割引クーポン",
     "basis": "コード一致",
@@ -1928,6 +1922,11 @@
    {
     "key": "orion_tour/orion_tour-785fccd0163a61d2",
     "title": "50周年キャンペーンクーポン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "orion_tour/lead-edac7814593655416d63",
+    "title": "ブラックフライデークーポン",
     "basis": "名称一致"
    }
   ],
