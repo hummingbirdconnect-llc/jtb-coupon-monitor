@@ -1,0 +1,78 @@
+name: Welltrip reader feed
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - dashboard/latest.json
+      - .github/workflows/welltrip-reader-feed.yml
+  workflow_run:
+    workflows: ["Coupon Monitor"]
+    branches: [main]
+    types: [completed]
+  # The independent flight collector normally finishes after 08:15 JST.
+  schedule:
+    - cron: "45 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: welltrip-reader-feed
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: >-
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.event == 'workflow_dispatch'))
+    runs-on: [self-hosted, his]
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          path: reader-source
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /dashboard/latest.json
+            /dashboard/welltrip/coupons.json
+
+      - name: Build and publish the reader data from the latest committed dashboard
+        id: feed
+        working-directory: reader-source
+        env:
+          BUILDER_PATH: ${{ vars.WELLTRIP_READER_BUILDER }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          builder="$HOME/${BUILDER_PATH:?Set the reader builder path on the monitor host}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch --no-tags --depth=1 origin main
+            git checkout --detach FETCH_HEAD
+            /opt/homebrew/bin/python3 -I "$builder" --monitor "$PWD"
+            git add -- dashboard/welltrip/coupons.json
+            if git diff --cached --quiet; then
+              echo "Reader data already matches the dashboard and flight source."
+              exit 0
+            fi
+            git commit -m "Refresh Welltrip reader coupons"
+            if git push origin HEAD:refs/heads/main; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep "$attempt"
+          done
+          exit 1
+
+      - name: Rebuild the branch-based Pages site after a feed update
+        if: steps.feed.outputs.changed == 'true' || github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: /opt/homebrew/bin/gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
