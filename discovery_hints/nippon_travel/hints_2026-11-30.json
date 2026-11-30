@@ -1,0 +1,60 @@
+{
+  "provider_id": "nippon_travel",
+  "provider_label": "日本旅行",
+  "generated_at": "2026-11-30T10:14:57.882719+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 3,
+  "registered_url_count": 1,
+  "candidates": [
+    {
+      "title": "【ブラックフライデーセール】国内旅行用クーポン",
+      "kind": "coupon",
+      "found_url": "https://www.nta.co.jp/cpn/index.htm",
+      "official_url": "https://www.nta.co.jp/cpn/index.htm",
+      "official_domain_match": true,
+      "evidence": "日本旅行会員限定。JR＋宿泊・国内宿泊・飛行機＋宿泊。併用不可。",
+      "observed_date": "2026-11-30",
+      "discount": "1予約あたり最大3,000円分クーポン",
+      "period": "予約：2026年11月16日 ～ 2026年11月30日 / 出発：2026年11月17日 ～ 2027年02月28日",
+      "confidence": "high",
+      "status": "new",
+      "matched_title": ""
+    },
+    {
+      "title": "【ブラックフライデーセール】国内旅行に使える！5％割引",
+      "kind": "coupon",
+      "found_url": "https://www.nta.co.jp/cpn/index.htm",
+      "official_url": "https://www.nta.co.jp/cpn/index.htm",
+      "official_domain_match": true,
+      "evidence": "どなたでも対象。宿泊プラン、JR＋宿泊、飛行機＋宿泊。11月30日14時59分終了。",
+      "observed_date": "2026-11-30",
+      "discount": "お1人様あたり5％割引",
+      "period": "予約：2026年11月27日 ～ 2026年11月30日（14時59分まで） / 出発：2026年11月28日 ～ 2027年01月11日",
+      "confidence": "high",
+      "status": "new",
+      "matched_title": ""
+    },
+    {
+      "title": "香川県・愛媛県への旅行で使える！",
+      "kind": "coupon",
+      "found_url": "https://www.nta.co.jp/cpn/index.htm",
+      "official_url": "https://www.nta.co.jp/cpn/index.htm",
+      "official_domain_match": true,
+      "evidence": "国内宿泊・JR＋宿泊・飛行機＋宿泊。香川県・愛媛県対象。併用不可。",
+      "observed_date": "2026-11-30",
+      "discount": "おひとり様1泊10%割引 上限2,500円割引",
+      "period": "予約：2026年11月16日 ～ 2026年12月18日 / 出発：2026年11月17日 ～ 2026年12月24日",
+      "confidence": "high",
+      "status": "new",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 3,
+  "candidate_count": 3,
+  "hints_file": "discovery_hints/nippon_travel/hints_2026-11-30.json"
+}

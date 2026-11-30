@@ -1,0 +1,17 @@
+{
+  "provider_id": "jalan_pack",
+  "provider_label": "じゃらんパック",
+  "generated_at": "2026-11-30T10:14:57.882719+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "公式根拠の取得・確認が不十分。詳細は未確認一覧。",
+  "known_title_count": 4,
+  "registered_url_count": 1,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/jalan_pack/hints_2026-11-30.json"
+}
