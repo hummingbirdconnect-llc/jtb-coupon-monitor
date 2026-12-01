@@ -1,0 +1,49 @@
+{
+  "as_of": "2026-12-01",
+  "note": "本人が開いた代表ページから読んだ行。rep_to_rows.py が作る",
+  "items": [
+    {
+      "kind": "セール",
+      "title": "一休の日セール！人気宿スペシャル",
+      "discount": "",
+      "period": "2026/12/1（火）12:00 から 2026/12/9（水）12:00 まで",
+      "url": "https://www.ikyu.com/special/timesale_ikyu_sale/search",
+      "evidence": "本人が開いたページから読んだ開催期間"
+    },
+    {
+      "kind": "セール",
+      "title": "一休の日セール！ホテル・リゾートスペシャル",
+      "discount": "",
+      "period": "2026/11/9（月）12:00 から 2026/11/19（木）12:00 まで",
+      "url": "https://www.ikyu.com/special/timesale_ikyu_hr/search",
+      "evidence": "本人が開いたページから読んだ開催期間"
+    },
+    {
+      "kind": "セール",
+      "title": "一休の日セール！旅館・リゾートスペシャル",
+      "discount": "",
+      "period": "2026/11/19（木）12:00 から 2026/12/1（火）12:00 まで",
+      "url": "https://www.ikyu.com/special/timesale_ikyu_rr/search",
+      "evidence": "本人が開いたページから読んだ開催期間"
+    },
+    {
+      "kind": "セール",
+      "title": "ウルトラ7days／人気のホテル・旅館が7日間限定で全プランお得！",
+      "discount": "期間は読めていません（画像の中にあることが多い）",
+      "period": "",
+      "url": "https://www.ikyu.com/special/01/timesale_7days_ultra",
+      "evidence": "ページの文字に期間が無い。終わったセールの題が残っていることがある"
+    },
+    {
+      "kind": "初回限定",
+      "title": "一休.comを初めてご利用されるお客様限定で、最大10,000円OFFの特別クーポンをプレゼント！",
+      "discount": "",
+      "period": "12月1日正午まで",
+      "url": "https://www.ikyu.com/special/01/special_coupon",
+      "evidence": "期間の文に年が無いので、期間切れの自動の除外は効かない"
+    }
+  ],
+  "skipped": [
+    "ikkyu-campaign: 保存なし"
+  ]
+}
