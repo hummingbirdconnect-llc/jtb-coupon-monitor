@@ -1,0 +1,5806 @@
+[
+  {
+    "id": "ikkyu-1086892",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "HOTEL day by day（ホテル デイ バイ デイ） 先着20名様限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "静岡県／JR浜松駅徒歩8分",
+    "regions": [
+      "静岡県"
+    ],
+    "booking_period": "～ 2026/12/01 12:00",
+    "travel_period": "2026/12/01 ～ 2026/12/31",
+    "stay_period": "2026/12/01 ～ 2026/12/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,200円以上",
+      "先着20名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1086892",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1086892",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "HOTEL day by day（ホテル デイ バイ デイ）",
+      "hotel_url": "https://www.ikyu.com/00080588/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00080588"
+      ],
+      "accommodations": [
+        {
+          "name": "HOTEL day by day（ホテル デイ バイ デイ）",
+          "accommodation_id": "00080588",
+          "prefecture": "静岡県",
+          "area": "JR浜松駅徒歩8分",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "先着20名様限定 1,000円OFFクーポン",
+      "min_amount": 10200,
+      "expired_at": "2026-12-01T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2026-12-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137558",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "龍宮城スパ・ホテル三日月 富士見亭 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "千葉県／木更津",
+    "regions": [
+      "千葉県"
+    ],
+    "booking_period": "～ 2026/12/01 12:00",
+    "travel_period": "2026/11/24 ～ 2026/12/23",
+    "stay_period": "2026/11/24 ～ 2026/12/23",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額50,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137558",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137558",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "龍宮城スパ・ホテル三日月 富士見亭",
+      "hotel_url": "https://www.ikyu.com/00002330/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002330"
+      ],
+      "accommodations": [
+        {
+          "name": "龍宮城スパ・ホテル三日月 富士見亭",
+          "accommodation_id": "00002330",
+          "prefecture": "千葉県",
+          "area": "木更津",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "5,000円OFFクーポン",
+      "min_amount": 50000,
+      "expired_at": "2026-12-01T12:00:00+09:00",
+      "checkout_begin": "2026-11-24T00:00:00+09:00",
+      "checkout_end": "2026-12-23T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137560",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "龍宮城スパ・ホテル三日月 富士見亭 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "千葉県／木更津",
+    "regions": [
+      "千葉県"
+    ],
+    "booking_period": "～ 2026/12/04 12:00",
+    "travel_period": "2027/01/07 ～ 2027/03/18",
+    "stay_period": "2027/01/07 ～ 2027/03/18",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額50,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137560",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137560",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "龍宮城スパ・ホテル三日月 富士見亭",
+      "hotel_url": "https://www.ikyu.com/00002330/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002330"
+      ],
+      "accommodations": [
+        {
+          "name": "龍宮城スパ・ホテル三日月 富士見亭",
+          "accommodation_id": "00002330",
+          "prefecture": "千葉県",
+          "area": "木更津",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "5,000円OFFクーポン",
+      "min_amount": 50000,
+      "expired_at": "2026-12-04T12:00:00+09:00",
+      "checkout_begin": "2027-01-07T00:00:00+09:00",
+      "checkout_end": "2027-03-18T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1132522",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "レジーナリゾート箱根雲外荘 先着10名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "神奈川県／箱根・強羅温泉",
+    "regions": [
+      "神奈川県"
+    ],
+    "booking_period": "～ 2026/12/07 12:00",
+    "travel_period": "2026/11/06 ～ 2026/12/07",
+    "stay_period": "2026/11/06 ～ 2026/12/07",
+    "coupon_codes": [],
+    "conditions": [
+      "先着10名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1132522",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1132522",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "レジーナリゾート箱根雲外荘",
+      "hotel_url": "https://www.ikyu.com/00002095/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002095"
+      ],
+      "accommodations": [
+        {
+          "name": "レジーナリゾート箱根雲外荘",
+          "accommodation_id": "00002095",
+          "prefecture": "神奈川県",
+          "area": "箱根・強羅温泉",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着10名様限定 5,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-07T12:00:00+09:00",
+      "checkout_begin": "2026-11-06T00:00:00+09:00",
+      "checkout_end": "2026-12-07T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1144644",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ポルタイン弁天町 先着50名様限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "大阪府／弁天町駅より徒歩にて約1分",
+    "regions": [
+      "大阪府"
+    ],
+    "booking_period": "～ 2026/12/10 12:00",
+    "travel_period": "2026/11/26 ～ 2027/06/30",
+    "stay_period": "2026/11/26 ～ 2027/06/30",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "先着50名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1144644",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1144644",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ポルタイン弁天町",
+      "hotel_url": "https://www.ikyu.com/00081656/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00081656"
+      ],
+      "accommodations": [
+        {
+          "name": "ポルタイン弁天町",
+          "accommodation_id": "00081656",
+          "prefecture": "大阪府",
+          "area": "弁天町駅より徒歩にて約1分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着50名様限定 1,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-10T12:00:00+09:00",
+      "checkout_begin": "2026-11-26T00:00:00+09:00",
+      "checkout_end": "2027-06-30T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1132271",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "EKVOLI MARINA VILLA, Isumi Garden 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "千葉県／いすみ市",
+    "regions": [
+      "千葉県"
+    ],
+    "booking_period": "～ 2026/12/24 12:00",
+    "travel_period": "2026/11/05 ～ 2026/12/24",
+    "stay_period": "2026/11/05 ～ 2026/12/24",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1132271",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1132271",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "EKVOLI MARINA VILLA, Isumi Garden",
+      "hotel_url": "https://www.ikyu.com/00052292/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00052292"
+      ],
+      "accommodations": [
+        {
+          "name": "EKVOLI MARINA VILLA, Isumi Garden",
+          "accommodation_id": "00052292",
+          "prefecture": "千葉県",
+          "area": "いすみ市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "10,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2026-12-24T12:00:00+09:00",
+      "checkout_begin": "2026-11-05T00:00:00+09:00",
+      "checkout_end": "2026-12-24T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1146175",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ベストウェスタン沖縄恩納ビーチ 先着30名様限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／恩納村",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2026/12/24 12:00",
+    "travel_period": "2026/11/29 ～ 2026/12/29",
+    "stay_period": "2026/11/29 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1146175",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1146175",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ベストウェスタン沖縄恩納ビーチ",
+      "hotel_url": "https://www.ikyu.com/00030136/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030136"
+      ],
+      "accommodations": [
+        {
+          "name": "ベストウェスタン沖縄恩納ビーチ",
+          "accommodation_id": "00030136",
+          "prefecture": "沖縄県",
+          "area": "恩納村",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着30名様限定 3,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-24T12:00:00+09:00",
+      "checkout_begin": "2026-11-29T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1025684",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "クリスタルサウナ 7,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "7,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／宮古島市",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/06/10 ～ 2026/12/31",
+    "stay_period": "2026/06/10 ～ 2026/12/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1025684",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1025684",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "クリスタルサウナ",
+      "hotel_url": "https://www.ikyu.com/00052513/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00052513"
+      ],
+      "accommodations": [
+        {
+          "name": "クリスタルサウナ",
+          "accommodation_id": "00052513",
+          "prefecture": "沖縄県",
+          "area": "宮古島市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "7,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-06-10T00:00:00+09:00",
+      "checkout_end": "2026-12-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1115111",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAクラウンプラザホテル秋田 by IHG 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "秋田県／JR秋田駅西口徒歩3分",
+    "regions": [
+      "秋田県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/12/01 ～ 2027/02/28",
+    "stay_period": "2026/12/01 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額15,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1115111",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1115111",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAクラウンプラザホテル秋田 by IHG",
+      "hotel_url": "https://www.ikyu.com/00000349/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000349"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAクラウンプラザホテル秋田 by IHG",
+          "accommodation_id": "00000349",
+          "prefecture": "秋田県",
+          "area": "JR秋田駅西口徒歩3分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 15000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141044",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "フェリスヴィラスイート伊良部島・佐和田 先着10名様限定 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／伊良部島",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2027/02/19 12:00",
+    "travel_period": "2027/01/06 ～ 2027/02/28",
+    "stay_period": "2027/01/06 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "先着10名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141044",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141044",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "フェリスヴィラスイート伊良部島・佐和田",
+      "hotel_url": "https://www.ikyu.com/00050234/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00050234"
+      ],
+      "accommodations": [
+        {
+          "name": "フェリスヴィラスイート伊良部島・佐和田",
+          "accommodation_id": "00050234",
+          "prefecture": "沖縄県",
+          "area": "伊良部島",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着10名様限定 10,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2027-02-19T12:00:00+09:00",
+      "checkout_begin": "2027-01-06T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141058",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG 4,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "4,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "長野県／日向山高原",
+    "regions": [
+      "長野県"
+    ],
+    "booking_period": "～ 2026/12/02 12:00",
+    "travel_period": "2026/11/25 ～ 2027/04/14",
+    "stay_period": "2026/11/25 ～ 2027/04/14",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額20,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141058",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141058",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+      "hotel_url": "https://www.ikyu.com/00000969/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000969"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+          "accommodation_id": "00000969",
+          "prefecture": "長野県",
+          "area": "日向山高原",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "4,000円OFFクーポン",
+      "min_amount": 20000,
+      "expired_at": "2026-12-02T12:00:00+09:00",
+      "checkout_begin": "2026-11-25T00:00:00+09:00",
+      "checkout_end": "2027-04-14T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141059",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "長野県／日向山高原",
+    "regions": [
+      "長野県"
+    ],
+    "booking_period": "～ 2026/12/02 12:00",
+    "travel_period": "2026/11/25 ～ 2027/04/14",
+    "stay_period": "2026/11/25 ～ 2027/04/14",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額40,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141059",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141059",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+      "hotel_url": "https://www.ikyu.com/00000969/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000969"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+          "accommodation_id": "00000969",
+          "prefecture": "長野県",
+          "area": "日向山高原",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "10,000円OFFクーポン",
+      "min_amount": 40000,
+      "expired_at": "2026-12-02T12:00:00+09:00",
+      "checkout_begin": "2026-11-25T00:00:00+09:00",
+      "checkout_end": "2027-04-14T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141061",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG 15,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "15,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "長野県／日向山高原",
+    "regions": [
+      "長野県"
+    ],
+    "booking_period": "～ 2026/12/02 12:00",
+    "travel_period": "2026/11/25 ～ 2027/04/14",
+    "stay_period": "2026/11/25 ～ 2027/04/14",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額60,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141061",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141061",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+      "hotel_url": "https://www.ikyu.com/00000969/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000969"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+          "accommodation_id": "00000969",
+          "prefecture": "長野県",
+          "area": "日向山高原",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "15,000円OFFクーポン",
+      "min_amount": 60000,
+      "expired_at": "2026-12-02T12:00:00+09:00",
+      "checkout_begin": "2026-11-25T00:00:00+09:00",
+      "checkout_end": "2027-04-14T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141062",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG 20,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "20,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "長野県／日向山高原",
+    "regions": [
+      "長野県"
+    ],
+    "booking_period": "～ 2026/12/02 12:00",
+    "travel_period": "2026/11/25 ～ 2027/04/14",
+    "stay_period": "2026/11/25 ～ 2027/04/14",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額80,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141062",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141062",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+      "hotel_url": "https://www.ikyu.com/00000969/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000969"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAホリデイ・イン リゾート信濃大町くろよん by IHG",
+          "accommodation_id": "00000969",
+          "prefecture": "長野県",
+          "area": "日向山高原",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "20,000円OFFクーポン",
+      "min_amount": 80000,
+      "expired_at": "2026-12-02T12:00:00+09:00",
+      "checkout_begin": "2026-11-25T00:00:00+09:00",
+      "checkout_end": "2027-04-14T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1136109",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "アゴーラ 京都烏丸 枚数限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／烏丸駅／四条駅徒歩6分",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2026/12/03 12:00",
+    "travel_period": "2026/11/12 ～ 2026/12/29",
+    "stay_period": "2026/11/12 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額30,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1136109",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1136109",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "アゴーラ 京都烏丸",
+      "hotel_url": "https://www.ikyu.com/00082233/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082233"
+      ],
+      "accommodations": [
+        {
+          "name": "アゴーラ 京都烏丸",
+          "accommodation_id": "00082233",
+          "prefecture": "京都府",
+          "area": "烏丸駅／四条駅徒歩6分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 3,000円OFFクーポン",
+      "min_amount": 30000,
+      "expired_at": "2026-12-03T12:00:00+09:00",
+      "checkout_begin": "2026-11-12T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1136111",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "アゴーラ 京都烏丸 枚数限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／烏丸駅／四条駅徒歩6分",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2026/12/03 12:00",
+    "travel_period": "2026/11/12 ～ 2026/12/29",
+    "stay_period": "2026/11/12 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額20,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1136111",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1136111",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "アゴーラ 京都烏丸",
+      "hotel_url": "https://www.ikyu.com/00082233/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082233"
+      ],
+      "accommodations": [
+        {
+          "name": "アゴーラ 京都烏丸",
+          "accommodation_id": "00082233",
+          "prefecture": "京都府",
+          "area": "烏丸駅／四条駅徒歩6分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 2,000円OFFクーポン",
+      "min_amount": 20000,
+      "expired_at": "2026-12-03T12:00:00+09:00",
+      "checkout_begin": "2026-11-12T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1136112",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "アゴーラ 京都四条 枚数限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／烏丸駅／四条駅徒歩7分",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2026/12/03 12:00",
+    "travel_period": "2026/11/12 ～ 2026/12/29",
+    "stay_period": "2026/11/12 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額30,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1136112",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1136112",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "アゴーラ 京都四条",
+      "hotel_url": "https://www.ikyu.com/00082232/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082232"
+      ],
+      "accommodations": [
+        {
+          "name": "アゴーラ 京都四条",
+          "accommodation_id": "00082232",
+          "prefecture": "京都府",
+          "area": "烏丸駅／四条駅徒歩7分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 3,000円OFFクーポン",
+      "min_amount": 30000,
+      "expired_at": "2026-12-03T12:00:00+09:00",
+      "checkout_begin": "2026-11-12T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1136113",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "アゴーラ 京都四条 枚数限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／烏丸駅／四条駅徒歩7分",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2026/12/03 12:00",
+    "travel_period": "2026/11/20 ～ 2026/12/29",
+    "stay_period": "2026/11/20 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額20,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1136113",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1136113",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "アゴーラ 京都四条",
+      "hotel_url": "https://www.ikyu.com/00082232/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082232"
+      ],
+      "accommodations": [
+        {
+          "name": "アゴーラ 京都四条",
+          "accommodation_id": "00082232",
+          "prefecture": "京都府",
+          "area": "烏丸駅／四条駅徒歩7分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 2,000円OFFクーポン",
+      "min_amount": 20000,
+      "expired_at": "2026-12-03T12:00:00+09:00",
+      "checkout_begin": "2026-11-20T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1146185",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAインターコンチネンタル別府リゾート＆スパ by IHG 先着30名様限定 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "大分県／別府市",
+    "regions": [
+      "大分県"
+    ],
+    "booking_period": "～ 2026/12/05 12:00",
+    "travel_period": "2026/11/28 ～ 2026/12/30",
+    "stay_period": "2026/11/28 ～ 2026/12/30",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1146185",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1146185",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAインターコンチネンタル別府リゾート＆スパ by IHG",
+      "hotel_url": "https://www.ikyu.com/00002626/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002626"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAインターコンチネンタル別府リゾート＆スパ by IHG",
+          "accommodation_id": "00002626",
+          "prefecture": "大分県",
+          "area": "別府市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着30名様限定 10,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2026-12-05T12:00:00+09:00",
+      "checkout_begin": "2026-11-28T00:00:00+09:00",
+      "checkout_end": "2026-12-30T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1144542",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ベストウェスタン沖縄恩納ビーチ 先着30名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／恩納村",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2026/12/06 12:00",
+    "travel_period": "2027/01/02 ～ 2027/01/31",
+    "stay_period": "2027/01/02 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1144542",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1144542",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ベストウェスタン沖縄恩納ビーチ",
+      "hotel_url": "https://www.ikyu.com/00030136/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030136"
+      ],
+      "accommodations": [
+        {
+          "name": "ベストウェスタン沖縄恩納ビーチ",
+          "accommodation_id": "00030136",
+          "prefecture": "沖縄県",
+          "area": "恩納村",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着30名様限定 5,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-06T12:00:00+09:00",
+      "checkout_begin": "2027-01-02T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1145092",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "アーバンホテル京都 先着30名様限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／京都駅八条口より車で8分",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2026/12/06 12:00",
+    "travel_period": "2026/11/25 ～ 2027/01/31",
+    "stay_period": "2026/11/25 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額15,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145092",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1145092",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "アーバンホテル京都",
+      "hotel_url": "https://www.ikyu.com/00081101/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00081101"
+      ],
+      "accommodations": [
+        {
+          "name": "アーバンホテル京都",
+          "accommodation_id": "00081101",
+          "prefecture": "京都府",
+          "area": "京都駅八条口より車で8分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着30名様限定 2,000円OFFクーポン",
+      "min_amount": 15000,
+      "expired_at": "2026-12-06T12:00:00+09:00",
+      "checkout_begin": "2026-11-25T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1128133",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "はなれ宿 善積 枚数限定 8,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "8,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "静岡県／伊豆高原",
+    "regions": [
+      "静岡県"
+    ],
+    "booking_period": "～ 2026/12/08 12:00",
+    "travel_period": "2026/11/01 ～ 2026/12/18",
+    "stay_period": "2026/11/01 ～ 2026/12/18",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額58,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1128133",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1128133",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "はなれ宿 善積",
+      "hotel_url": "https://www.ikyu.com/00001042/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001042"
+      ],
+      "accommodations": [
+        {
+          "name": "はなれ宿 善積",
+          "accommodation_id": "00001042",
+          "prefecture": "静岡県",
+          "area": "伊豆高原",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "枚数限定 8,000円OFFクーポン",
+      "min_amount": 58000,
+      "expired_at": "2026-12-08T12:00:00+09:00",
+      "checkout_begin": "2026-11-01T00:00:00+09:00",
+      "checkout_end": "2026-12-18T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1132481",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "イビス スタイルズ 札幌 先着50名様限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "北海道／地下鉄中島公園駅1番・2番出口徒歩2分",
+    "regions": [
+      "北海道"
+    ],
+    "booking_period": "～ 2026/12/08 12:00",
+    "travel_period": "2026/11/06 ～ 2026/12/08",
+    "stay_period": "2026/11/06 ～ 2026/12/08",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額5,000円以上",
+      "先着50名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1132481",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1132481",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "イビス スタイルズ 札幌",
+      "hotel_url": "https://www.ikyu.com/00080574/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00080574"
+      ],
+      "accommodations": [
+        {
+          "name": "イビス スタイルズ 札幌",
+          "accommodation_id": "00080574",
+          "prefecture": "北海道",
+          "area": "地下鉄中島公園駅1番・2番出口徒歩2分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着50名様限定 1,000円OFFクーポン",
+      "min_amount": 5000,
+      "expired_at": "2026-12-08T12:00:00+09:00",
+      "checkout_begin": "2026-11-06T00:00:00+09:00",
+      "checkout_end": "2026-12-08T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137076",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "センチュリーマリーナ函館 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "北海道／函館市",
+    "regions": [
+      "北海道"
+    ],
+    "booking_period": "～ 2026/12/08 12:00",
+    "travel_period": "2026/11/20 ～ 2027/11/10",
+    "stay_period": "2026/11/20 ～ 2027/11/10",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137076",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137076",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "センチュリーマリーナ函館",
+      "hotel_url": "https://www.ikyu.com/00002599/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002599"
+      ],
+      "accommodations": [
+        {
+          "name": "センチュリーマリーナ函館",
+          "accommodation_id": "00002599",
+          "prefecture": "北海道",
+          "area": "函館市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "1,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-08T12:00:00+09:00",
+      "checkout_begin": "2026-11-20T00:00:00+09:00",
+      "checkout_end": "2027-11-10T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137077",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "センチュリーマリーナ函館 1,500円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,500円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "北海道／函館市",
+    "regions": [
+      "北海道"
+    ],
+    "booking_period": "～ 2026/12/08 12:00",
+    "travel_period": "2026/11/20 ～ 2027/11/10",
+    "stay_period": "2026/11/20 ～ 2027/11/10",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額20,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137077",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137077",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "センチュリーマリーナ函館",
+      "hotel_url": "https://www.ikyu.com/00002599/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002599"
+      ],
+      "accommodations": [
+        {
+          "name": "センチュリーマリーナ函館",
+          "accommodation_id": "00002599",
+          "prefecture": "北海道",
+          "area": "函館市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "1,500円OFFクーポン",
+      "min_amount": 20000,
+      "expired_at": "2026-12-08T12:00:00+09:00",
+      "checkout_begin": "2026-11-20T00:00:00+09:00",
+      "checkout_end": "2027-11-10T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137078",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "センチュリーマリーナ函館 1,750円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,750円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "北海道／函館市",
+    "regions": [
+      "北海道"
+    ],
+    "booking_period": "～ 2026/12/08 12:00",
+    "travel_period": "2026/11/20 ～ 2027/11/10",
+    "stay_period": "2026/11/20 ～ 2027/11/10",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額25,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137078",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137078",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "センチュリーマリーナ函館",
+      "hotel_url": "https://www.ikyu.com/00002599/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002599"
+      ],
+      "accommodations": [
+        {
+          "name": "センチュリーマリーナ函館",
+          "accommodation_id": "00002599",
+          "prefecture": "北海道",
+          "area": "函館市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "1,750円OFFクーポン",
+      "min_amount": 25000,
+      "expired_at": "2026-12-08T12:00:00+09:00",
+      "checkout_begin": "2026-11-20T00:00:00+09:00",
+      "checkout_end": "2027-11-10T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137080",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "センチュリーマリーナ函館 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "北海道／函館市",
+    "regions": [
+      "北海道"
+    ],
+    "booking_period": "～ 2026/12/08 12:00",
+    "travel_period": "2026/11/20 ～ 2027/11/10",
+    "stay_period": "2026/11/20 ～ 2027/11/10",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額55,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137080",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137080",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "センチュリーマリーナ函館",
+      "hotel_url": "https://www.ikyu.com/00002599/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002599"
+      ],
+      "accommodations": [
+        {
+          "name": "センチュリーマリーナ函館",
+          "accommodation_id": "00002599",
+          "prefecture": "北海道",
+          "area": "函館市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "3,000円OFFクーポン",
+      "min_amount": 55000,
+      "expired_at": "2026-12-08T12:00:00+09:00",
+      "checkout_begin": "2026-11-20T00:00:00+09:00",
+      "checkout_end": "2027-11-10T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137141",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAインターコンチネンタル安比高原リゾート by IHG 15,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "15,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "岩手県／安比高原",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "～ 2026/12/09 12:00",
+    "travel_period": "2026/11/19 ～ 2027/04/17",
+    "stay_period": "2026/11/19 ～ 2027/04/17",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額80,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137141",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137141",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAインターコンチネンタル安比高原リゾート by IHG",
+      "hotel_url": "https://www.ikyu.com/00002959/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002959"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAインターコンチネンタル安比高原リゾート by IHG",
+          "accommodation_id": "00002959",
+          "prefecture": "岩手県",
+          "area": "安比高原",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "15,000円OFFクーポン",
+      "min_amount": 80000,
+      "expired_at": "2026-12-09T12:00:00+09:00",
+      "checkout_begin": "2026-11-19T00:00:00+09:00",
+      "checkout_end": "2027-04-17T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137142",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAインターコンチネンタル安比高原リゾート by IHG 20,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "20,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "岩手県／安比高原",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "～ 2026/12/09 12:00",
+    "travel_period": "2026/11/19 ～ 2027/04/17",
+    "stay_period": "2026/11/19 ～ 2027/04/17",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額200,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137142",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137142",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAインターコンチネンタル安比高原リゾート by IHG",
+      "hotel_url": "https://www.ikyu.com/00002959/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002959"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAインターコンチネンタル安比高原リゾート by IHG",
+          "accommodation_id": "00002959",
+          "prefecture": "岩手県",
+          "area": "安比高原",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "20,000円OFFクーポン",
+      "min_amount": 200000,
+      "expired_at": "2026-12-09T12:00:00+09:00",
+      "checkout_begin": "2026-11-19T00:00:00+09:00",
+      "checkout_end": "2027-04-17T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137143",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAインターコンチネンタル安比高原リゾート by IHG 30,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "30,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "岩手県／安比高原",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "～ 2026/12/09 12:00",
+    "travel_period": "2026/11/19 ～ 2027/04/17",
+    "stay_period": "2026/11/19 ～ 2027/04/17",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額300,000円以上",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137143",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137143",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAインターコンチネンタル安比高原リゾート by IHG",
+      "hotel_url": "https://www.ikyu.com/00002959/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002959"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAインターコンチネンタル安比高原リゾート by IHG",
+          "accommodation_id": "00002959",
+          "prefecture": "岩手県",
+          "area": "安比高原",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "30,000円OFFクーポン",
+      "min_amount": 300000,
+      "expired_at": "2026-12-09T12:00:00+09:00",
+      "checkout_begin": "2026-11-19T00:00:00+09:00",
+      "checkout_end": "2027-04-17T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141140",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ホテルインディゴ犬山有楽苑 by IHG 先着50名様限定 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "愛知県／犬山市",
+    "regions": [
+      "愛知県"
+    ],
+    "booking_period": "～ 2026/12/09 12:00",
+    "travel_period": "2026/12/01 ～ 2027/03/31",
+    "stay_period": "2026/12/01 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額70,000円以上",
+      "先着50名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141140",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141140",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ホテルインディゴ犬山有楽苑 by IHG",
+      "hotel_url": "https://www.ikyu.com/00002942/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002942"
+      ],
+      "accommodations": [
+        {
+          "name": "ホテルインディゴ犬山有楽苑 by IHG",
+          "accommodation_id": "00002942",
+          "prefecture": "愛知県",
+          "area": "犬山市",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "先着50名様限定 10,000円OFFクーポン",
+      "min_amount": 70000,
+      "expired_at": "2026-12-09T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141141",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ホテルインディゴ犬山有楽苑 by IHG 先着50名様限定 7,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "7,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "愛知県／犬山市",
+    "regions": [
+      "愛知県"
+    ],
+    "booking_period": "～ 2026/12/09 12:00",
+    "travel_period": "2026/12/01 ～ 2027/03/31",
+    "stay_period": "2026/12/01 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額50,000円以上",
+      "先着50名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141141",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141141",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ホテルインディゴ犬山有楽苑 by IHG",
+      "hotel_url": "https://www.ikyu.com/00002942/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002942"
+      ],
+      "accommodations": [
+        {
+          "name": "ホテルインディゴ犬山有楽苑 by IHG",
+          "accommodation_id": "00002942",
+          "prefecture": "愛知県",
+          "area": "犬山市",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "先着50名様限定 7,000円OFFクーポン",
+      "min_amount": 50000,
+      "expired_at": "2026-12-09T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1145489",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ホテルニューオータニ大阪 枚数限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "大阪府／大阪城公園・京橋",
+    "regions": [
+      "大阪府"
+    ],
+    "booking_period": "～ 2026/12/10 12:00",
+    "travel_period": "2026/11/27 ～ 2027/03/31",
+    "stay_period": "2026/11/27 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額40,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145489",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1145489",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ホテルニューオータニ大阪",
+      "hotel_url": "https://www.ikyu.com/00000432/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000432"
+      ],
+      "accommodations": [
+        {
+          "name": "ホテルニューオータニ大阪",
+          "accommodation_id": "00000432",
+          "prefecture": "大阪府",
+          "area": "大阪城公園・京橋",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 2,000円OFFクーポン",
+      "min_amount": 40000,
+      "expired_at": "2026-12-10T12:00:00+09:00",
+      "checkout_begin": "2026-11-27T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1144554",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ガーデンテラス佐賀ホテル＆リゾート 先着30名様限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "佐賀県／佐賀市",
+    "regions": [
+      "佐賀県"
+    ],
+    "booking_period": "～ 2026/12/18 12:00",
+    "travel_period": "2026/12/01 ～ 2027/02/28",
+    "stay_period": "2026/12/01 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "先着30名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1144554",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1144554",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ガーデンテラス佐賀ホテル＆リゾート",
+      "hotel_url": "https://www.ikyu.com/00002534/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002534"
+      ],
+      "accommodations": [
+        {
+          "name": "ガーデンテラス佐賀ホテル＆リゾート",
+          "accommodation_id": "00002534",
+          "prefecture": "佐賀県",
+          "area": "佐賀市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着30名様限定 3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-18T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1144558",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "うらり 武雄 Garden Terrace Spa Resorts 先着10名様限定 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "佐賀県／武雄市",
+    "regions": [
+      "佐賀県"
+    ],
+    "booking_period": "～ 2026/12/18 12:00",
+    "travel_period": "2027/01/03 ～ 2027/03/31",
+    "stay_period": "2027/01/03 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "先着10名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1144558",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1144558",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "うらり 武雄 Garden Terrace Spa Resorts",
+      "hotel_url": "https://www.ikyu.com/00003079/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00003079"
+      ],
+      "accommodations": [
+        {
+          "name": "うらり 武雄 Garden Terrace Spa Resorts",
+          "accommodation_id": "00003079",
+          "prefecture": "佐賀県",
+          "area": "武雄市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着10名様限定 10,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2026-12-18T12:00:00+09:00",
+      "checkout_begin": "2027-01-03T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1140483",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ILUVIO Resort Motobu 先着20名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／国頭郡",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2026/12/20 12:00",
+    "travel_period": "2026/11/20 ～ 2027/03/31",
+    "stay_period": "2026/11/20 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額130,000円以上",
+      "先着20名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1140483",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1140483",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ILUVIO Resort Motobu",
+      "hotel_url": "https://www.ikyu.com/00052215/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00052215"
+      ],
+      "accommodations": [
+        {
+          "name": "ILUVIO Resort Motobu",
+          "accommodation_id": "00052215",
+          "prefecture": "沖縄県",
+          "area": "国頭郡",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着20名様限定 5,000円OFFクーポン",
+      "min_amount": 130000,
+      "expired_at": "2026-12-20T12:00:00+09:00",
+      "checkout_begin": "2026-11-20T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137604",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "雪月花別邸 翠雲（共立リゾート） 先着45名様限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "神奈川県／強羅温泉",
+    "regions": [
+      "神奈川県"
+    ],
+    "booking_period": "～ 2026/12/23 12:00",
+    "travel_period": "2026/12/01 ～ 2026/12/31",
+    "stay_period": "2026/12/01 ～ 2026/12/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額50,000円以上",
+      "先着45名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137604",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137604",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "雪月花別邸 翠雲（共立リゾート）",
+      "hotel_url": "https://www.ikyu.com/00002608/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002608"
+      ],
+      "accommodations": [
+        {
+          "name": "雪月花別邸 翠雲（共立リゾート）",
+          "accommodation_id": "00002608",
+          "prefecture": "神奈川県",
+          "area": "強羅温泉",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着45名様限定 2,000円OFFクーポン",
+      "min_amount": 50000,
+      "expired_at": "2026-12-23T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2026-12-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137627",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "VILLA BRAMARE 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "北海道／北広島市",
+    "regions": [
+      "北海道"
+    ],
+    "booking_period": "～ 2026/12/24 12:00",
+    "travel_period": "2026/11/15 ～ 2026/12/24",
+    "stay_period": "2026/11/15 ～ 2026/12/24",
+    "coupon_codes": [],
+    "conditions": [
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137627",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137627",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "VILLA BRAMARE",
+      "hotel_url": "https://www.ikyu.com/00051620/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00051620"
+      ],
+      "accommodations": [
+        {
+          "name": "VILLA BRAMARE",
+          "accommodation_id": "00051620",
+          "prefecture": "北海道",
+          "area": "北広島市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-24T12:00:00+09:00",
+      "checkout_begin": "2026-11-15T00:00:00+09:00",
+      "checkout_end": "2026-12-24T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1139422",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ソラーレ ホテルズ アンド リゾーツ 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／京都市",
+    "regions": [
+      "京都府",
+      "広島県",
+      "東京都",
+      "大阪府",
+      "静岡県",
+      "愛知県",
+      "石川県",
+      "福岡県",
+      "岐阜県",
+      "北海道",
+      "沖縄県",
+      "千葉県",
+      "山形県",
+      "埼玉県",
+      "熊本県",
+      "神奈川県"
+    ],
+    "booking_period": "～ 2026/12/24 12:00",
+    "travel_period": "2026/11/26 ～ 2027/02/28",
+    "stay_period": "2026/11/26 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額8,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "対象施設34軒（グループ共通）",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1139422",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1139422",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ソラーレ ホテルズ アンド リゾーツ",
+      "hotel_url": "https://www.ikyu.com/00003109/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00003109",
+        "00080090",
+        "00080871",
+        "00081349",
+        "00081395",
+        "00081403",
+        "00081410",
+        "00081430",
+        "00081546",
+        "00081607",
+        "00081653",
+        "00081746",
+        "00082193",
+        "00082275",
+        "00082359",
+        "00082370",
+        "00082376",
+        "00082378",
+        "00082391",
+        "00082395",
+        "00082446",
+        "00082451",
+        "00082546",
+        "00082628",
+        "00082630",
+        "00082653",
+        "00082692",
+        "00082824",
+        "00901017",
+        "00901018",
+        "00913225",
+        "00913787",
+        "00914010",
+        "00920980"
+      ],
+      "accommodations": [
+        {
+          "name": "ロワジールホテル京都東寺",
+          "accommodation_id": "00003109",
+          "prefecture": "京都府",
+          "area": "京都市",
+          "large_area": "西日本"
+        },
+        {
+          "name": "チサンホテル広島",
+          "accommodation_id": "00080090",
+          "prefecture": "広島県",
+          "area": "広島駅より路面電車「銀山町駅」徒歩1分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "チサンホテル蒲田",
+          "accommodation_id": "00080871",
+          "prefecture": "東京都",
+          "area": "JR「蒲田駅」南口より徒歩3分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "ホテル・アンドルームス大阪本町",
+          "accommodation_id": "00081349",
+          "prefecture": "大阪府",
+          "area": "地下鉄四つ橋線 本町駅25番出口 徒歩4",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ハタゴイン静岡吉田インター",
+          "accommodation_id": "00081395",
+          "prefecture": "静岡県",
+          "area": "東名高速道路「吉田IC」より車で2分",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ONE＠Tokyo by insomnia",
+          "accommodation_id": "00081403",
+          "prefecture": "東京都",
+          "area": "押上駅から徒歩3分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "ハタゴイン関西空港",
+          "accommodation_id": "00081410",
+          "prefecture": "大阪府",
+          "area": "「りんくうタウン駅」徒歩7分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ランプライトブックスホテル名古屋",
+          "accommodation_id": "00081430",
+          "prefecture": "愛知県",
+          "area": "東山線「伏見駅」10番出口より徒歩3分",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ホテル・アンドルームス名古屋栄",
+          "accommodation_id": "00081546",
+          "prefecture": "愛知県",
+          "area": "名城線・桜通線「久屋大通駅」より徒歩5分",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ホテル・アンドルームス新大阪",
+          "accommodation_id": "00081607",
+          "prefecture": "大阪府",
+          "area": "「新大阪」駅4番出口より徒歩6分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ザ・スクエアホテル金沢",
+          "accommodation_id": "00081653",
+          "prefecture": "石川県",
+          "area": "「武蔵ヶ辻・近江町市場」下車、徒歩1分",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ホテル・アンドルームス名古屋伏見",
+          "accommodation_id": "00081746",
+          "prefecture": "愛知県",
+          "area": "「丸の内駅」下車6番出口より徒歩2分",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ホテル・アンドルームス京都七条",
+          "accommodation_id": "00082193",
+          "prefecture": "京都府",
+          "area": "JR京都駅中央口(烏丸口)徒歩5分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "アクセス・バイ・ロワジールホテル名古屋",
+          "accommodation_id": "00082275",
+          "prefecture": "愛知県",
+          "area": "栄駅徒歩5分",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ランプライトブックスホテル福岡",
+          "accommodation_id": "00082359",
+          "prefecture": "福岡県",
+          "area": "天神駅徒歩8分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "チサングランド高山",
+          "accommodation_id": "00082370",
+          "prefecture": "岐阜県",
+          "area": "高山駅徒歩1分",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ランプライトブックスホテル札幌",
+          "accommodation_id": "00082376",
+          "prefecture": "北海道",
+          "area": "大通駅徒歩9分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "ロワジールホテル品川シーサイド",
+          "accommodation_id": "00082378",
+          "prefecture": "東京都",
+          "area": "品川シーサイド駅徒歩2分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "チサンスタンダード大阪新今宮",
+          "accommodation_id": "00082391",
+          "prefecture": "大阪府",
+          "area": "新今宮駅徒歩1分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ホテル・アンドルームス那覇ポート",
+          "accommodation_id": "00082395",
+          "prefecture": "沖縄県",
+          "area": "旭橋駅徒歩10分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ホテル・アンドルームス札幌すすきの",
+          "accommodation_id": "00082446",
+          "prefecture": "北海道",
+          "area": "豊水すすきの駅徒歩2分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "チサンプレミアム京都九条",
+          "accommodation_id": "00082451",
+          "prefecture": "京都府",
+          "area": "九条駅徒歩8分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "インソムニア京都御池",
+          "accommodation_id": "00082546",
+          "prefecture": "京都府",
+          "area": "烏丸御池駅徒歩1分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ロイヤルパインズホテル千葉",
+          "accommodation_id": "00082628",
+          "prefecture": "千葉県",
+          "area": "JR「千葉」駅東口より徒歩9分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "ロワジールホテルクラシックガーデン京都三条",
+          "accommodation_id": "00082630",
+          "prefecture": "京都府",
+          "area": "「烏丸御池駅」6番出口より徒歩1分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ロイヤルパインズホテル米沢",
+          "accommodation_id": "00082653",
+          "prefecture": "山形県",
+          "area": "米沢駅より車で5分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "IN THE LIBRARY hotel and books TOKOROZAWA",
+          "accommodation_id": "00082692",
+          "prefecture": "埼玉県",
+          "area": "所沢市",
+          "large_area": "東日本"
+        },
+        {
+          "name": "亀の湯 by HATAGO INN",
+          "accommodation_id": "00082824",
+          "prefecture": "熊本県",
+          "area": "九州自動車道「熊本IC」より約3分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "チサンイン名古屋",
+          "accommodation_id": "00901017",
+          "prefecture": "愛知県",
+          "area": "ナゴヤ",
+          "large_area": "中日本"
+        },
+        {
+          "name": "チサンイン京急蒲田",
+          "accommodation_id": "00901018",
+          "prefecture": "東京都",
+          "area": "蒲田",
+          "large_area": "東日本"
+        },
+        {
+          "name": "チサンバジェット金沢駅前",
+          "accommodation_id": "00913225",
+          "prefecture": "石川県",
+          "area": "金沢市",
+          "large_area": "中日本"
+        },
+        {
+          "name": "チサンホテル横浜伊勢佐木町",
+          "accommodation_id": "00913787",
+          "prefecture": "神奈川県",
+          "area": "横浜市",
+          "large_area": "東日本"
+        },
+        {
+          "name": "チサン イン 横浜都筑",
+          "accommodation_id": "00914010",
+          "prefecture": "神奈川県",
+          "area": "横浜市",
+          "large_area": "東日本"
+        },
+        {
+          "name": "BRACKETS HOTEL Osaka Hommachi",
+          "accommodation_id": "00920980",
+          "prefecture": "大阪府",
+          "area": "大阪市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 8000,
+      "expired_at": "2026-12-24T12:00:00+09:00",
+      "checkout_begin": "2026-11-26T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": true,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1139425",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ソラーレ ホテルズ アンド リゾーツ 枚数限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／那覇／那覇空港 車7分",
+    "regions": [
+      "沖縄県",
+      "石川県",
+      "北海道",
+      "鹿児島県",
+      "佐賀県",
+      "東京都",
+      "京都府",
+      "神奈川県"
+    ],
+    "booking_period": "～ 2026/12/24 12:00",
+    "travel_period": "2026/11/26 ～ 2027/02/28",
+    "stay_period": "2026/11/26 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額15,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "対象施設10軒（グループ共通）",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1139425",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1139425",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ソラーレ ホテルズ アンド リゾーツ",
+      "hotel_url": "https://www.ikyu.com/00000643/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000643",
+        "00001552",
+        "00002494",
+        "00003318",
+        "00003349",
+        "00003350",
+        "00031131",
+        "00081654",
+        "00082592",
+        "00082714"
+      ],
+      "accommodations": [
+        {
+          "name": "ロワジールホテル 那覇",
+          "accommodation_id": "00000643",
+          "prefecture": "沖縄県",
+          "area": "那覇／那覇空港 車7分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ロワジール スパタワー 那覇",
+          "accommodation_id": "00001552",
+          "prefecture": "沖縄県",
+          "area": "那覇／那覇空港 車7分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "雨庵金沢",
+          "accommodation_id": "00002494",
+          "prefecture": "石川県",
+          "area": "金沢・湯涌",
+          "large_area": "中日本"
+        },
+        {
+          "name": "暖雪札幌",
+          "accommodation_id": "00003318",
+          "prefecture": "北海道",
+          "area": "札幌市",
+          "large_area": "東日本"
+        },
+        {
+          "name": "山中温泉河鹿荘",
+          "accommodation_id": "00003349",
+          "prefecture": "石川県",
+          "area": "加賀市",
+          "large_area": "中日本"
+        },
+        {
+          "name": "ザ・パルス霧島",
+          "accommodation_id": "00003350",
+          "prefecture": "鹿児島県",
+          "area": "霧島市",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ホテル桜嬉野",
+          "accommodation_id": "00031131",
+          "prefecture": "佐賀県",
+          "area": "嬉野市",
+          "large_area": "西日本"
+        },
+        {
+          "name": "ザ・スクエアホテル銀座",
+          "accommodation_id": "00081654",
+          "prefecture": "東京都",
+          "area": "「銀座一丁目」駅11番出口より徒歩1分",
+          "large_area": "東日本"
+        },
+        {
+          "name": "ホテル・アンドドギー京都二条",
+          "accommodation_id": "00082592",
+          "prefecture": "京都府",
+          "area": "二条城前駅徒歩3分",
+          "large_area": "西日本"
+        },
+        {
+          "name": "TRAN.SCENDER HOTEL Yokohama",
+          "accommodation_id": "00082714",
+          "prefecture": "神奈川県",
+          "area": "みなとみらい線元町・中華街駅より徒歩3分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 2,000円OFFクーポン",
+      "min_amount": 15000,
+      "expired_at": "2026-12-24T12:00:00+09:00",
+      "checkout_begin": "2026-11-26T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": true,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1145171",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAクラウンプラザホテルグランコート名古屋 by IHG 先着30名様限定 4,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "4,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "愛知県／名古屋・金山",
+    "regions": [
+      "愛知県"
+    ],
+    "booking_period": "～ 2026/12/24 12:00",
+    "travel_period": "2026/11/27 ～ 2027/04/30",
+    "stay_period": "2026/11/27 ～ 2027/04/30",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額30,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145171",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1145171",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAクラウンプラザホテルグランコート名古屋 by IHG",
+      "hotel_url": "https://www.ikyu.com/00000191/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000191"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAクラウンプラザホテルグランコート名古屋 by IHG",
+          "accommodation_id": "00000191",
+          "prefecture": "愛知県",
+          "area": "名古屋・金山",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "先着30名様限定 4,000円OFFクーポン",
+      "min_amount": 30000,
+      "expired_at": "2026-12-24T12:00:00+09:00",
+      "checkout_begin": "2026-11-27T00:00:00+09:00",
+      "checkout_end": "2027-04-30T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1145176",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAクラウンプラザホテルグランコート名古屋 by IHG 先着30名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "愛知県／名古屋・金山",
+    "regions": [
+      "愛知県"
+    ],
+    "booking_period": "～ 2026/12/24 12:00",
+    "travel_period": "2026/11/27 ～ 2027/04/30",
+    "stay_period": "2026/11/27 ～ 2027/04/30",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額40,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145176",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1145176",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAクラウンプラザホテルグランコート名古屋 by IHG",
+      "hotel_url": "https://www.ikyu.com/00000191/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000191"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAクラウンプラザホテルグランコート名古屋 by IHG",
+          "accommodation_id": "00000191",
+          "prefecture": "愛知県",
+          "area": "名古屋・金山",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "先着30名様限定 5,000円OFFクーポン",
+      "min_amount": 40000,
+      "expired_at": "2026-12-24T12:00:00+09:00",
+      "checkout_begin": "2026-11-27T00:00:00+09:00",
+      "checkout_end": "2027-04-30T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1145018",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ガーデンテラス長崎ホテル＆リゾート 先着50名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "長崎県／長崎市内",
+    "regions": [
+      "長崎県"
+    ],
+    "booking_period": "～ 2026/12/25 12:00",
+    "travel_period": "2027/01/02 ～ 2027/02/28",
+    "stay_period": "2027/01/02 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "先着50名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145018",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1145018",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ガーデンテラス長崎ホテル＆リゾート",
+      "hotel_url": "https://www.ikyu.com/00001558/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001558"
+      ],
+      "accommodations": [
+        {
+          "name": "ガーデンテラス長崎ホテル＆リゾート",
+          "accommodation_id": "00001558",
+          "prefecture": "長崎県",
+          "area": "長崎市内",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着50名様限定 5,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-25T12:00:00+09:00",
+      "checkout_begin": "2027-01-02T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1128720",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ONCRI-KARATSU／おんくり唐津 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "佐賀県／唐津",
+    "regions": [
+      "佐賀県"
+    ],
+    "booking_period": "～ 2026/12/26 12:00",
+    "travel_period": "2026/11/04 ～ 2026/12/26",
+    "stay_period": "2026/11/04 ～ 2026/12/26",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額40,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1128720",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1128720",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "ONCRI-KARATSU／おんくり唐津",
+      "hotel_url": "https://www.ikyu.com/00030745/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030745"
+      ],
+      "accommodations": [
+        {
+          "name": "ONCRI-KARATSU／おんくり唐津",
+          "accommodation_id": "00030745",
+          "prefecture": "佐賀県",
+          "area": "唐津",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "5,000円OFFクーポン",
+      "min_amount": 40000,
+      "expired_at": "2026-12-26T12:00:00+09:00",
+      "checkout_begin": "2026-11-04T00:00:00+09:00",
+      "checkout_end": "2026-12-26T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1135983",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "アゴーラ 京都烏丸 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／烏丸駅／四条駅徒歩6分",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2026/12/28 12:00",
+    "travel_period": "2026/11/12 ～ 2026/12/29",
+    "stay_period": "2026/11/12 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1135983",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1135983",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "アゴーラ 京都烏丸",
+      "hotel_url": "https://www.ikyu.com/00082233/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082233"
+      ],
+      "accommodations": [
+        {
+          "name": "アゴーラ 京都烏丸",
+          "accommodation_id": "00082233",
+          "prefecture": "京都府",
+          "area": "烏丸駅／四条駅徒歩6分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-28T12:00:00+09:00",
+      "checkout_begin": "2026-11-12T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1136114",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "アゴーラ 京都四条 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／烏丸駅／四条駅徒歩7分",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2026/12/28 12:00",
+    "travel_period": "2026/11/12 ～ 2026/12/29",
+    "stay_period": "2026/11/12 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1136114",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1136114",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "アゴーラ 京都四条",
+      "hotel_url": "https://www.ikyu.com/00082232/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082232"
+      ],
+      "accommodations": [
+        {
+          "name": "アゴーラ 京都四条",
+          "accommodation_id": "00082232",
+          "prefecture": "京都府",
+          "area": "烏丸駅／四条駅徒歩7分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-28T12:00:00+09:00",
+      "checkout_begin": "2026-11-12T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141043",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "フェリスヴィラスイート伊良部島・佐和田 先着10名様限定 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／伊良部島",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2026/12/28 12:00",
+    "travel_period": "2026/11/19 ～ 2026/12/29",
+    "stay_period": "2026/11/19 ～ 2026/12/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "先着10名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141043",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141043",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "フェリスヴィラスイート伊良部島・佐和田",
+      "hotel_url": "https://www.ikyu.com/00050234/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00050234"
+      ],
+      "accommodations": [
+        {
+          "name": "フェリスヴィラスイート伊良部島・佐和田",
+          "accommodation_id": "00050234",
+          "prefecture": "沖縄県",
+          "area": "伊良部島",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着10名様限定 10,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2026-12-28T12:00:00+09:00",
+      "checkout_begin": "2026-11-19T00:00:00+09:00",
+      "checkout_end": "2026-12-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1119771",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "安芸グランドホテル 先着50名様限定 20,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "20,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "広島県／廿日市市",
+    "regions": [
+      "広島県"
+    ],
+    "booking_period": "～ 2026/12/30 12:00",
+    "travel_period": "2026/12/01 ～ 2026/12/30",
+    "stay_period": "2026/12/01 ～ 2026/12/30",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額200,000円以上",
+      "先着50名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1119771",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1119771",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "安芸グランドホテル",
+      "hotel_url": "https://www.ikyu.com/00030945/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030945"
+      ],
+      "accommodations": [
+        {
+          "name": "安芸グランドホテル",
+          "accommodation_id": "00030945",
+          "prefecture": "広島県",
+          "area": "廿日市市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着50名様限定 20,000円OFFクーポン",
+      "min_amount": 200000,
+      "expired_at": "2026-12-30T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2026-12-30T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-933399",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "群青の月 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "石川県／にし茶屋街地区",
+    "regions": [
+      "石川県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/01/16 ～ 2026/12/31",
+    "stay_period": "2026/01/16 ～ 2026/12/31",
+    "coupon_codes": [],
+    "conditions": [
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=933399",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "933399",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "群青の月",
+      "hotel_url": "https://www.ikyu.com/00050862/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00050862"
+      ],
+      "accommodations": [
+        {
+          "name": "群青の月",
+          "accommodation_id": "00050862",
+          "prefecture": "石川県",
+          "area": "にし茶屋街地区",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-01-16T00:00:00+09:00",
+      "checkout_end": "2026-12-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1125257",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "たびのホテルlit豊川駅前 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "愛知県／JR豊川駅から徒歩1分",
+    "regions": [
+      "愛知県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/11/01 ～ 2027/01/31",
+    "stay_period": "2026/11/01 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額8,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1125257",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1125257",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "たびのホテルlit豊川駅前",
+      "hotel_url": "https://www.ikyu.com/00082811/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082811"
+      ],
+      "accommodations": [
+        {
+          "name": "たびのホテルlit豊川駅前",
+          "accommodation_id": "00082811",
+          "prefecture": "愛知県",
+          "area": "JR豊川駅から徒歩1分",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 8000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-11-01T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1131461",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "満天ノ 辻のや 枚数限定 4,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "4,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "石川県／粟津温泉・片山津温泉",
+    "regions": [
+      "石川県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/11/04 ～ 2027/02/28",
+    "stay_period": "2026/11/04 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額56,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1131461",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1131461",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "満天ノ 辻のや",
+      "hotel_url": "https://www.ikyu.com/00031212/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00031212"
+      ],
+      "accommodations": [
+        {
+          "name": "満天ノ 辻のや",
+          "accommodation_id": "00031212",
+          "prefecture": "石川県",
+          "area": "粟津温泉・片山津温泉",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "枚数限定 4,000円OFFクーポン",
+      "min_amount": 56000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-11-04T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137524",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "トーセイホテルココネ神田 枚数限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "東京都／JR山手線「神田」駅西口より徒歩3分",
+    "regions": [
+      "東京都"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/12/01 ～ 2027/03/31",
+    "stay_period": "2026/12/01 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額20,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137524",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137524",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "トーセイホテルココネ神田",
+      "hotel_url": "https://www.ikyu.com/00081457/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00081457"
+      ],
+      "accommodations": [
+        {
+          "name": "トーセイホテルココネ神田",
+          "accommodation_id": "00081457",
+          "prefecture": "東京都",
+          "area": "JR山手線「神田」駅西口より徒歩3分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "枚数限定 2,000円OFFクーポン",
+      "min_amount": 20000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137526",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "トーセイホテルココネ神田 枚数限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "東京都／JR山手線「神田」駅西口より徒歩3分",
+    "regions": [
+      "東京都"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/12/01 ～ 2027/03/31",
+    "stay_period": "2026/12/01 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額40,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137526",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137526",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "トーセイホテルココネ神田",
+      "hotel_url": "https://www.ikyu.com/00081457/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00081457"
+      ],
+      "accommodations": [
+        {
+          "name": "トーセイホテルココネ神田",
+          "accommodation_id": "00081457",
+          "prefecture": "東京都",
+          "area": "JR山手線「神田」駅西口より徒歩3分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "枚数限定 5,000円OFFクーポン",
+      "min_amount": 40000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137527",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "トーセイホテルココネ神田 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "東京都／JR山手線「神田」駅西口より徒歩3分",
+    "regions": [
+      "東京都"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/12/01 ～ 2027/03/31",
+    "stay_period": "2026/12/01 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額15,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137527",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137527",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "トーセイホテルココネ神田",
+      "hotel_url": "https://www.ikyu.com/00081457/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00081457"
+      ],
+      "accommodations": [
+        {
+          "name": "トーセイホテルココネ神田",
+          "accommodation_id": "00081457",
+          "prefecture": "東京都",
+          "area": "JR山手線「神田」駅西口より徒歩3分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 15000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1145020",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ロイヤルチェスター長崎ホテル＆リトリート 先着30名様限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "長崎県／長崎市",
+    "regions": [
+      "長崎県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2027/01/01 ～ 2027/02/28",
+    "stay_period": "2027/01/01 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "先着30名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145020",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1145020",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ロイヤルチェスター長崎ホテル＆リトリート",
+      "hotel_url": "https://www.ikyu.com/00003112/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00003112"
+      ],
+      "accommodations": [
+        {
+          "name": "ロイヤルチェスター長崎ホテル＆リトリート",
+          "accommodation_id": "00003112",
+          "prefecture": "長崎県",
+          "area": "長崎市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着30名様限定 3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2027-01-01T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1145198",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "メルキュール東京日比谷 先着30名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "東京都／千代田区",
+    "regions": [
+      "東京都"
+    ],
+    "booking_period": "～ 2027/01/20 12:00",
+    "travel_period": "2027/01/12 ～ 2027/02/11",
+    "stay_period": "2027/01/12 ～ 2027/02/11",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額30,000円以上",
+      "先着30名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145198",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1145198",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "メルキュール東京日比谷",
+      "hotel_url": "https://www.ikyu.com/00003077/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00003077"
+      ],
+      "accommodations": [
+        {
+          "name": "メルキュール東京日比谷",
+          "accommodation_id": "00003077",
+          "prefecture": "東京都",
+          "area": "千代田区",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着30名様限定 5,000円OFFクーポン",
+      "min_amount": 30000,
+      "expired_at": "2027-01-20T12:00:00+09:00",
+      "checkout_begin": "2027-01-12T00:00:00+09:00",
+      "checkout_end": "2027-02-11T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1125183",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "サットンホテル博多シティ 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "福岡県／JR博多駅博多口徒歩5分",
+    "regions": [
+      "福岡県"
+    ],
+    "booking_period": "～ 2027/01/22 12:00",
+    "travel_period": "2026/11/01 ～ 2027/01/29",
+    "stay_period": "2026/11/01 ～ 2027/01/29",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額8,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1125183",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1125183",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "サットンホテル博多シティ",
+      "hotel_url": "https://www.ikyu.com/00080709/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00080709"
+      ],
+      "accommodations": [
+        {
+          "name": "サットンホテル博多シティ",
+          "accommodation_id": "00080709",
+          "prefecture": "福岡県",
+          "area": "JR博多駅博多口徒歩5分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 8000,
+      "expired_at": "2027-01-22T12:00:00+09:00",
+      "checkout_begin": "2026-11-01T00:00:00+09:00",
+      "checkout_end": "2027-01-29T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1026138",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "JR東日本ホテルメッツ 浦和 先着50名様限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "埼玉県／JR浦和駅西口徒歩1分",
+    "regions": [
+      "埼玉県"
+    ],
+    "booking_period": "～ 2027/01/31 12:00",
+    "travel_period": "2026/06/01 ～ 2027/03/31",
+    "stay_period": "2026/06/01 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額20,000円以上",
+      "先着50名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1026138",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1026138",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "JR東日本ホテルメッツ 浦和",
+      "hotel_url": "https://www.ikyu.com/00080610/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00080610"
+      ],
+      "accommodations": [
+        {
+          "name": "JR東日本ホテルメッツ 浦和",
+          "accommodation_id": "00080610",
+          "prefecture": "埼玉県",
+          "area": "JR浦和駅西口徒歩1分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着50名様限定 2,000円OFFクーポン",
+      "min_amount": 20000,
+      "expired_at": "2027-01-31T12:00:00+09:00",
+      "checkout_begin": "2026-06-01T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1079160",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "渓流展望貸切露天の宿 奥土湯温泉郷 小滝温泉 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "福島県／土湯温泉",
+    "regions": [
+      "福島県"
+    ],
+    "booking_period": "～ 2027/01/31 12:00",
+    "travel_period": "2026/08/06 ～ 2027/01/31",
+    "stay_period": "2026/08/06 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1079160",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1079160",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "渓流展望貸切露天の宿 奥土湯温泉郷 小滝温泉",
+      "hotel_url": "https://www.ikyu.com/00030938/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030938"
+      ],
+      "accommodations": [
+        {
+          "name": "渓流展望貸切露天の宿 奥土湯温泉郷 小滝温泉",
+          "accommodation_id": "00030938",
+          "prefecture": "福島県",
+          "area": "土湯温泉",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "1,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2027-01-31T12:00:00+09:00",
+      "checkout_begin": "2026-08-06T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1122451",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "Beach Resort ～CHIKURA～ 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "千葉県／南房総市",
+    "regions": [
+      "千葉県"
+    ],
+    "booking_period": "～ 2027/01/31 12:00",
+    "travel_period": "2026/10/17 ～ 2027/03/31",
+    "stay_period": "2026/10/17 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1122451",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1122451",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "Beach Resort ～CHIKURA～",
+      "hotel_url": "https://www.ikyu.com/00051395/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00051395"
+      ],
+      "accommodations": [
+        {
+          "name": "Beach Resort ～CHIKURA～",
+          "accommodation_id": "00051395",
+          "prefecture": "千葉県",
+          "area": "南房総市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2027-01-31T12:00:00+09:00",
+      "checkout_begin": "2026-10-17T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137487",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ベストウェスタン沖縄恩納ビーチ 先着10名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／恩納村",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2027/01/31 12:00",
+    "travel_period": "2027/01/02 ～ 2027/01/31",
+    "stay_period": "2027/01/02 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "先着10名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137487",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137487",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ベストウェスタン沖縄恩納ビーチ",
+      "hotel_url": "https://www.ikyu.com/00030136/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030136"
+      ],
+      "accommodations": [
+        {
+          "name": "ベストウェスタン沖縄恩納ビーチ",
+          "accommodation_id": "00030136",
+          "prefecture": "沖縄県",
+          "area": "恩納村",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着10名様限定 5,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2027-01-31T12:00:00+09:00",
+      "checkout_begin": "2027-01-02T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141038",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "フェリスヴィラスイート古宇利島ビュー 先着10名様限定 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／名護市",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2027/01/31 12:00",
+    "travel_period": "2027/01/09 ～ 2027/02/24",
+    "stay_period": "2027/01/09 ～ 2027/02/24",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "先着10名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141038",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141038",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "フェリスヴィラスイート古宇利島ビュー",
+      "hotel_url": "https://www.ikyu.com/00051362/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00051362"
+      ],
+      "accommodations": [
+        {
+          "name": "フェリスヴィラスイート古宇利島ビュー",
+          "accommodation_id": "00051362",
+          "prefecture": "沖縄県",
+          "area": "名護市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着10名様限定 10,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2027-01-31T12:00:00+09:00",
+      "checkout_begin": "2027-01-09T00:00:00+09:00",
+      "checkout_end": "2027-02-24T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1099444",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ベストウェスタンホテルフィーノ東京秋葉原 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "東京都／地下鉄銀座線 末広町駅より徒歩にて約4分",
+    "regions": [
+      "東京都"
+    ],
+    "booking_period": "～ 2027/02/28 12:00",
+    "travel_period": "2027/01/01 ～ 2027/02/28",
+    "stay_period": "2027/01/01 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額17,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1099444",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1099444",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "ベストウェスタンホテルフィーノ東京秋葉原",
+      "hotel_url": "https://www.ikyu.com/00081691/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00081691"
+      ],
+      "accommodations": [
+        {
+          "name": "ベストウェスタンホテルフィーノ東京秋葉原",
+          "accommodation_id": "00081691",
+          "prefecture": "東京都",
+          "area": "地下鉄銀座線 末広町駅より徒歩にて約4分",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "2,000円OFFクーポン",
+      "min_amount": 17000,
+      "expired_at": "2027-02-28T12:00:00+09:00",
+      "checkout_begin": "2027-01-01T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137610",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "雪月花別邸 翠雲（共立リゾート） 先着45名様限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "神奈川県／強羅温泉",
+    "regions": [
+      "神奈川県"
+    ],
+    "booking_period": "～ 2027/02/28 12:00",
+    "travel_period": "2027/01/30 ～ 2027/02/28",
+    "stay_period": "2027/01/30 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額50,000円以上",
+      "先着45名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137610",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137610",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "雪月花別邸 翠雲（共立リゾート）",
+      "hotel_url": "https://www.ikyu.com/00002608/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00002608"
+      ],
+      "accommodations": [
+        {
+          "name": "雪月花別邸 翠雲（共立リゾート）",
+          "accommodation_id": "00002608",
+          "prefecture": "神奈川県",
+          "area": "強羅温泉",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着45名様限定 2,000円OFFクーポン",
+      "min_amount": 50000,
+      "expired_at": "2027-02-28T12:00:00+09:00",
+      "checkout_begin": "2027-01-30T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1138119",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "瀬底山水 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／瀬底島",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2027/02/28 12:00",
+    "travel_period": "2026/12/01 ～ 2027/02/28",
+    "stay_period": "2026/12/01 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1138119",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1138119",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "瀬底山水",
+      "hotel_url": "https://www.ikyu.com/00050098/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00050098"
+      ],
+      "accommodations": [
+        {
+          "name": "瀬底山水",
+          "accommodation_id": "00050098",
+          "prefecture": "沖縄県",
+          "area": "瀬底島",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "10,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2027-02-28T12:00:00+09:00",
+      "checkout_begin": "2026-12-01T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1140548",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "シックスセンシズ 京都 30,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "30,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "京都府／京都市",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "～ 2027/02/28 12:00",
+    "travel_period": "2026/11/20 ～ 2027/11/18",
+    "stay_period": "2026/11/20 ～ 2027/11/18",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額120,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1140548",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1140548",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "シックスセンシズ 京都",
+      "hotel_url": "https://www.ikyu.com/00003147/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00003147"
+      ],
+      "accommodations": [
+        {
+          "name": "シックスセンシズ 京都",
+          "accommodation_id": "00003147",
+          "prefecture": "京都府",
+          "area": "京都市",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "30,000円OFFクーポン",
+      "min_amount": 120000,
+      "expired_at": "2027-02-28T12:00:00+09:00",
+      "checkout_begin": "2026-11-20T00:00:00+09:00",
+      "checkout_end": "2027-11-18T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1141982",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAクラウンプラザホテル富山 by IHG 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "富山県／富山市",
+    "regions": [
+      "富山県"
+    ],
+    "booking_period": "～ 2027/02/28 12:00",
+    "travel_period": "2026/11/23 ～ 2027/02/28",
+    "stay_period": "2026/11/23 ～ 2027/02/28",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "枚数限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1141982",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1141982",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAクラウンプラザホテル富山 by IHG",
+      "hotel_url": "https://www.ikyu.com/00000748/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000748"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAクラウンプラザホテル富山 by IHG",
+          "accommodation_id": "00000748",
+          "prefecture": "富山県",
+          "area": "富山市",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2027-02-28T12:00:00+09:00",
+      "checkout_begin": "2026-11-23T00:00:00+09:00",
+      "checkout_end": "2027-02-28T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1121431",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ホテルオーシャン那覇国際通り 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／ゆいレール牧志駅徒歩3分",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2027/03/31 12:00",
+    "travel_period": "2026/10/18 ～ 2027/09/30",
+    "stay_period": "2026/10/18 ～ 2027/09/30",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1121431",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1121431",
+      "origin_provider": "ikkyu",
+      "shared_with": [
+        "yahoo_travel"
+      ],
+      "hotel_name": "ホテルオーシャン那覇国際通り",
+      "hotel_url": "https://www.ikyu.com/00081090/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00081090"
+      ],
+      "accommodations": [
+        {
+          "name": "ホテルオーシャン那覇国際通り",
+          "accommodation_id": "00081090",
+          "prefecture": "沖縄県",
+          "area": "ゆいレール牧志駅徒歩3分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "1,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2027-03-31T12:00:00+09:00",
+      "checkout_begin": "2026-10-18T00:00:00+09:00",
+      "checkout_end": "2027-09-30T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1137624",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAホリデイ・イン岩手北上 by IHG 先着50名様限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "岩手県／北上市",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "～ 2027/03/31 12:00",
+    "travel_period": "2026/11/15 ～ 2027/03/31",
+    "stay_period": "2026/11/15 ～ 2027/03/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "先着50名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1137624",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-01",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1137624",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAホリデイ・イン岩手北上 by IHG",
+      "hotel_url": "https://www.ikyu.com/00003444/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00003444"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAホリデイ・イン岩手北上 by IHG",
+          "accommodation_id": "00003444",
+          "prefecture": "岩手県",
+          "area": "北上市",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着50名様限定 1,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2027-03-31T12:00:00+09:00",
+      "checkout_begin": "2026-11-15T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-622e87580d",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "Go To Akita! 得旅キャンペーン（秋田県）",
+    "category": "自治体クーポン",
+    "discount": "最大40,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "秋田県",
+    "regions": [
+      "秋田県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/akita",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "Go To Akita! 得旅キャンペーン",
+      "prefecture_text": "秋田県",
+      "ended_label": false,
+      "search_url": "https://www.ikyu.com/tohoku/120240/",
+      "raw_discount": "最大40,000円OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-4a493281a2",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ポイントアップキャンペーン（山形県南陽市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "山形県南陽市",
+    "regions": [
+      "山形県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ポイントアップキャンペーン",
+      "prefecture_text": "山形県南陽市",
+      "ended_label": false,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-db6ea6ce02",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "おでんせ！いわて旅割キャンペーン（岩手県）",
+    "category": "自治体クーポン",
+    "discount": "最大50%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "岩手県",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/iwate02",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "おでんせ！いわて旅割キャンペーン",
+      "prefecture_text": "岩手県",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/tohoku/120220/",
+      "raw_discount": "最大50%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-833599babb",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（神奈川県横須賀市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "神奈川県横須賀市",
+    "regions": [
+      "神奈川県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "神奈川県横須賀市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-fb4eb61a8c",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（栃木県那須塩原市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "栃木県那須塩原市",
+    "regions": [
+      "栃木県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "栃木県那須塩原市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-d5d34d8dd1",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（千葉県鴨川市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "千葉県鴨川市",
+    "regions": [
+      "千葉県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "千葉県鴨川市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-89c188d010",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "にいがた GoToトラベル（新潟県）",
+    "category": "自治体クーポン",
+    "discount": "最大30%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "新潟県",
+    "regions": [
+      "新潟県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/niigata",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "にいがた GoToトラベル",
+      "prefecture_text": "新潟県",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/koshinetsu/210551/",
+      "raw_discount": "最大30%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-1dc0db6859",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "今こそ伊東へ！キャンペーン（静岡県伊東市）",
+    "category": "自治体クーポン",
+    "discount": "最大20%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "静岡県伊東市",
+    "regions": [
+      "静岡県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/ito_shizuoka",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "今こそ伊東へ！キャンペーン",
+      "prefecture_text": "静岡県伊東市",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/search?lct=22007000",
+      "raw_discount": "最大20%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-d6c7866feb",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（山梨県北杜市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "山梨県北杜市",
+    "regions": [
+      "山梨県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "山梨県北杜市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-1ff61e1be6",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（石川県加賀市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "石川県加賀市",
+    "regions": [
+      "石川県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "石川県加賀市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-5e750ff240",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（愛知県南知多町）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "愛知県南知多町",
+    "regions": [
+      "愛知県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "愛知県南知多町",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-ba12a19af1",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（静岡県伊東市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "静岡県伊東市",
+    "regions": [
+      "静岡県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "静岡県伊東市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-bef7714add",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（長野県茅野市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "長野県茅野市",
+    "regions": [
+      "長野県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "長野県茅野市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-5efa5c9a38",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（京都府京丹後市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "京都府京丹後市",
+    "regions": [
+      "京都府"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "京都府京丹後市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-e25aa96312",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "九州ふっこう応援割（佐賀県）",
+    "category": "自治体クーポン",
+    "discount": "最大50%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "佐賀県",
+    "regions": [
+      "佐賀県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/kyushuouen",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "九州ふっこう応援割",
+      "prefecture_text": "佐賀県",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/kyushu/350906/",
+      "raw_discount": "最大50%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-04f2c7c537",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "九州ふっこう応援割（大分県）",
+    "category": "自治体クーポン",
+    "discount": "最大50%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "大分県",
+    "regions": [
+      "大分県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/kyushuouen",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "九州ふっこう応援割",
+      "prefecture_text": "大分県",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/kyushu/350907/",
+      "raw_discount": "最大50%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-7d37055a39",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "九州ふっこう応援割（長崎県）",
+    "category": "自治体クーポン",
+    "discount": "最大50%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "長崎県",
+    "regions": [
+      "長崎県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/kyushuouen",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "九州ふっこう応援割",
+      "prefecture_text": "長崎県",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/kyushu/350902/",
+      "raw_discount": "最大50%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-b1d2c2dc2a",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "九州ふっこう応援割（熊本県）",
+    "category": "自治体クーポン",
+    "discount": "最大60%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "熊本県",
+    "regions": [
+      "熊本県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/kyushuouen",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "九州ふっこう応援割",
+      "prefecture_text": "熊本県",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/kyushu/350905/",
+      "raw_discount": "最大60%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-e4aad382c3",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "九州ふっこう応援割（鹿児島県）",
+    "category": "自治体クーポン",
+    "discount": "最大60%割引",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "鹿児島県",
+    "regions": [
+      "鹿児島県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/special/01/kyushuouen",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "九州ふっこう応援割",
+      "prefecture_text": "鹿児島県",
+      "ended_label": true,
+      "search_url": "https://www.ikyu.com/kyushu/350904/",
+      "raw_discount": "最大60%OFFクーポン",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-f6b8d6a43e",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（沖縄県恩納村）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "沖縄県恩納村",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "沖縄県恩納村",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-17e222c3b1",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（大分県由布市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "大分県由布市",
+    "regions": [
+      "大分県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "大分県由布市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-gov-19167a2f68",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ふるさと納税でお得に予約！（沖縄県石垣市）",
+    "category": "自治体クーポン",
+    "discount": "",
+    "stock_status": "配布終了",
+    "product_type": "宿泊",
+    "area": "沖縄県石垣市",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "",
+    "travel_period": "",
+    "stay_period": "",
+    "coupon_codes": [],
+    "conditions": [
+      "予約時に自動で割引（手続き不要）",
+      "対象施設・条件は自治体の定めによる"
+    ],
+    "source_url": "https://www.ikyu.com/campaign/government/",
+    "detail_url": "https://www.ikyu.com/campaign/government/",
+    "source_type": "official_page",
+    "fetch_method": "requests_html",
+    "last_checked": "2026-12-01",
+    "confidence": "medium",
+    "display_type": "table",
+    "placement_hint": "一休.comの自治体クーポン特集",
+    "detail_data": {
+      "platform": "ikyu",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "campaign_name": "ふるさと納税でお得に予約！",
+      "prefecture_text": "沖縄県石垣市",
+      "ended_label": true,
+      "search_url": "",
+      "raw_discount": "",
+      "sibling_checked_file": "coupons_2026-11-15.json"
+    }
+  }
+]
