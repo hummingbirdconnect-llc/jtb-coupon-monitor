@@ -1081,6 +1081,41 @@ def period_is_over(period: str, today: Any) -> bool:
     return bool(dates) and max(dates) < today
 
 
+REP_PAGE_FIELDS = ("kind", "title", "discount", "period", "url", "evidence")
+
+
+def load_rep_page_campaigns(registry_provider: dict[str, Any], provider: dict[str, Any]) -> list[dict[str, Any]]:
+    """本人が開いた代表ページ（セールの日程・航空券付きパックの券など）を、キャンペーン欄の行にする。
+
+    置き場は <data_dir>/rep_pages.json。無い会社・読めない会社は何も足さない。
+    クーポンの行（rows）には入れないので、件数・速報・記事の照合には影響しない。
+    """
+    data_dir = registry_provider.get("data_dir")
+    path = ROOT / data_dir / "rep_pages.json" if data_dir else None
+    if not path or not path.exists():
+        return []
+    try:
+        payload = load_json(path)
+    except (OSError, json.JSONDecodeError):
+        return []
+    if not isinstance(payload, dict):
+        return []
+    as_of = str(payload.get("as_of", ""))
+    items = []
+    for raw in payload.get("items") or []:
+        if not isinstance(raw, dict) or not raw.get("title"):
+            continue
+        item = {field: str(raw.get(field, "") or "") for field in REP_PAGE_FIELDS}
+        item.update({
+            "provider_id": provider["id"],
+            "provider": provider["label"],
+            "source": "official",
+            "as_of": as_of,
+        })
+        items.append(item)
+    return items
+
+
 def load_recent_snapshot_rows(
     registry_provider: dict[str, Any], provider: dict[str, Any], since: Any
 ) -> dict[str, dict[str, Any]]:
@@ -1187,6 +1222,7 @@ def build_flash_data(
                 "evidence": row.get("条件", ""),
                 "as_of": provider.get("data_date", ""),
             })
+        campaigns.extend(load_rep_page_campaigns(registry_by_id.get(provider["id"], {}), provider))
         for hint in provider.get("hint_rows", []):
             if hint.get("種別") not in CAMPAIGN_HINT_KINDS:
                 continue
@@ -2249,7 +2285,7 @@ function renderCampaigns(container) {{
   container.innerHTML = `
     <div class="section">
       <h2>キャンペーン・セール</h2>
-      <div class="note">クーポン以外のセール・キャンペーン・ポイント・会員特典です。「公式で確認済み」は公式ページから取った情報、「未確認」はGrokがXやWebで見つけた候補です。未確認のものは、公式ページで確かめてから記事に使います。期間が過ぎたものは除外済み。今入っているのは、じゃらん・Trip.comなどの公式取得分と、Grokの候補だけです。</div>
+      <div class="note">クーポン以外のセール・キャンペーン・ポイント・会員特典です。「公式で確認済み」は公式ページから取った情報、「未確認」はGrokがXやWebで見つけた候補です。未確認のものは、公式ページで確かめてから記事に使います。期間が過ぎたものは除外済み。今入っているのは、じゃらん・Trip.comなどの公式取得分、一休・Yahoo!トラベルの代表ページ（本人が開いたページから読んだセールの日程と航空券付きパックの券）、Grokの候補です。</div>
       <div class="camp-toolbar"></div>
       <div class="camp-grid"></div>
     </div>`;
