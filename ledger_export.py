@@ -30,6 +30,7 @@ LEDGER_SCHEMA_VERSION = 1
 
 ACTIVE = "配布中"
 ENDED = "配布終了"
+SOLD_OUT = "期間内の品切れ"
 UNCONFIRMED = "未確認"
 
 # 未確認の理由（1つだけ付ける）
@@ -180,6 +181,7 @@ def classify_row(
         "確認時刻": confirmed.isoformat(timespec="minutes") if confirmed else "",
         "終わりの日": end["end_date"],
         "終わりの時刻": end["end_time"],
+        "品切れ": "",
     }
     source = str(row.get("データ元") or "")
     original = str(row.get("配布状況") or "")
@@ -195,8 +197,15 @@ def classify_row(
         result["未確認の理由"] = REASON_NO_TIME
     elif (now - confirmed) > timedelta(hours=allowed):
         result["未確認の理由"] = REASON_STALE
-    elif original in ENDED_LABELS or period_has_passed(end, now):
+    elif period_has_passed(end, now):
         result["台帳の状態"] = ENDED
+    elif original in ENDED_LABELS and end["end_date"]:
+        # 期間内の品切れは終了にしない（2026-12-01 本人「品切れは終了しないにします」）。
+        # 配布中のまま出し、印を付ける。元の「配布状況」の列は変えない。
+        result["台帳の状態"] = ACTIVE
+        result["品切れ"] = SOLD_OUT
+    elif original in ENDED_LABELS:
+        result["台帳の状態"] = ENDED  # 期間が読めない終了は、品切れか分からないので終了のまま
     else:
         result["台帳の状態"] = ACTIVE
     return result
@@ -282,9 +291,11 @@ def build_ledger(
         counts = {ACTIVE: 0, ENDED: 0, UNCONFIRMED: 0}
         reasons: dict[str, int] = {}
         rows_out = []
+        sold_out = 0  # 配布中のうち、期間内の品切れの件数
         for row in provider.get("rows", []):
             verdict = classify_row(row, provider, tier, now)
             counts[verdict["台帳の状態"]] += 1
+            sold_out += 1 if verdict["品切れ"] else 0
             if verdict["未確認の理由"]:
                 reasons[verdict["未確認の理由"]] = reasons.get(verdict["未確認の理由"], 0) + 1
             merged = {key: value for key, value in row.items() if value not in ("", None, [], {})}
@@ -320,6 +331,7 @@ def build_ledger(
             "点検漏れ": alerts,
             "件数": counts,
             "未確認の内訳": reasons,
+            "品切れの件数": sold_out,
             "データ": f"providers/{provider['id']}.json",
         }
         roster.append(entry)

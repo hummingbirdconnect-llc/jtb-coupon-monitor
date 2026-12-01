@@ -85,10 +85,24 @@ class RowStatusTest(unittest.TestCase):
         self.assertEqual(after["台帳の状態"], le.ENDED)
         self.assertEqual(after["終わりの時刻"], "09:59")
 
-    def test_sold_out_within_period_is_ended(self):
+    def test_sold_out_within_period_is_not_ended(self):
+        # 2026-12-01 本人「品切れは終了しないにします」。期間内の品切れは配布中のまま、印を付ける
         target = row(配布状況="配布終了", 予約期間="2026/11/1～2026/12/31")
         result = le.classify_row(target, provider(), TIER_MAIN, at("2026-12-01T09:00:00+09:00"))
-        self.assertEqual(result["台帳の状態"], le.ENDED)
+        self.assertEqual((result["台帳の状態"], result["品切れ"]), (le.ACTIVE, le.SOLD_OUT))
+        last_day = le.classify_row(row(配布状況="配布終了", 予約期間="2026/11/1～2026/12/1"), provider(),
+                                   TIER_MAIN, at("2026-12-01T23:00:00+09:00"))
+        self.assertEqual(last_day["台帳の状態"], le.ACTIVE)
+
+    def test_sold_out_after_period_is_ended(self):
+        passed = provider(data_date="2027-01-01", official_fetched_at="2027-01-01T07:00:00+09:00")
+        result = le.classify_row(row(配布状況="配布終了", 予約期間="2026/11/1～2026/12/31"), passed,
+                                 TIER_MAIN, at("2027-01-01T09:00:00+09:00"))
+        self.assertEqual((result["台帳の状態"], result["品切れ"]), (le.ENDED, ""))
+
+    def test_ended_without_readable_period_stays_ended(self):
+        result = le.classify_row(row(配布状況="配布終了", 予約期間=""), provider(), TIER_MAIN, at("2026-12-01T09:00:00+09:00"))
+        self.assertEqual((result["台帳の状態"], result["品切れ"]), (le.ENDED, ""))
 
     def test_article_copy_is_unconfirmed(self):
         target = row(データ元="article_snapshot")
