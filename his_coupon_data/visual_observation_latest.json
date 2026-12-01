@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.his-j.com/campaign/shisaku/",
-  "official_checked_at": "2026-12-01T07:00:48+09:00",
+  "official_checked_at": "2026-12-01T15:45:34+09:00",
   "official_area": "全11地域版",
   "coverage_status": "complete",
   "region_count": 11,
@@ -14,10 +14,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=1",
       "tab_counts": {
         "海外旅行": 8,
-        "国内旅行": 22
+        "国内旅行": 18
       },
-      "visible_count": 30,
-      "total_dom_count": 49,
+      "visible_count": 26,
+      "total_dom_count": 45,
       "hidden_dom_count": 19
     },
     {
@@ -27,10 +27,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=2",
       "tab_counts": {
         "海外旅行": 7,
-        "国内旅行": 20
+        "国内旅行": 16
       },
-      "visible_count": 27,
-      "total_dom_count": 49,
+      "visible_count": 23,
+      "total_dom_count": 45,
       "hidden_dom_count": 22
     },
     {
@@ -40,10 +40,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=3",
       "tab_counts": {
         "海外旅行": 24,
-        "国内旅行": 21
+        "国内旅行": 17
       },
-      "visible_count": 45,
-      "total_dom_count": 49,
+      "visible_count": 41,
+      "total_dom_count": 45,
       "hidden_dom_count": 4
     },
     {
@@ -53,10 +53,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=4",
       "tab_counts": {
         "海外旅行": 24,
-        "国内旅行": 21
+        "国内旅行": 17
       },
-      "visible_count": 45,
-      "total_dom_count": 49,
+      "visible_count": 41,
+      "total_dom_count": 45,
       "hidden_dom_count": 4
     },
     {
@@ -66,10 +66,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=5",
       "tab_counts": {
         "海外旅行": 7,
-        "国内旅行": 20
+        "国内旅行": 16
       },
-      "visible_count": 27,
-      "total_dom_count": 49,
+      "visible_count": 23,
+      "total_dom_count": 45,
       "hidden_dom_count": 22
     },
     {
@@ -79,10 +79,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=10",
       "tab_counts": {
         "海外旅行": 7,
-        "国内旅行": 20
+        "国内旅行": 16
       },
-      "visible_count": 27,
-      "total_dom_count": 49,
+      "visible_count": 23,
+      "total_dom_count": 45,
       "hidden_dom_count": 22
     },
     {
@@ -92,10 +92,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=6",
       "tab_counts": {
         "海外旅行": 7,
-        "国内旅行": 20
+        "国内旅行": 16
       },
-      "visible_count": 27,
-      "total_dom_count": 49,
+      "visible_count": 23,
+      "total_dom_count": 45,
       "hidden_dom_count": 22
     },
     {
@@ -105,10 +105,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=7",
       "tab_counts": {
         "海外旅行": 7,
-        "国内旅行": 20
+        "国内旅行": 16
       },
-      "visible_count": 27,
-      "total_dom_count": 49,
+      "visible_count": 23,
+      "total_dom_count": 45,
       "hidden_dom_count": 22
     },
     {
@@ -118,10 +118,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=11",
       "tab_counts": {
         "海外旅行": 24,
-        "国内旅行": 21
+        "国内旅行": 17
       },
-      "visible_count": 45,
-      "total_dom_count": 49,
+      "visible_count": 41,
+      "total_dom_count": 45,
       "hidden_dom_count": 4
     },
     {
@@ -131,10 +131,10 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=8",
       "tab_counts": {
         "海外旅行": 7,
-        "国内旅行": 20
+        "国内旅行": 16
       },
-      "visible_count": 27,
-      "total_dom_count": 49,
+      "visible_count": 23,
+      "total_dom_count": 45,
       "hidden_dom_count": 22
     },
     {
@@ -144,23 +144,23 @@
       "switch_url": "https://www.his-j.com/Default.aspx?param=9",
       "tab_counts": {
         "海外旅行": 7,
-        "国内旅行": 20
+        "国内旅行": 16
       },
-      "visible_count": 27,
-      "total_dom_count": 49,
+      "visible_count": 23,
+      "total_dom_count": 45,
       "hidden_dom_count": 22
     }
   ],
   "tab_counts": {
     "海外旅行": 129,
-    "国内旅行": 225
+    "国内旅行": 181
   },
-  "visible_count": 84,
-  "regional_visible_count": 354,
-  "total_dom_count": 539,
+  "visible_count": 72,
+  "regional_visible_count": 310,
+  "total_dom_count": 495,
   "hidden_dom_count": 185,
-  "capture_count": 84,
+  "capture_count": 72,
   "capture_method": "deduplicated_individual_element_screenshot",
-  "derived_image_count": 84,
+  "derived_image_count": 72,
   "evidence_directory": "evidence/his"
 }

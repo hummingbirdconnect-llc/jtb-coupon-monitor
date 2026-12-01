@@ -83,16 +83,6 @@
   "status": "照合済み",
   "matches": [
    {
-    "key": "asoview/asoview-5954b3703a0c499b",
-    "title": "サンリオキャラクターフェスinリトルユニバースOKINAWA セット券 300円OFFクーポン",
-    "basis": "名称一致"
-   },
-   {
-    "key": "asoview/asoview-2ec81b898b0b564c",
-    "title": "【11月】「千葉遊び尽くし！応援割 26」平日30%OFF/休日10%OFFクーポン",
-    "basis": "名称一致"
-   },
-   {
     "key": "asoview/asoview-d38367ec80fe7777",
     "title": "【第2弾】やまぐちのアソビ新発見割2026 30%OFFクーポン",
     "basis": "名称一致"
@@ -220,18 +210,6 @@
     "title": "【北海道キャンペーン】1グループ3,000円引き",
     "basis": "コード一致",
     "code": "t4sttc37rt7p2an9"
-   },
-   {
-    "key": "his/ae14b11e831f",
-    "title": "【鳥取・島根キャンペーン】90日以上前までのお申し込みで1グループ最大10％引き",
-    "basis": "コード一致",
-    "code": "2uatwzkzsleumbqb"
-   },
-   {
-    "key": "his/beedf1c83b32",
-    "title": "【鳥取・島根キャンペーン】1グループ3,000円引き",
-    "basis": "コード一致",
-    "code": "p4mx3uuzs8jyxybb"
    },
    {
     "key": "his/6a0f41c74707",
@@ -379,6 +357,12 @@
     "title": "IHG One Rewards × JTBトラベルメンバー パートナーシッププランで使える割引クーポン",
     "basis": "コード一致",
     "code": "ihgcp"
+   },
+   {
+    "key": "jtb/2611monterey",
+    "title": "ホテルモントレグループ20ホテルで使える割引クーポン",
+    "basis": "コード一致",
+    "code": "monte"
    },
    {
     "key": "jtb/2609sunsunski",
@@ -619,11 +603,6 @@
     "title": "JTBのおすすめ施設で使える秋冬旅割引クーポン",
     "basis": "コード一致",
     "code": "akifu"
-   },
-   {
-    "key": "jtb/2608kyoritsu",
-    "title": "<10～12月出発>【早期割引60】共立リゾート41施設で使える割引クーポン",
-    "basis": "名称一致"
    },
    {
     "key": "jtb/2606kintetsu",
@@ -894,11 +873,6 @@
     "title": "【リニューアル記念】海外航空券＋ホテルどこでも使える割引クーポン",
     "basis": "コード一致",
     "code": "2609c1"
-   },
-   {
-    "key": "jtb/lead-6baf36d2dc7fe9bf4f2c",
-    "title": "【早期割引60】共立リゾート41施設で使える割引クーポン",
-    "basis": "名称一致"
    }
   ],
   "post_id": 4959
@@ -1112,10 +1086,22 @@
     "code": "bf20upncrsullhys"
    },
    {
+    "key": "his/8064ec7f7034",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スイスツアーお1人様10,000円引き",
+    "basis": "コード一致",
+    "code": "dcp7kceadwdjpepn"
+   },
+   {
     "key": "his/7a38a30441e8",
     "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行北欧ツアーお1人様10,000円引き",
     "basis": "コード一致",
     "code": "dcp4dfhdyqjualjr"
+   },
+   {
+    "key": "his/4bb65e7011ec",
+    "title": "学生旅行応援！1名様につき最大5,000円引き",
+    "basis": "コード一致",
+    "code": "4tuszqdyakltwfph"
    },
    {
     "key": "his/0e1612a99e83",
@@ -1176,18 +1162,6 @@
     "title": "【北海道キャンペーン】1グループ3,000円引き",
     "basis": "コード一致",
     "code": "t4sttc37rt7p2an9"
-   },
-   {
-    "key": "his/ae14b11e831f",
-    "title": "【鳥取・島根キャンペーン】90日以上前までのお申し込みで1グループ最大10％引き",
-    "basis": "コード一致",
-    "code": "2uatwzkzsleumbqb"
-   },
-   {
-    "key": "his/beedf1c83b32",
-    "title": "【鳥取・島根キャンペーン】1グループ3,000円引き",
-    "basis": "コード一致",
-    "code": "p4mx3uuzs8jyxybb"
    },
    {
     "key": "his/6a0f41c74707",
@@ -1618,24 +1592,6 @@
     "code": "okisy"
    },
    {
-    "key": "jtb/2610premiumcp",
-    "title": "【JTBが厳選した高級旅館・ホテル予約で使える】年末年始・3連休も利用可能な国内ツアークーポン",
-    "basis": "コード一致",
-    "code": "precp"
-   },
-   {
-    "key": "jtb/2607jalhp",
-    "title": "＜12～3月出発＞【平日出発限定】往復JAL便利用のツアーで使える割引クーポン",
-    "basis": "コード一致",
-    "code": "jalhp"
-   },
-   {
-    "key": "jtb/2606kintetsu",
-    "title": "近鉄・都ホテルズのおすすめ施設で使える割引クーポン",
-    "basis": "コード一致",
-    "code": "kinte"
-   },
-   {
     "key": "jtb/2611sum",
     "title": "【先どり】夏休み・秋旅にも使える！海外ツアールックJTBMySTYLEどこでも使えるクーポン＜2027年7-10月出発＞",
     "basis": "コード一致",
@@ -1928,11 +1884,6 @@
   "status": "照合済み",
   "matches": [
    {
-    "key": "orion_tour/orion_tour-785fccd0163a61d2",
-    "title": "50周年キャンペーンクーポン",
-    "basis": "名称一致"
-   },
-   {
     "key": "orion_tour/lead-edac7814593655416d63",
     "title": "ブラックフライデークーポン",
     "basis": "名称一致"
@@ -2000,12 +1951,6 @@
     "title": "【11月～12月出発】北海道のJRイン6館で使えるクーポン（最大5,000円引き）",
     "basis": "コード一致",
     "code": "jrinn26oc10"
-   },
-   {
-    "key": "rurubu_travel/rurubu_travel-tkmya26jun5-cc87d687c9",
-    "title": "名湯一門 高見屋グループで使えるクーポン（最大10,000円引き）",
-    "basis": "コード一致",
-    "code": "tkmya26jun5"
    },
    {
     "key": "rurubu_travel/rurubu_travel-osaka26jun5-d40c4c3235",
@@ -2272,7 +2217,7 @@
     "code": "mdrk26nov10"
    },
    {
-    "key": "rurubu_travel/rurubu_travel-hwetn26oc20-hwetd26oc20-hwetj26oc20-f05ce375a5",
+    "key": "rurubu_travel/rurubu_travel-hwetd26oc20-hwetj26oc20-hwetf26oc20-3716a240f9",
     "title": "【11月～3月出発】3名から使える！北海道 函館湯の川温泉 海と灯／ヒューイットリゾートで使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
     "code": "hwetd26oc20"
