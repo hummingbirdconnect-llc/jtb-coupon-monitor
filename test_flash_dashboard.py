@@ -6,7 +6,15 @@ from __future__ import annotations
 import unittest
 from datetime import date, datetime
 
+import json
+import tempfile
+from pathlib import Path
+from unittest import mock
+
+import generate_dashboard
 from generate_dashboard import (
+    build_flash_data,
+    load_rep_page_campaigns,
     DEFAULT_CHANGE_RULES,
     annotate_change_log,
     apply_change_rules,
@@ -173,6 +181,44 @@ class PasswordStockTest(unittest.TestCase):
 
     def test_no_api_data_keeps_previous_judgement(self) -> None:
         self.assertIsNone(summarize_password_stock([], now=self.NOW))
+
+
+
+
+class RepPageCampaignsTest(unittest.TestCase):
+    """代表ページの行がキャンペーン欄にだけ入り、ほかの会社とクーポンの行を変えないこと。"""
+
+    PROVIDER = {"id": "yahoo_travel", "label": "Yahoo!トラベル", "rows": [], "hint_rows": [], "data_date": "2026-12-01"}
+    OTHER = {"id": "jalan", "label": "じゃらん", "rows": [], "hint_rows": [], "data_date": "2026-12-01"}
+
+    def _root(self, payload: object) -> Path:
+        root = Path(self.enterContext(tempfile.TemporaryDirectory()))
+        (root / "yahoo_travel_coupon_data").mkdir()
+        (root / "jalan_coupon_data").mkdir()
+        text = payload if isinstance(payload, str) else json.dumps(payload, ensure_ascii=False)
+        (root / "yahoo_travel_coupon_data" / "rep_pages.json").write_text(text, encoding="utf-8")
+        return root
+
+    def test_items_become_official_campaigns(self) -> None:
+        root = self._root({"as_of": "2026-12-01", "items": [
+            {"kind": "セール", "title": "超PayPay祭", "period": "2099年12月1日〜2099年12月9日", "url": "https://example.com/a"},
+            {"kind": "セール", "title": "終わったセール", "period": "2020年1月1日〜2020年1月9日"},
+            {"kind": "セール", "title": ""},
+        ]})
+        registry = [{"id": "yahoo_travel", "data_dir": "yahoo_travel_coupon_data"}, {"id": "jalan", "data_dir": "jalan_coupon_data"}]
+        with mock.patch.object(generate_dashboard, "ROOT", root):
+            flash = build_flash_data([dict(self.PROVIDER), dict(self.OTHER)], registry, [])
+        self.assertEqual([item["title"] for item in flash["campaigns"]], ["超PayPay祭"])
+        item = flash["campaigns"][0]
+        self.assertEqual((item["provider_id"], item["source"], item["as_of"]), ("yahoo_travel", "official", "2026-12-01"))
+        self.assertEqual(flash["events"], [])
+
+    def test_missing_or_broken_file_adds_nothing(self) -> None:
+        root = self._root("{broken")
+        with mock.patch.object(generate_dashboard, "ROOT", root):
+            self.assertEqual(load_rep_page_campaigns({"data_dir": "yahoo_travel_coupon_data"}, self.PROVIDER), [])
+            self.assertEqual(load_rep_page_campaigns({"data_dir": "jalan_coupon_data"}, self.OTHER), [])
+            self.assertEqual(load_rep_page_campaigns({}, self.OTHER), [])
 
 
 if __name__ == "__main__":
