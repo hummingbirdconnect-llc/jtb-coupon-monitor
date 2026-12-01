@@ -766,7 +766,7 @@
       "title": "【10月以降出発】リニューアルOPEN記念！三重県 伊勢志摩 ＮＥＭＵ ＲＥＳＯＲＴ ＨＯＴＥＬ ＮＥＭＵで使えるクーポン（最大10,000円引き）",
       "category": "施設限定クーポン",
       "discount": "最大15%引き",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "rurubu_travel-sgmc26jul20-sgmc26jul15-dc928ffa35": {
       "first_seen": "2026-07-18",
@@ -1222,7 +1222,7 @@
       "title": "香川県のおすすめ施設で使えるクーポン",
       "category": "エリア限定クーポン",
       "discount": "最大¥8,000引き",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "rurubu_travel-xfuku26sp50-dc90bd2fdf": {
       "first_seen": "2026-10-19",
@@ -1246,7 +1246,7 @@
       "title": "「九州ふっこう応援割ながさきキャンペーン」（おとな・こどもひとり1泊あたり最大20,000円引き）",
       "category": "エリア限定クーポン",
       "discount": "最大50%引き",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "rurubu_travel-xkum26oc60-305eab23d8": {
       "first_seen": "2026-10-19",
@@ -1430,7 +1430,7 @@
       "title": "自然と歴史が息づく長野市へ～四季の彩りキャンペーン～（最大10,000円引き）",
       "category": "エリア限定クーポン",
       "discount": "最大20%引き",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "rurubu_travel-pp26taikn50-63df2752f8": {
       "first_seen": "2026-11-02",
@@ -1695,7 +1695,95 @@
       "category": "施設限定クーポン",
       "discount": "最大20%引き",
       "stock_status": "配布中"
+    },
+    "rurubu_travel-xiwts26dc50-8ff9af4045": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "おでんせ！いわて旅割キャンペーン 第3弾【県央・県南エリア】（おとな・こどもひとり1泊あたり最大5,000円引き）",
+      "category": "エリア限定クーポン",
+      "discount": "最大50%引き",
+      "stock_status": "配布終了"
+    },
+    "rurubu_travel-xiwtn26dc50-42744e55c3": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "おでんせ！いわて旅割キャンペーン 第3弾【県北・沿岸エリア】（おとな・こどもひとり1泊あたり最大7,000円引き）",
+      "category": "エリア限定クーポン",
+      "discount": "最大50%引き",
+      "stock_status": "配布終了"
+    },
+    "rurubu_travel-pp26edelh20-7d4079e53c": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "北海道 ホテルモントレエーデルホフ札幌で使えるクーポン（最大10,000円引き）＜第二弾＞",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大20%引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26toho50-3c8d9a665c": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "福島県 東山温泉 御宿東鳳で使えるクーポン",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大¥5,000引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26haman30-e1e0625cf6": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "静岡県 グランドメルキュール浜名湖リゾート＆スパで使えるクーポン",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大¥3,000引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26sirar15-3ff796afe2": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "和歌山県 白浜温泉 白良荘グランドホテルで使えるクーポン（最大5,000円引き）",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大15%引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26sskar15-a647a2d3c4": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "佐賀県 唐津シーサイドホテルで使えるクーポン（最大10,000円引き）",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大15%引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26seya100-26f0494330": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "熊本県 人吉温泉 あゆの里で使えるクーポン",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大¥10,000引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26kirsh15-cb89d4e094": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "鹿児島県 霧島温泉 霧島ホテルで使えるクーポン（最大10,000円引き）",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大15%引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26beach10-bd5326851c": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "沖縄県 ザ・ビーチタワー沖縄（共立リゾート）で使えるクーポン（最大5,000円引き）",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大10%引き",
+      "stock_status": "配布中"
+    },
+    "rurubu_travel-pp26novo15-508fd61338": {
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "title": "【12月～3月出発】沖縄県 インフィニシス 那覇 首里城 ｂｙ ヒューイットリゾートで使えるクーポン（最大5,000円引き）",
+      "category": "＜るるぶトラベルおすすめ施設で使える＞施設限定クーポン",
+      "discount": "最大15%引き",
+      "stock_status": "配布中"
     }
   },
-  "last_updated": "2026-12-01T07:21:52.809695+09:00"
+  "last_updated": "2026-12-01T16:04:40.748241+09:00"
 }

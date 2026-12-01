@@ -1,12 +1,19 @@
 {
-  "last_updated": "2026-12-01T07:20:31.128155+09:00",
+  "last_updated": "2026-12-01T16:03:12.083681+09:00",
   "ids": {
+    "2612jtb_tsdccbT29": {
+      "category": "国内",
+      "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
+      "discount": "最大2,000円引",
+      "area": "全国",
+      "stock_status": "配布中"
+    },
     "2611jtbcpnew": {
       "category": "国内",
       "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
       "discount": "最大10,000円引",
       "area": "全国",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2611black": {
       "category": "国内",
@@ -20,7 +27,7 @@
       "title": "【ブラックフライデー】割引クーポン",
       "discount": "1,000円引",
       "area": "全国",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2611mdscp": {
       "category": "国内",
@@ -120,6 +127,13 @@
       "area": "北海道",
       "stock_status": "配布中"
     },
+    "2612hokka": {
+      "category": "国内",
+      "title": "【札幌・函館・帯広・ルスツ】北海道オススメホテルで使える割引クーポン",
+      "discount": "最大10,000円引",
+      "area": "北海道",
+      "stock_status": "配布終了"
+    },
     "2610dohoku": {
       "category": "国内",
       "title": "道北エリアのおすすめ施設で使える割引クーポン",
@@ -144,6 +158,13 @@
     "2609iwate": {
       "category": "国内",
       "title": "おでんせ！いわて旅割キャンペーン＜第２弾＞",
+      "discount": "最大50％引",
+      "area": "岩手県",
+      "stock_status": "配布中"
+    },
+    "2612iwate": {
+      "category": "国内",
+      "title": "おでんせ！いわて旅割キャンペーン＜第3弾＞",
       "discount": "最大50％引",
       "area": "岩手県",
       "stock_status": "配布中"
@@ -230,6 +251,13 @@
       "title": "がんばろう！八丈島で使えるクーポン",
       "discount": "最大15,000円引",
       "area": "東京都",
+      "stock_status": "配布中"
+    },
+    "2612bouso": {
+      "category": "国内",
+      "title": "今こそ房総！旅応援クーポン",
+      "discount": "最大15,000円引",
+      "area": "千葉県",
       "stock_status": "配布中"
     },
     "2610orientalhorels": {
@@ -594,28 +622,28 @@
       "title": "【ブラックフライデー】海外航空券+ホテルどこでも使える割引クーポン",
       "discount": "最大20,000円引",
       "area": "全方面",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2611bf25": {
       "category": "海外",
       "title": "【ブラックフライデー】海外ツアールックJTBMySTYLEどこでも使えるクーポン（おひとり様25,000円引）",
       "discount": "最大100,000円引",
       "area": "全方面",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2611bf5": {
       "category": "海外",
       "title": "【ブラックフライデー】海外ツアールックJTBMySTYLEどこでも使えるクーポン（おひとり様5,000円引）",
       "discount": "最大20,000円引",
       "area": "全方面",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2611bf10": {
       "category": "海外",
       "title": "【ブラックフライデー】海外ツアールックJTBMySTYLEどこでも使えるクーポン（おひとり様10,000円引）",
       "discount": "最大40,000円引",
       "area": "全方面",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2609yng": {
       "category": "海外",

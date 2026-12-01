@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "3a16925ba6076df54abdebab3031d7a5b611169ed49dc54e0f303df409e7b876",
-  "last_checked_at": "2026-12-01T07:21:44.641205+09:00",
+  "observed_hash": "3024a19c8463475607deac192911e1519f6bb8af8459c060d33af156a39b4e60",
+  "last_checked_at": "2026-12-01T16:04:33.568555+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -42,8 +42,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 13659,
-      "content_hash": "6c93e9e4b98f36aa1f6585f1ce3823ae94697dbffe10a78379ee0bfd680ff5f4"
+      "text_chars": 785,
+      "content_hash": "a4c23bc06a4d7b56dbd828bf6e34a92010873c34eb8ff39db2fdec9b2a5aca50"
     },
     {
       "url": "https://travel.rakuten.co.jp/camp/50luxday/",
@@ -56,8 +56,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 5629,
-      "content_hash": "0c4fc11ae21fb0449978853c02c33a64d4fe6e055538bb19c5857b1d197512f2"
+      "text_chars": 5671,
+      "content_hash": "418830b8f88d42985007a15f6c854aa14f700c1637e331bca65631de13297531"
     },
     {
       "url": "https://travel.rakuten.co.jp/service/smartphone/",
@@ -88,10 +88,10 @@
       "content_hash": "97289e329416c256dd606ea5032dce9b5f288709bbf72b67e3d41b7e6c034141"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-11-30T16:03:46.186956+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "3024a19c8463475607deac192911e1519f6bb8af8459c060d33af156a39b4e60",
+  "queued_candidate_id": "rakuten_travel-3024a19c84634756",
+  "queued_at": "2026-12-01T16:04:33.570836+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-01T09:10:07.480163+09:00",
   "last_audit_candidate_id": "rakuten_travel-3a16925ba6076df5",
   "processed_hash": "3a16925ba6076df54abdebab3031d7a5b611169ed49dc54e0f303df409e7b876",
