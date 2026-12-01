@@ -2414,6 +2414,15 @@ def main() -> None:
     data = build_dashboard_data()
     out_dir = ROOT / "dashboard"
     html_file, json_file = write_dashboard_outputs(data, out_dir)
+    # 台帳（名簿と会社別の小さなデータ）。失敗しても画面の生成は止めない。
+    # 台帳が古いままかどうかは、名簿の source_generated_at で見分けられる。
+    try:
+        from ledger_export import write_ledger
+
+        ledger_index = write_ledger(data, out_dir / "ledger")
+        print(f"- ledger: {ledger_index.relative_to(ROOT)}")
+    except Exception as error:  # noqa: BLE001
+        print(f"- ledger: FAILED ({error})")
 
     provider_count = len(data["providers"])
     provider_with_data = sum(1 for provider in data["providers"] if provider["rows"])

@@ -1,0 +1,403 @@
+"""クーポン台帳の出力（名簿1枚＋会社別の小さなデータ）。
+
+ダッシュボードの機械向けJSON（dashboard/latest.json）を読み、次を書き出す。
+
+    dashboard/ledger/index.json            会社の名簿（全社・段・許容時間・点検漏れ）
+    dashboard/ledger/providers/<id>.json   会社ごとの券（台帳の状態つき）
+
+台帳の状態は「配布中」「配布終了」「未確認」の3つ。
+「配布中」「配布終了」を名乗れるのは、出どころが公式で、公式を見た時刻が
+段ごとの許容時間の内にある券だけ。それ以外は理由つきで「未確認」にする。
+
+既存の「配布状況」の列とダッシュボードの画面は変えない。
+
+    python3 ledger_export.py                       # dashboard/latest.json から作る
+    python3 ledger_export.py --now 2026-12-02T00:00:00+09:00   # 時刻を進めた試し
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import re
+from datetime import date, datetime, time, timedelta, timezone
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent
+TIERS_PATH = ROOT / "config" / "ledger_tiers.json"
+JST = timezone(timedelta(hours=9))
+LEDGER_SCHEMA_VERSION = 1
+
+ACTIVE = "配布中"
+ENDED = "配布終了"
+UNCONFIRMED = "未確認"
+
+# 未確認の理由（1つだけ付ける）
+REASON_COPY = "写し"            # 記事の写し・手作業の台帳が出どころ
+REASON_PENDING = "判定待ち"      # 公式は取得したが、中身の判定が済んでいない
+REASON_NO_TIME = "確認時刻なし"  # 公式を見た時刻が分からない
+REASON_STALE = "古い"            # 許容時間を過ぎた
+REASON_PAUSED = "休止"           # 調べない段の会社
+
+NON_OFFICIAL_SOURCES = {"article_snapshot", "manual_master"}
+STALLED_STATUSES = {"audit_pending", "baseline_pending"}
+CONFIRMING_STATUSES = {"success", "unchanged"}
+ENDED_LABELS = {"配布終了", "上限到達"}
+PENDING_LABELS = {"要確認"}
+
+_FULL_DATE = re.compile(r"(\d{4})\s*[/\-.年]\s*(\d{1,2})\s*[/\-.月]\s*(\d{1,2})\s*日?")
+_SHORT_DATE = re.compile(r"(?<![\d/\-.])(\d{1,2})\s*[/月]\s*(\d{1,2})\s*日?(?![\d/])")
+_TIME = re.compile(r"(\d{1,2})\s*[:：]\s*(\d{2})")
+_RANGE_MARK = re.compile(r"[～〜~－—–]|\s-\s|から|まで")
+
+
+def load_tiers(path: Path = TIERS_PATH) -> dict[str, Any]:
+    with path.open("r", encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def tier_by_provider(tiers: dict[str, Any]) -> dict[str, dict[str, Any]]:
+    """会社ID → 段。同じ会社が2つの段にあれば止める。"""
+    mapping: dict[str, dict[str, Any]] = {}
+    for tier in tiers["tiers"]:
+        for provider_id in tier["provider_ids"]:
+            if provider_id in mapping:
+                raise ValueError(f"会社が2つの段に入っています: {provider_id}")
+            mapping[provider_id] = tier
+    return mapping
+
+
+def parse_timestamp(value: Any) -> datetime | None:
+    """ISO形式の時刻か「YYYY-MM-DD」を読む。日付だけなら、その日の終わりに見た物として数える。"""
+    text = str(value or "").strip()
+    if not text:
+        return None
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", text):
+        day = date.fromisoformat(text)
+        return datetime.combine(day, time(23, 59), tzinfo=JST)
+    try:
+        parsed = datetime.fromisoformat(text.replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    if parsed.tzinfo is None:
+        parsed = parsed.replace(tzinfo=JST)
+    return parsed.astimezone(JST)
+
+
+def parse_period_end(text: Any) -> dict[str, str]:
+    """予約期間の文字から、終わりの日と時刻を読む。読めなければ空で返す。
+
+    返す値: {"end_date": "YYYY-MM-DD", "end_time": "HH:MM" か ""}
+    年が書かれていない終わりの日は、始まりの年から補う。始まりも無ければ読まない。
+    """
+    raw = str(text or "").strip()
+    empty = {"end_date": "", "end_time": ""}
+    if not raw:
+        return empty
+    fulls = list(_FULL_DATE.finditer(raw))
+    if not fulls:
+        return empty
+    last = fulls[-1]
+    year, month, day = int(last.group(1)), int(last.group(2)), int(last.group(3))
+    tail_start = last.end()
+    # 「2026/10/7～12/15」のように、後ろの日付に年が無い書き方
+    after = raw[tail_start:]
+    short = None
+    if _RANGE_MARK.search(after):
+        short = _SHORT_DATE.search(after)
+    if short:
+        end_month, end_day = int(short.group(1)), int(short.group(2))
+        end_year = year + 1 if end_month < month else year
+        year, month, day = end_year, end_month, end_day
+        tail_start = last.end() + short.end()
+    elif len(fulls) == 1:
+        # 日付が1つだけの時は、それが「終わり」だと分かる書き方に限る
+        before = raw[: last.start()]
+        is_end = bool(_RANGE_MARK.search(before)) or "まで" in after
+        is_start_only = not is_end and bool(_RANGE_MARK.search(after))
+        if is_start_only or not is_end:
+            return empty
+    try:
+        end_day_value = date(year, month, day)
+    except ValueError:
+        return empty
+    end_time = ""
+    time_match = _TIME.search(raw[tail_start:])
+    if time_match:
+        hour, minute = int(time_match.group(1)), int(time_match.group(2))
+        if hour == 24 and minute == 0:
+            end_time = ""  # 24:00 は「その日の終わり」と同じ
+        elif 0 <= hour <= 23 and 0 <= minute <= 59:
+            end_time = f"{hour:02d}:{minute:02d}"
+    return {"end_date": end_day_value.isoformat(), "end_time": end_time}
+
+
+def period_has_passed(end: dict[str, str], now: datetime) -> bool:
+    """終わりの時刻を過ぎたか。時刻が無ければ、その日の24時まで配布中。"""
+    if not end.get("end_date"):
+        return False
+    day = date.fromisoformat(end["end_date"])
+    if end.get("end_time"):
+        hour, minute = (int(part) for part in end["end_time"].split(":"))
+        # 「9:59まで」は 9:59 の1分が終わるまで使える
+        limit = datetime.combine(day, time(hour, minute), tzinfo=JST) + timedelta(minutes=1)
+    else:
+        limit = datetime.combine(day + timedelta(days=1), time(0, 0), tzinfo=JST)
+    return now >= limit
+
+
+def provider_confirmed_at(provider: dict[str, Any]) -> datetime | None:
+    """会社の券を、公式でいつ確かめたと言えるか。
+
+    取得して判定まで済んだ回（success・unchanged）は、取得の時刻を使う。
+    取得だけ済んで判定が待ちの回は、券の中身は前の判定のままなので、データの日付を使う。
+    """
+    check = provider.get("check_status") or {}
+    data_time = parse_timestamp(provider.get("data_date"))
+    fetched = parse_timestamp(provider.get("official_fetched_at"))
+    candidates = [data_time]
+    if check.get("status") in CONFIRMING_STATUSES:
+        candidates.append(fetched)
+    known = [value for value in candidates if value is not None]
+    return max(known) if known else None
+
+
+def classify_row(
+    row: dict[str, Any],
+    provider: dict[str, Any],
+    tier: dict[str, Any],
+    now: datetime,
+) -> dict[str, str]:
+    """券1件の台帳の状態を決める。"""
+    end = parse_period_end(row.get("予約期間"))
+    row_time = parse_timestamp(row.get("公式確認時刻"))
+    provider_time = provider_confirmed_at(provider)
+    known = [value for value in (row_time, provider_time) if value is not None]
+    confirmed = max(known) if known else None
+    result = {
+        "台帳の状態": UNCONFIRMED,
+        "未確認の理由": "",
+        "確認時刻": confirmed.isoformat(timespec="minutes") if confirmed else "",
+        "終わりの日": end["end_date"],
+        "終わりの時刻": end["end_time"],
+    }
+    source = str(row.get("データ元") or "")
+    original = str(row.get("配布状況") or "")
+    allowed = tier.get("allowed_hours")
+
+    if source in NON_OFFICIAL_SOURCES or provider.get("legacy_used"):
+        result["未確認の理由"] = REASON_COPY
+    elif allowed is None:
+        result["未確認の理由"] = REASON_PAUSED
+    elif original in PENDING_LABELS:
+        result["未確認の理由"] = REASON_PENDING
+    elif confirmed is None:
+        result["未確認の理由"] = REASON_NO_TIME
+    elif (now - confirmed) > timedelta(hours=allowed):
+        result["未確認の理由"] = REASON_STALE
+    elif original in ENDED_LABELS or period_has_passed(end, now):
+        result["台帳の状態"] = ENDED
+    else:
+        result["台帳の状態"] = ACTIVE
+    return result
+
+
+def provider_alerts(
+    provider: dict[str, Any],
+    tier: dict[str, Any],
+    now: datetime,
+    stalled_after_hours: int,
+) -> list[dict[str, str]]:
+    """会社の点検漏れ。画面とお知らせに出す。"""
+    allowed = tier.get("allowed_hours")
+    if allowed is None:
+        return []
+    alerts: list[dict[str, str]] = []
+    check = provider.get("check_status") or {}
+    status = str(check.get("status") or "")
+    fetched = parse_timestamp(provider.get("official_fetched_at"))
+    confirmed = provider_confirmed_at(provider)
+
+    if status == "error" or int(check.get("failed_source_count") or 0) > 0:
+        alerts.append({
+            "種類": "取得の失敗",
+            "いつから": fetched.date().isoformat() if fetched else "",
+            "内容": str(check.get("error") or "公式ページの取得に失敗したページがあります"),
+        })
+    if status in STALLED_STATUSES and fetched and (now - fetched) > timedelta(hours=stalled_after_hours):
+        alerts.append({
+            "種類": "判定の止まり",
+            "いつから": fetched.date().isoformat(),
+            "内容": "公式ページは取得済みですが、中身の判定が済んでいません",
+        })
+    if confirmed is None:
+        alerts.append({"種類": "確認時刻なし", "いつから": "", "内容": "公式を見た時刻の記録がありません"})
+    elif (now - confirmed) > timedelta(hours=allowed):
+        days = (now - confirmed).days
+        alerts.append({
+            "種類": "許容時間の超過",
+            "いつから": confirmed.date().isoformat(),
+            "内容": f"最後に確かめてから{days}日たっています（許容は{allowed}時間）",
+        })
+    waiting = sum(1 for row in provider.get("rows", []) if str(row.get("配布状況") or "") in PENDING_LABELS)
+    if waiting:
+        alerts.append({
+            "種類": "判定待ちの券",
+            "いつから": "",
+            "内容": f"配布中か終了かが決まっていない券が{waiting}件あります",
+        })
+    copies = sum(
+        1 for row in provider.get("rows", [])
+        if str(row.get("データ元") or "") in NON_OFFICIAL_SOURCES
+    )
+    if copies or provider.get("legacy_used"):
+        alerts.append({
+            "種類": "写しのデータ",
+            "いつから": str(provider.get("data_date") or ""),
+            "内容": "記事の写し・手作業の台帳が出どころの券があります（公式の確認ではありません）",
+        })
+    return alerts
+
+
+def build_ledger(
+    dashboard: dict[str, Any],
+    tiers: dict[str, Any],
+    now: datetime | None = None,
+) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
+    """名簿と、会社別のデータを作る。"""
+    now = now or datetime.now(JST)
+    tier_map = tier_by_provider(tiers)
+    stalled_after = int(tiers.get("stalled_after_hours", 24))
+    site_add = tiers.get("site_targets_add") or {}
+
+    missing = [p["id"] for p in dashboard["providers"] if p["id"] not in tier_map]
+    if missing:
+        raise ValueError(f"段が決まっていない会社があります: {', '.join(missing)}")
+
+    roster: list[dict[str, Any]] = []
+    files: dict[str, dict[str, Any]] = {}
+    totals = {ACTIVE: 0, ENDED: 0, UNCONFIRMED: 0}
+    for provider in dashboard["providers"]:
+        tier = tier_map[provider["id"]]
+        counts = {ACTIVE: 0, ENDED: 0, UNCONFIRMED: 0}
+        reasons: dict[str, int] = {}
+        rows_out = []
+        for row in provider.get("rows", []):
+            verdict = classify_row(row, provider, tier, now)
+            counts[verdict["台帳の状態"]] += 1
+            if verdict["未確認の理由"]:
+                reasons[verdict["未確認の理由"]] = reasons.get(verdict["未確認の理由"], 0) + 1
+            merged = {key: value for key, value in row.items() if value not in ("", None, [], {})}
+            merged.update({key: value for key, value in verdict.items() if value != ""})
+            merged["台帳の状態"] = verdict["台帳の状態"]
+            rows_out.append(merged)
+        for key in totals:
+            totals[key] += counts[key]
+
+        alerts = provider_alerts(provider, tier, now, stalled_after)
+        confirmed = provider_confirmed_at(provider)
+        targets = list(provider.get("site_targets") or [])
+        for extra in site_add.get(provider["id"], []):
+            if extra not in targets:
+                targets.append(extra)
+        if tier.get("allowed_hours") is None:
+            health = "休止"
+        elif alerts:
+            health = "点検漏れ"
+        else:
+            health = "正常"
+        entry = {
+            "id": provider["id"],
+            "会社": provider["label"],
+            "段": tier["label"],
+            "調べる頻度": tier["cadence_label"],
+            "許容時間": tier.get("allowed_hours"),
+            "対象サイト": targets,
+            "状態": health,
+            "最後に確かめた時刻": confirmed.isoformat(timespec="minutes") if confirmed else "",
+            "公式を取得した時刻": str(provider.get("official_fetched_at") or ""),
+            "データの日付": str(provider.get("data_date") or ""),
+            "点検漏れ": alerts,
+            "件数": counts,
+            "未確認の内訳": reasons,
+            "データ": f"providers/{provider['id']}.json",
+        }
+        roster.append(entry)
+        files[provider["id"]] = {
+            "schema_version": LEDGER_SCHEMA_VERSION,
+            "generated_at": now.isoformat(timespec="minutes"),
+            "source_generated_at": dashboard.get("generated_at", ""),
+            **{key: entry[key] for key in entry if key != "データ"},
+            "券": rows_out,
+        }
+
+    index = {
+        "schema_version": LEDGER_SCHEMA_VERSION,
+        "generated_at": now.isoformat(timespec="minutes"),
+        "source_generated_at": dashboard.get("generated_at", ""),
+        "読み方": (
+            "会社は必ずこの名簿から探す。券の中身は「データ」のファイルを開く。"
+            "「台帳の状態」が未確認の券は、公式で確かめた物として扱わない。"
+            "source_generated_at がダッシュボードの generated_at と違う時は、この台帳は古い。"
+        ),
+        "会社の数": len(roster),
+        "件数": totals,
+        "点検漏れの会社": [entry["id"] for entry in roster if entry["状態"] == "点検漏れ"],
+        "段": [
+            {
+                "id": tier["id"],
+                "名前": tier["label"],
+                "調べる頻度": tier["cadence_label"],
+                "許容時間": tier.get("allowed_hours"),
+                "会社の数": len(tier["provider_ids"]),
+            }
+            for tier in tiers["tiers"]
+        ],
+        "会社": roster,
+    }
+    return index, files
+
+
+def write_ledger(
+    dashboard: dict[str, Any],
+    out_dir: Path,
+    tiers: dict[str, Any] | None = None,
+    now: datetime | None = None,
+) -> Path:
+    """台帳を書き出し、名簿のパスを返す。消えた会社のファイルは残さない。"""
+    index, files = build_ledger(dashboard, tiers or load_tiers(), now)
+    provider_dir = out_dir / "providers"
+    provider_dir.mkdir(parents=True, exist_ok=True)
+    for stale in provider_dir.glob("*.json"):
+        if stale.stem not in files:
+            stale.unlink()
+    for provider_id, payload in files.items():
+        (provider_dir / f"{provider_id}.json").write_text(
+            json.dumps(payload, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
+        )
+    index_path = out_dir / "index.json"
+    index_path.write_text(json.dumps(index, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    return index_path
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="クーポン台帳（名簿と会社別データ）を書き出す")
+    parser.add_argument("--input", default=str(ROOT / "dashboard" / "latest.json"))
+    parser.add_argument("--out", default=str(ROOT / "dashboard" / "ledger"))
+    parser.add_argument("--now", default="", help="時刻を進めた試し用（ISO形式）")
+    args = parser.parse_args(argv)
+
+    dashboard = json.loads(Path(args.input).read_text(encoding="utf-8"))
+    now = parse_timestamp(args.now) if args.now else None
+    index_path = write_ledger(dashboard, Path(args.out), now=now)
+    index = json.loads(index_path.read_text(encoding="utf-8"))
+    print("ledger build")
+    print(f"- 会社: {index['会社の数']}")
+    print(f"- 件数: {index['件数']}")
+    print(f"- 点検漏れの会社: {len(index['点検漏れの会社'])}")
+    print(f"- 名簿: {index_path}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
