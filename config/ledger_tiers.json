@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "note": "クーポン台帳の段（調べる頻度と許容時間）。会社は必ずどれか1つの段に入れる。provider_registry.json の監視頻度は変えない。ここは台帳の「配布中と名乗れる時間」だけを決める。",
+  "stalled_after_hours": 24,
+  "tiers": [
+    {
+      "id": "main",
+      "label": "主力",
+      "cadence_label": "毎日1〜2回",
+      "allowed_hours": 36,
+      "provider_ids": [
+        "jtb", "his", "rakuten_travel", "jalan", "knt", "asoview",
+        "rurubu_travel", "tobu_top_tours", "ikkyu", "yahoo_travel", "jalpack"
+      ]
+    },
+    {
+      "id": "mid_priority",
+      "label": "中堅・優先",
+      "cadence_label": "週2回",
+      "allowed_hours": 96,
+      "provider_ids": [
+        "yomiuri_travel", "jalan_activity", "jalan_rentacar", "jalan_pack",
+        "club_tourism", "jr_tokai_tours", "hankyu_travel", "activityjapan",
+        "skypack_tours", "tabirai_rentacar", "tripcom", "expedia"
+      ]
+    },
+    {
+      "id": "mid_standard",
+      "label": "中堅・標準",
+      "cadence_label": "週1回",
+      "allowed_hours": 192,
+      "provider_ids": [
+        "hotels", "surprice", "yumeyado", "newt", "jamjam", "nippon_travel",
+        "yukoyuko", "klook", "jtrip", "orion_tour", "skyticket", "traveloka"
+      ]
+    },
+    {
+      "id": "monthly",
+      "label": "月1回",
+      "cadence_label": "月1回",
+      "allowed_hours": 840,
+      "provider_ids": ["skyscanner", "booking", "agoda", "relux", "toku"]
+    },
+    {
+      "id": "paused",
+      "label": "休止・別枠",
+      "cadence_label": "調べない",
+      "allowed_hours": null,
+      "provider_ids": ["airtrip", "jcation", "shirokuma_tour", "lbreath"]
+    }
+  ],
+  "site_targets_add": {
+    "jalpack": ["yakushimafan"],
+    "asoview": ["yakushimafan"],
+    "tobu_top_tours": ["yakushimafan"],
+    "tripcom": ["welltrip"],
+    "expedia": ["welltrip", "yakushimafan"],
+    "hotels": ["welltrip", "yakushimafan"]
+  }
+}
