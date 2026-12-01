@@ -434,7 +434,11 @@ def check_cross_field_consistency(coupons, service_name=""):
         if c.get("stock_status") == "配布中":
             booking = c.get("booking_period", "")
             end_date = _extract_any_end_date(booking)
-            if end_date and end_date <= today_s:
+            # JTBは最終日の当日はまだ予約できるので、翌日から終了にする
+            expired = end_date and (
+                end_date < today_s if service_name == "JTB" else end_date <= today_s
+            )
+            if expired:
                 c["stock_status"] = "配布終了"
                 warnings.append(
                     f"[{service_name}] {cid}「{title}」: "

@@ -511,7 +511,8 @@ def mark_expired_by_booking_period(coupons):
             continue
 
         end_date = parse_booking_end_date(c.get("booking_period", ""))
-        if end_date and end_date <= today:
+        # 最終日の当日はまだ予約できるので、翌日から終了にする
+        if end_date and end_date < today:
             c["stock_status"] = "配布終了"
             expired_count += 1
             print(f"  📅 期間終了: [{c['category']}] {c['title'][:50]} "
