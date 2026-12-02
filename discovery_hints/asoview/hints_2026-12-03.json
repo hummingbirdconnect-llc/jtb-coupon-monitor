@@ -1,0 +1,46 @@
+{
+  "provider_id": "asoview",
+  "provider_label": "アソビュー",
+  "generated_at": "2026-12-03T07:39:01.481521+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 20,
+  "registered_url_count": 1,
+  "candidates": [
+    {
+      "title": "名古屋おでかけ特集クーポン 第3弾",
+      "kind": "coupon",
+      "found_url": "https://www.asoview.com/coupon/",
+      "official_url": "https://www.asoview.com/coupon/",
+      "official_domain_match": true,
+      "evidence": "保存済み公式ページ 2026-12-03 07:30: 表示価格から10%OFF。12/15まで有効。値引き上限1,000円。年・開始日の表記なし。獲得にはログインが必要。",
+      "observed_date": "2026-12-03",
+      "discount": "表示価格から10%OFF",
+      "period": "12/15まで有効",
+      "confidence": "medium",
+      "status": "known_url",
+      "matched_title": ""
+    },
+    {
+      "title": "神戸須磨シーワールド 3%OFFクーポン",
+      "kind": "coupon",
+      "found_url": "https://www.asoview.com/coupon/",
+      "official_url": "https://www.asoview.com/coupon/",
+      "official_domain_match": true,
+      "evidence": "保存済み公式ページ 2026-12-03 07:30: 表示価格から3%OFF。12/31まで有効。年・開始日の表記なし。獲得にはログインが必要。",
+      "observed_date": "2026-12-03",
+      "discount": "表示価格から3%OFF",
+      "period": "12/31まで有効",
+      "confidence": "medium",
+      "status": "known_url",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 2,
+  "hints_file": "discovery_hints/asoview/hints_2026-12-03.json"
+}
