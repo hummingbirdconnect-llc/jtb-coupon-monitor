@@ -1,32 +1,32 @@
 {
   "provider_id": "jalan_rentacar",
-  "observed_hash": "573412f7497c243e82e7a881412167eaee88137e0d8e110bce8c7d6c3938bf03",
-  "last_checked_at": "2026-11-09T09:08:40.223607+09:00",
+  "observed_hash": "6df0d5937966926db60c308e7ca83fc589d36ff8493fc12f18eb0867f6eb3ea4",
+  "last_checked_at": "2026-12-02T18:05:17.751910+09:00",
   "sources": [
     {
-      "url": "https://www.jalan.net/rentacar/themes/sweet/",
+      "url": "https://www.jalan.net/rentacar/coupons/",
       "ok": true,
       "status_code": 200,
       "fetch_method": "html",
       "error": "",
-      "purpose": "スイート沖縄クーポン",
+      "purpose": "じゃらんレンタカーのクーポン一覧（配布中の券と、特集ページへの入口）",
       "source_role": "official_source",
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 4021,
-      "content_hash": "5ed1fe9eb14995fe32cac61efa450497fc0b55020ac1616946a8da6bf7d20cf4"
+      "text_chars": 478,
+      "content_hash": "6b4fc1a9bab3cd7af4a7fd5d50021c571ed1361c3b8a3f14e1217fc89f768995"
     }
   ],
   "queued_hash": "",
   "queued_candidate_id": "",
-  "queued_at": "2026-11-09T09:08:40.224105+09:00",
+  "queued_at": "2026-12-02T18:05:17.752629+09:00",
   "last_audit_status": "processed",
-  "last_audited_at": "2026-11-15T09:13:02.783410+09:00",
-  "last_audit_candidate_id": "jalan_rentacar-573412f7497c243e",
-  "processed_hash": "573412f7497c243e82e7a881412167eaee88137e0d8e110bce8c7d6c3938bf03",
-  "last_processed_at": "2026-11-15T09:13:02.783410+09:00",
-  "last_changed_at": "2026-11-15T09:13:02.783410+09:00",
-  "latest_file": "coupons_2026-11-15.json",
-  "semantic_hash": "e2438ed36ba012700ca0b6953edc83eef6abc91f8a779e10f104c4b2c89c494f"
+  "last_audited_at": "2026-12-02T18:05:26.295642+09:00",
+  "last_audit_candidate_id": "jalan_rentacar-6df0d5937966926d",
+  "processed_hash": "6df0d5937966926db60c308e7ca83fc589d36ff8493fc12f18eb0867f6eb3ea4",
+  "last_processed_at": "2026-12-02T18:05:26.295642+09:00",
+  "last_changed_at": "2026-12-02T18:05:26.295642+09:00",
+  "latest_file": "coupons_2026-12-02.json",
+  "semantic_hash": "ed65e846bce932c92e5395ebc6eda807a18fe85a43ecbec885a97e87ae9a6861"
 }
