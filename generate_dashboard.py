@@ -17,7 +17,17 @@ from typing import Any
 from deal_catalog import build_catalog
 from article_watch import load_article_watch
 from his_regions import coupon_region_codes
-from affiliate_links import affiliate_setup_status, load_affiliate_config, resolve_affiliate_url
+from affiliate_links import (
+    PAGE_LINK_SITES,
+    PAGE_STATUS_SET,
+    affiliate_setup_status,
+    load_affiliate_config,
+    normalize_page_url,
+    page_link_table,
+    resolve_affiliate_url,
+    resolve_page_link,
+    uses_page_links,
+)
 from grok_deal_discovery import latest_hints_file
 
 JST = timezone(timedelta(hours=9))
@@ -60,6 +70,13 @@ MANUAL_ACCESS_LABELS = {
     "dynamic_browser": "画面確認待ち",
 }
 
+# 掲載ページの表でリンクを選ぶ会社（HIS）の列。記事を作る道具はこの列の値だけを使う。
+PAGE_NAME_COLUMN = "掲載ページ"
+PAGE_STATUS_COLUMN = "リンク設定"
+PAGE_LINK_COLUMNS = {site: f"ASP計測リンク（{label}）" for site, label in PAGE_LINK_SITES}
+PREVIOUS_DASHBOARD = ROOT / "dashboard" / "latest.json"
+EXTRA_PAGE_PROVIDERS = {"his"}
+
 JTB_CATEGORY_COLUMNS = ["記事カテゴリ", "分類根拠", "予約対象地域", "利用者条件", "利用可能プラン", "予約方法", "対象ブランド", "割引の条件"]
 
 COMMON_COLUMNS = [
@@ -69,6 +86,9 @@ COMMON_COLUMNS = [
     "表示地域",
     "公式確認時刻",
     "詳細URL",
+    PAGE_NAME_COLUMN,
+    PAGE_STATUS_COLUMN,
+    *PAGE_LINK_COLUMNS.values(),
     "ASP計測リンク",
     "タイトル",
     "カテゴリ",
@@ -480,6 +500,7 @@ def format_coupon_row(
     provider: dict[str, Any],
     file_kind: str,
     affiliate_config: dict[str, Any] | None = None,
+    page_table: list[dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     detail = coupon.get("detail_data") or {}
     status = first_value(coupon, ["stock_status", "status"]) or "要確認"
@@ -503,7 +524,7 @@ def format_coupon_row(
         "表示地域": first_value(coupon, ["official_area"]),
         "公式確認時刻": first_value(coupon, ["official_checked_at"]),
         "詳細URL": first_value(coupon, ["detail_url", "source_url"]),
-        "ASP計測リンク": resolve_affiliate_url(coupon, affiliate_config or {}),
+        "ASP計測リンク": resolve_affiliate_url(coupon, affiliate_config or {}, provider.get("id")),
         "タイトル": first_value(coupon, ["title", "name"]),
         "カテゴリ": first_value(coupon, ["category", "area"]),
         "種別": kind_label(coupon),
@@ -537,6 +558,13 @@ def format_coupon_row(
     row["_region_codes"] = (
         coupon_region_codes(coupon) if provider.get("id") == "his" else []
     )
+    if uses_page_links(provider.get("id")):
+        table = page_table if page_table is not None else page_link_table(affiliate_config or {})
+        resolved = resolve_page_link(row["詳細URL"], table)
+        row[PAGE_NAME_COLUMN] = resolved["page_name"]
+        row[PAGE_STATUS_COLUMN] = resolved["status"]
+        for site, column in PAGE_LINK_COLUMNS.items():
+            row[column] = resolved["links"][site]
     return row
 
 
@@ -860,6 +888,93 @@ def format_hint_rows(provider: dict[str, Any], hints: dict[str, Any]) -> list[di
     return rows
 
 
+def previous_page_table(provider_id: str, path: Path | None = None) -> list[dict[str, Any]]:
+    """前回のダッシュボードの行から、掲載ページの表を組み直す（1回分だけ引き継ぐ）。
+
+    Secrets を戻さずに作り直したとき（手元の監査など）に、リンク列が消えないようにする。
+    引き継げるのは、前回が Secrets の表で作られたときだけ。引き継ぎの引き継ぎはしない。
+    使うのは公開済みのダッシュボードにある値だけ。
+    """
+    path = path or PREVIOUS_DASHBOARD
+    try:
+        data = load_json(path)
+    except (OSError, ValueError):
+        return []
+    providers = data.get("providers", []) if isinstance(data, dict) else []
+    previous = next((item for item in providers if isinstance(item, dict) and item.get("id") == provider_id), None)
+    if not previous or previous.get("page_link_table_source") != "secrets":
+        return []
+    table: dict[str, dict[str, Any]] = {}
+    for row in list(previous.get("rows") or []) + list(previous.get("extra_page_rows") or []):
+        if not isinstance(row, dict):
+            continue
+        key = normalize_page_url(row.get("詳細URL"))
+        links = {site: str(row.get(column) or "") for site, column in PAGE_LINK_COLUMNS.items()}
+        if not key or key in table or not (row.get(PAGE_NAME_COLUMN) or any(links.values())):
+            continue
+        table[key] = {
+            "page_url": row.get("詳細URL", ""),
+            "page_key": key,
+            "page_name": str(row.get(PAGE_NAME_COLUMN) or ""),
+            "links": links,
+        }
+    return list(table.values())
+
+
+def resolve_page_table(provider_id: str, affiliate_config: dict[str, Any]) -> tuple[list[dict[str, Any]], str]:
+    table = page_link_table(affiliate_config)
+    if table:
+        return table, "secrets"
+    carried = previous_page_table(provider_id)
+    if carried:
+        return carried, "previous_dashboard"
+    return [], "none"
+
+
+def load_extra_page_rows(
+    provider: dict[str, Any],
+    affiliate_config: dict[str, Any],
+    page_table: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """クーポン一覧の外のページ（中四国LINEなど）の券を、同じ列の形で返す。"""
+    if provider.get("id") not in EXTRA_PAGE_PROVIDERS:
+        return [], []
+    from his_extra_pages import EXTRA_PAGES_FILE, load_extra_coupons
+
+    if not provider.get("data_dir"):
+        return [], []
+    coupons, pages = load_extra_coupons(ROOT / provider["data_dir"] / EXTRA_PAGES_FILE.name)
+    rows = [format_coupon_row(coupon, provider, "extra_page", affiliate_config, page_table) for coupon in coupons]
+    return rows, pages
+
+
+def page_link_summary(rows: list[dict[str, Any]]) -> tuple[int, list[dict[str, Any]]]:
+    """配布終了を除いた未設定の件数と、掲載ページごとのまとめ。"""
+    unset = 0
+    pages: dict[str, dict[str, Any]] = {}
+    for row in rows:
+        status = row.get(PAGE_STATUS_COLUMN, "")
+        if row.get("配布状況") != "配布終了" and status != PAGE_STATUS_SET:
+            unset += 1
+        key = normalize_page_url(row.get("詳細URL")) or "（掲載ページ不明）"
+        page = pages.setdefault(
+            key,
+            {
+                "page_url": row.get("詳細URL", ""),
+                "page_name": row.get(PAGE_NAME_COLUMN, ""),
+                "status": status,
+                "count": 0,
+                "active_count": 0,
+                "links": {site: row.get(column, "") for site, column in PAGE_LINK_COLUMNS.items()},
+            },
+        )
+        page["count"] += 1
+        if row.get("配布状況") != "配布終了":
+            page["active_count"] += 1
+    ordered = sorted(pages.values(), key=lambda item: (item["status"] == PAGE_STATUS_SET, -item["count"]))
+    return unset, ordered
+
+
 def build_provider_payload(
     provider: dict[str, Any], pending_audit_counts: dict[str, int] | None = None
 ) -> dict[str, Any]:
@@ -869,7 +984,18 @@ def build_provider_payload(
         coupons, latest_file, file_kind = load_latest_data(provider.get("legacy_data_dir"))
         legacy_used = bool(coupons)
     affiliate_config = load_affiliate_config(provider["id"])
-    rows = [format_coupon_row(coupon, provider, file_kind, affiliate_config) for coupon in coupons]
+    page_mode = uses_page_links(provider["id"])
+    page_table, page_table_source = (
+        resolve_page_table(provider["id"], affiliate_config) if page_mode else ([], "")
+    )
+    rows = [
+        format_coupon_row(coupon, provider, file_kind, affiliate_config, page_table if page_mode else None)
+        for coupon in coupons
+    ]
+    extra_rows, extra_pages = (
+        load_extra_page_rows(provider, affiliate_config, page_table) if page_mode else ([], [])
+    )
+    page_unset_count, page_link_pages = page_link_summary(rows + extra_rows) if page_mode else (0, [])
     log_rows = apply_change_rules(
         format_log_rows(load_change_log(provider.get("data_dir"))),
         provider_change_rules(provider),
@@ -880,6 +1006,14 @@ def build_provider_payload(
     monitor_mode = "指定時" if on_demand else ("常時（Mac）" if jp_only else "常時")
     pending_audits = (pending_audit_counts or {}).get(provider["id"], 0)
     affiliate_status = affiliate_setup_status(provider["id"])
+    if page_mode:
+        source_note = {
+            "secrets": "",
+            "previous_dashboard": "・前回のダッシュボードから引き継ぎ",
+            "none": "",
+        }.get(page_table_source, "")
+        table_label = f"掲載ページの表 {len(page_table)}ページ{source_note}" if page_table else "掲載ページの表なし"
+        affiliate_status = f"{table_label}（リンク未設定 {page_unset_count}件）"
     hints = load_hints(provider["id"])
     hint_rows = format_hint_rows(provider, hints)
     active = sum(1 for row in rows if row["配布状況"] == "配布中")
@@ -991,6 +1125,18 @@ def build_provider_payload(
         "deep_dive_at": deep_dive_at,
         "pending_audit_count": pending_audits,
         "asp_setup_status": affiliate_status,
+        "page_link_mode": page_mode,
+        "page_link_sites": (
+            [{"key": site, "label": label, "column": PAGE_LINK_COLUMNS[site]} for site, label in PAGE_LINK_SITES]
+            if page_mode
+            else []
+        ),
+        "page_link_table_source": page_table_source,
+        "page_link_table_count": len(page_table),
+        "page_link_unset_count": page_unset_count,
+        "page_link_pages": page_link_pages,
+        "extra_page_rows": extra_rows,
+        "extra_pages": extra_pages,
         "legacy_used": legacy_used,
         "hints": hints,
         "hint_rows": hint_rows,
@@ -1363,6 +1509,9 @@ body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; 
 .deep-card button {{ font-size: 0.78rem; padding: 5px 9px; border-radius: 6px; border: 1px solid #0f5caa; background: #fff; color: #0f5caa; cursor: pointer; }}
 .deep-card button:hover {{ background: #e8f1fb; }}
 .stat.review {{ color: #7a5200; background: #fff5d6; border-color: #f0d98b; }}
+.page-link-table {{ border-collapse: collapse; width: 100%; margin: 6px 0 10px; font-size: 0.84rem; background: #fff; }}
+.page-link-table th, .page-link-table td {{ border: 1px solid #dfe4ea; padding: 6px 8px; text-align: left; vertical-align: top; }}
+.page-link-table th {{ background: #f4f6f8; white-space: nowrap; }}
 .manual-panel {{ display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: center; background: #fff; border: 1px solid #dfe4ea; border-radius: 8px; padding: 12px; margin-bottom: 14px; }}
 .manual-title {{ font-weight: 700; font-size: 0.92rem; color: #24313f; margin-bottom: 5px; }}
 .manual-meta {{ display: inline-block; color: #5c6978; font-size: 0.82rem; margin-right: 8px; line-height: 1.6; }}
@@ -1534,6 +1683,47 @@ function dayCell(value) {{
 function linkCell(value, label = '開く') {{
   if (!value) return '';
   return gridjs.html(`<a href="${{escapeHtml(value)}}" target="_blank" rel="noopener" style="color:#0f5caa;">${{escapeHtml(label)}}</a>`);
+}}
+
+const PAGE_LINK_COLUMN_LABELS = {json.dumps({column: label for (site, label), column in zip(PAGE_LINK_SITES, PAGE_LINK_COLUMNS.values())}, ensure_ascii=False)};
+
+function pageLinkStatusCell(value) {{
+  if (!value) return '';
+  const cls = value === '{PAGE_STATUS_SET}' ? 'status-active' : 'status-ended';
+  return gridjs.html(`<span class="${{cls}}">${{escapeHtml(value)}}</span>`);
+}}
+
+function pageLinkPanelHtml(provider) {{
+  if (!provider.page_link_mode) return '';
+  const sites = provider.page_link_sites || [];
+  const source = {{
+    secrets: 'Secrets の表',
+    previous_dashboard: '前回のダッシュボードから引き継ぎ（Secrets を戻さずに作った回）',
+    none: '表なし（Secrets にまだ入っていない）',
+  }}[provider.page_link_table_source] || provider.page_link_table_source || '';
+  const head = sites.map(site => `<th>${{escapeHtml(site.label)}}</th>`).join('');
+  const body = (provider.page_link_pages || []).map(page => {{
+    const links = sites.map(site => {{
+      const url = (page.links || {{}})[site.key];
+      return `<td>${{url ? `<a href="${{escapeHtml(url)}}" target="_blank" rel="noopener">${{escapeHtml(site.label)}}用</a>` : '<span class="status-ended">なし</span>'}}</td>`;
+    }}).join('');
+    const pageUrl = page.page_url ? `<a href="${{escapeHtml(page.page_url)}}" target="_blank" rel="noopener">${{escapeHtml(page.page_url)}}</a>` : '（掲載ページ不明）';
+    const status = page.status === '{PAGE_STATUS_SET}' ? '<span class="status-active">設定済み</span>' : `<span class="status-ended">${{escapeHtml(page.status || '')}}</span>`;
+    const watched = (provider.extra_pages || []).find(item => item.url === page.page_url);
+    const pageName = page.page_name || (watched ? `${{watched.label}}（表に無い）` : '（表に無いページ）');
+    return `<tr><td>${{escapeHtml(pageName)}}<br><small>${{pageUrl}}</small></td><td>${{escapeHtml(page.active_count)}} / ${{escapeHtml(page.count)}}</td><td>${{status}}</td>${{links}}</tr>`;
+  }}).join('');
+  const extraPages = (provider.extra_pages || []).map(page => `
+    <li><a href="${{escapeHtml(page.url)}}" target="_blank" rel="noopener">${{escapeHtml(page.label)}}</a>
+      — ${{page.ok ? `取得 ${{escapeHtml(formatCheckTime(page.checked_at))}}・${{escapeHtml(page.count)}}件` : `<span class="status-ended">取得失敗</span>（前回分 ${{escapeHtml(page.count)}}件を表示・最後の成功 ${{escapeHtml(formatCheckTime(page.last_success_at))}}）`}}</li>`).join('');
+  return `<div class="manual-panel page-link-panel">
+    <div style="width:100%">
+      <div class="manual-title">掲載ページとリンク</div>
+      <div class="manual-hint">券が載っているページ（詳細URL）から、サイト別のリンクを表で選びます。分類や語では選びません。表に無いページの券は「未設定」で、記事へ入れずに止めます。表の出どころ: ${{escapeHtml(source)}}</div>
+      <table class="page-link-table"><thead><tr><th>掲載ページ</th><th>配布中 / 全件</th><th>リンク設定</th>${{head}}</tr></thead><tbody>${{body || '<tr><td colspan="9">券がありません</td></tr>'}}</tbody></table>
+      ${{extraPages ? `<div class="manual-hint">クーポン一覧の外で見張っているページ</div><ul style="margin:4px 0 0 18px; padding:0;">${{extraPages}}</ul>` : ''}}
+    </div>
+  </div>`;
 }}
 
 function hintStatusCell(value) {{
@@ -1743,6 +1933,9 @@ function buildColumns(columns) {{
     if (col === '対象日') {{ base.formatter = cell => dayCell(cell); base.width = '86px'; }}
     if (col === '詳細URL') {{ base.formatter = cell => linkCell(cell); base.width = '70px'; }}
     if (col === 'ASP計測リンク') {{ base.formatter = cell => linkCell(cell, 'ASP'); base.width = '80px'; }}
+    if (PAGE_LINK_COLUMN_LABELS[col]) {{ base.formatter = cell => linkCell(cell, PAGE_LINK_COLUMN_LABELS[col]); base.width = '96px'; }}
+    if (col === '{PAGE_STATUS_COLUMN}') {{ base.formatter = cell => pageLinkStatusCell(cell); base.attributes = () => ({{ style: 'min-width:150px' }}); }}
+    if (col === '{PAGE_NAME_COLUMN}') base.attributes = () => ({{ style: 'min-width:160px' }});
     if (['見つけた場所', '公式URL'].includes(col)) {{ base.formatter = cell => linkCell(cell); base.width = '90px'; }}
     if (col === '状態') {{ base.formatter = cell => hintStatusCell(cell); base.attributes = () => ({{ style: 'min-width:120px; white-space:nowrap' }}); }}
     if (col === '登録用の雛形') {{ base.formatter = cell => templateCell(cell); base.attributes = () => ({{ style: 'min-width:150px' }}); }}
@@ -1930,6 +2123,8 @@ function renderSummary(container) {{
   const fiveDayProviders = DATA.providers.filter(provider => provider.check_frequency === 'every_5_days').length;
   const onDemandProviders = DATA.providers.filter(provider => provider.on_demand);
   const pendingAudits = DATA.providers.reduce((sum, provider) => sum + (provider.pending_audit_count || 0), 0);
+  const pageLinkUnset = DATA.providers.reduce((sum, provider) => sum + (provider.page_link_unset_count || 0), 0);
+  const pageLinkProviders = DATA.providers.filter(provider => provider.page_link_mode).map(provider => provider.label).join('・');
   const hintTotal = (DATA.hint_rows || []).length;
   const hintNew = (DATA.hint_rows || []).filter(row => row['状態'] === '新規').length;
   const officialProviders = DATA.providers.filter(provider => ['official_monitor', 'official_page_candidate'].includes(provider.check_status?.check_type));
@@ -1944,6 +2139,7 @@ function renderSummary(container) {{
     <div class="section">
       <h2>全社サマリー</h2>
       <div class="stats">
+        ${{pageLinkProviders ? `<span class="stat ${{pageLinkUnset ? 'ended' : 'active'}}">${{escapeHtml(pageLinkProviders)}}のリンク未設定 ${{pageLinkUnset}} 件</span>` : ''}}
         <span class="stat">対象会社 ${{totalProviders}} 社</span>
         <span class="stat active">保存データあり ${{withRows}} 社</span>
         <span class="stat">定期で取得 ${{dailyProviders}} 社</span>
@@ -2080,10 +2276,12 @@ function renderProvider(container, provider) {{
         ${{escapeHtml(provider.note || '')}}${{visualObservationNote(provider)}}
       </div>
       <div class="stats">
+        ${{provider.page_link_mode ? `<span class="stat ${{provider.page_link_unset_count ? 'ended' : 'active'}}">リンク未設定 ${{escapeHtml(provider.page_link_unset_count || 0)}} 件</span>` : ''}}
         ${{countStats}}
         ${{campaigns ? `<span class="stat">キャンペーン系 ${{campaigns}} 件</span>` : ''}}
         ${{visualObservationStats(provider)}}
       </div>
+      ${{pageLinkPanelHtml(provider)}}
       ${{manualPanelHtml(provider)}}
     </div>
   `;
@@ -2098,6 +2296,14 @@ function renderProvider(container, provider) {{
       {{ label: '変動ログ', target: `${{provider.id}}-change-log` }},
     ],
   }});
+  if ((provider.extra_page_rows || []).length) {{
+    const extraSection = document.createElement('div');
+    extraSection.className = 'section';
+    extraSection.innerHTML = '<h2>クーポン一覧の外のページの券</h2><div class="note">中四国LINEなど、クーポン一覧（campaign/shisaku）に載らない券です。上の件数には含めません。リンクは「掲載ページとリンク」の表で選びます。</div>';
+    container.appendChild(extraSection);
+    const extraColumns = DATA.columns.coupons.filter(column => provider.extra_page_rows.some(row => row[column]));
+    renderGrid(extraSection, provider.extra_page_rows, extraColumns, {{ filter: true, limit: 50 }});
+  }}
   if (provider.id === 'jtb' && (provider.article_category_sources || []).length) {{
     const sourceSection = document.createElement('div');
     sourceSection.className = 'section';

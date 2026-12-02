@@ -1144,7 +1144,20 @@ def run_full():
 
     cleanup_old_files()
 
+    update_extra_pages()
+
     return validation_report
+
+
+def update_extra_pages():
+    """クーポン一覧の外のページ（中四国LINEなど）を読む。失敗しても一覧の結果は止めない。"""
+    try:
+        import his_extra_pages
+
+        print("🔎 クーポン一覧の外のページを確認中...")
+        his_extra_pages.update()
+    except Exception as exc:  # 一覧ページの監視を巻き込まない
+        print(f"⚠️ 一覧の外のページを確認できませんでした（一覧の結果はそのまま）: {exc}")
 
 
 def main():
