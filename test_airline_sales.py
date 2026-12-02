@@ -33,6 +33,12 @@ class RangeEndDateTest(unittest.TestCase):
         text = "2026年11月13日に発表しました。次の発売は別のページで案内します。締切は11月19日です。"
         self.assertFalse(_date_tokens_supported("2026-11-19", text))
 
+    def test_zero_padded_slash_date_is_accepted(self) -> None:
+        text = "クーポン獲得・予約対象期間： 2026/11/25 ～ 2026/12/09"
+        self.assertTrue(_date_tokens_supported("2026-12-09", text))
+        self.assertTrue(_date_tokens_supported("2026-11-25", text))
+        self.assertFalse(_date_tokens_supported("2026-12-08", text))
+
     def test_wrong_day_is_rejected(self) -> None:
         self.assertFalse(_date_tokens_supported("2026-11-20", ANA_TEXT))
 

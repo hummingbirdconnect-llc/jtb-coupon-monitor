@@ -70,6 +70,7 @@ def _date_tokens_supported(value: str, evidence: str) -> bool:
     variants = [
         f"{year}-{month}-{day}",
         f"{year}/{int(month)}/{int(day)}",
+        f"{year}/{month}/{day}",
         f"{year}年{int(month)}月{int(day)}日",
     ]
     if any(variant in evidence for variant in variants):
