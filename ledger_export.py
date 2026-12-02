@@ -191,7 +191,9 @@ def classify_row(
         result["未確認の理由"] = REASON_COPY
     elif allowed is None:
         result["未確認の理由"] = REASON_PAUSED
-    elif original in PENDING_LABELS:
+    elif original in PENDING_LABELS and not period_has_passed(end, now):
+        # 期間が過ぎた「要確認」は下の決まりで配布終了にする（終了は期間切れで決める）。
+        # 期間内・期間が読めない「要確認」だけを、判定待ちとして未確認に残す。
         result["未確認の理由"] = REASON_PENDING
     elif confirmed is None:
         result["未確認の理由"] = REASON_NO_TIME
@@ -248,7 +250,11 @@ def provider_alerts(
             "いつから": confirmed.date().isoformat(),
             "内容": f"最後に確かめてから{days}日たっています（許容は{allowed}時間）",
         })
-    waiting = sum(1 for row in provider.get("rows", []) if str(row.get("配布状況") or "") in PENDING_LABELS)
+    waiting = sum(
+        1 for row in provider.get("rows", [])
+        if str(row.get("配布状況") or "") in PENDING_LABELS
+        and not period_has_passed(parse_period_end(row.get("予約期間")), now)
+    )
     if waiting:
         alerts.append({
             "種類": "判定待ちの券",

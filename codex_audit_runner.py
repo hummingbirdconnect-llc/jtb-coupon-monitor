@@ -197,6 +197,78 @@ def _record_state(
     write_json(path, state)
 
 
+ENDED_STOCK_LABELS = {"配布終了", "上限到達"}
+
+
+def _confirmed_empty(candidate: dict[str, Any], result: dict[str, Any]) -> bool:
+    """公式ページを読めたうえで「今は券が1件も出ていない」と判定した回か。
+
+    監査結果に no_active_deals: true があり、掲載する項目も保留の理由も無い更新だけが当たる。
+    初回（baseline）は比べる元が無いので当てない。
+    """
+    return bool(
+        result.get("no_active_deals") is True
+        and result.get("recommendation") == "draft"
+        and candidate.get("change_kind") == "update"
+        and not (result.get("uncertainty_reasons") or [])
+        and not approved_deals(result)
+    )
+
+
+def _apply_confirmed_empty(
+    candidate: dict[str, Any],
+    result: dict[str, Any],
+    base: dict[str, Any],
+    *,
+    dry_run: bool,
+) -> dict[str, Any]:
+    """券が0件の回を記録する。前回の券は消さず、今日の日付のファイルへ書き直す。
+
+    前回すでに終了だった券はそのまま。それ以外は、ページから消えたので「要確認」へ落とす
+    （終了とは決めつけない。期間で終了にするのは台帳の役目）。
+    """
+    fetched_at = now_jst()
+    previous = _latest_coupons(
+        str(candidate["data_dir"]),
+        list(candidate.get("previous_coupons") or []),
+    )
+    merged: list[dict[str, Any]] = []
+    downgraded: list[str] = []
+    for coupon in previous:
+        kept = dict(coupon)
+        kept["missing_from_latest"] = True
+        if str(coupon.get("stock_status") or "") not in ENDED_STOCK_LABELS:
+            if kept.get("stock_status") != "要確認":
+                downgraded.append(str(coupon.get("id") or coupon.get("title") or "unknown"))
+            kept["stock_status"] = "要確認"
+            kept["confidence"] = "low"
+        merged.append(kept)
+    semantic_hash = _semantic_hash(merged)
+    semantic_changed = semantic_hash != _semantic_hash(previous)
+    output = None
+    if not dry_run:
+        output = _write_coupons(str(candidate["data_dir"]), merged, fetched_at)
+        _record_state(
+            candidate,
+            status="processed",
+            output=output,
+            semantic_hash=semantic_hash,
+            semantic_changed=semantic_changed,
+        )
+    return {
+        **base,
+        "status": "dry_run_validated" if dry_run else "processed",
+        "semantic_changed": semantic_changed,
+        "data_date": fetched_at.strftime("%Y-%m-%d"),
+        "latest_file": output.name if output else "",
+        "coupon_count": len(merged),
+        "confirmed_empty": True,
+        "downgraded_ids": downgraded,
+        "wp_review_eligible": False,
+        "wp_block_reason": "公式ページに券が1件も出ていない回",
+    }
+
+
 def apply_candidate(
     candidate: dict[str, Any], result: dict[str, Any], *, dry_run: bool = False
 ) -> dict[str, Any]:
@@ -242,6 +314,9 @@ def apply_candidate(
             "coupon_count": len(previous),
             "ignored_non_deal_change": True,
         }
+
+    if _confirmed_empty(candidate, result):
+        return _apply_confirmed_empty(candidate, result, base, dry_run=dry_run)
 
     if recommendation == "hold" or not high_confidence:
         if not dry_run:

@@ -111,8 +111,7 @@
             "^/theme/coupon/yadonohitokushu/?$",
             "^/theme/furusato_coupon/?$",
             "^/discountCoupon/CAM[0-9]+/?$",
-            "^/dp/theme/jp_coupon/?$",
-            "^/rentacar/coupons/?$"
+            "^/dp/theme/jp_coupon/?$"
           ],
           "max_discovered_links": 8
         },
@@ -141,13 +140,6 @@
           "url": "https://www.jalan.net/dp/theme/jp_coupon/",
           "fetch_method": "auto",
           "purpose": "じゃらんパッククーポン",
-          "source_role": "representative_campaign"
-        },
-        {
-          "url": "https://www.jalan.net/rentacar/coupons/",
-          "fetch_method": "auto",
-          "min_page_text": 120,
-          "purpose": "じゃらんレンタカークーポン",
           "source_role": "representative_campaign"
         }
       ],
@@ -831,13 +823,19 @@
       "official_domains": ["jalan.net"],
       "official_sources": [
         {
-          "url": "https://www.jalan.net/rentacar/themes/sweet/",
-          "fetch_method": "auto",
-          "purpose": "スイート沖縄クーポン"
+          "url": "https://www.jalan.net/rentacar/coupons/",
+          "fetch_method": "html",
+          "min_page_text": 120,
+          "purpose": "じゃらんレンタカーのクーポン一覧（配布中の券と、特集ページへの入口）",
+          "discover_links": true,
+          "discovery_path_patterns": ["^/rentacar/themes/[A-Za-z0-9_-]+/?$"],
+          "max_discovered_links": 5,
+          "discovered_fetch_method": "html",
+          "discovered_source_role": "representative_campaign"
         }
       ],
       "article_paths": ["../vault_blog/ウェルトリップ/会社別/じゃらんレンタカー/brushup-20260613/jalan-rentacar-coupon-swell.html"],
-      "note": "2026-10-19にスイート沖縄クーポンページのHTML取得を確認。クーポン一覧 /rentacar/coupons/ は本文が短く取れないため登録しない。獲得期間は2026-10-14〜10-28。指定時だけ深掘りする。監査の適用は未実施。"
+      "note": "2026-12-02 にクーポン一覧 /rentacar/coupons/ を、じゃらん本体（jalan）からこちらへ移した（試作）。レンタカーの券をじゃらんレンタカーの記事と同じ会社で照らすため。特集のページ（/rentacar/themes/…）は企画ごとに変わるので決め打ちで登録せず、一覧からリンクされた物だけを1階層読む。一覧に券が出ていない日は本文が案内だけになる（min_page_text: 120）。スイート沖縄クーポン（獲得期間 2026-10-14〜10-28）の特集は終了したので、決め打ちの登録を外した。ログイン後の一覧 /rentacar/coupons/logined/ は読まない。"
     },
     {
       "id": "tabirai_rentacar",

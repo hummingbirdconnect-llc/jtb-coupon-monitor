@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "candidate_id": "jalan_rentacar-6df0d5937966926d",
+  "provider_id": "jalan_rentacar",
+  "page_summary": "クーポン一覧。今は案内の文だけで、個別の券は出ていない。特集ページへのリンクも無い。",
+  "change_summary": "一覧から個別の券がすべて消えた（前回までの掲載はSweet沖縄・Jネット・ホンダ・バジェット・ニッポンレンタカーの券）。",
+  "recommendation": "draft",
+  "priority": 80,
+  "uncertainty_reasons": [],
+  "audit_notes": "一覧は案内の文だけで、個別の券は本文に無い。特集ページへのリンクも無い。券が1件も出ていない回として記録する（no_active_deals）。消えた券は終了と決めつけない。",
+  "deals": [],
+  "no_active_deals": true
+}
