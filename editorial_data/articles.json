@@ -126,6 +126,16 @@
     "key": "asoview/asoview-d57e48fa988c2be5",
     "title": "神戸おでかけ特集クーポン",
     "basis": "名称一致"
+   },
+   {
+    "key": "asoview/lead-0100e6a179db6b44cafa",
+    "title": "名古屋おでかけ特集クーポン 第3弾",
+    "basis": "名称一致"
+   },
+   {
+    "key": "asoview/lead-a5a1f7fbfecf0ab342cb",
+    "title": "神戸須磨シーワールド 3%OFFクーポン",
+    "basis": "名称一致"
    }
   ],
   "post_id": 1456
@@ -142,6 +152,24 @@
     "title": "【BLACK FRIDAY】オンライン予約限定！1グループ2,000円引き",
     "basis": "コード一致",
     "code": "bf20upncrsullhys"
+   },
+   {
+    "key": "his/8064ec7f7034",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スイスツアーお1人様10,000円引き",
+    "basis": "コード一致",
+    "code": "dcp7kceadwdjpepn"
+   },
+   {
+    "key": "his/7a38a30441e8",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行北欧ツアーお1人様10,000円引き",
+    "basis": "コード一致",
+    "code": "dcp4dfhdyqjualjr"
+   },
+   {
+    "key": "his/4bb65e7011ec",
+    "title": "学生旅行応援！1名様につき最大5,000円引き",
+    "basis": "コード一致",
+    "code": "4tuszqdyakltwfph"
    },
    {
     "key": "his/2af5cfea09cd",
@@ -192,6 +220,12 @@
     "code": "gx5d3abqf38zuprc"
    },
    {
+    "key": "his/d11d2ec8eb32",
+    "title": "【BLACK FRIDAY】オリックスレンタカー同時予約で1グループ2,000円引き",
+    "basis": "コード一致",
+    "code": "26p7up9ks8t7h3k6"
+   },
+   {
     "key": "his/2bb8664cba50",
     "title": "【BLACK FRIDAY】早めの予約がお得！1グループ最大10,000円引き",
     "basis": "コード一致",
@@ -202,6 +236,18 @@
     "title": "【BLACK FRIDAY】1グループ8％引き",
     "basis": "コード一致",
     "code": "rzwwjlazl6vtkuk6"
+   },
+   {
+    "key": "his/a65ab7c7a802",
+    "title": "【BLACK FRIDAY】2・3月出発のLCC・FDA利用で1グループ3,000円引き",
+    "basis": "コード一致",
+    "code": "7hel3xsy66sduwpa"
+   },
+   {
+    "key": "his/21cee2ee2f14",
+    "title": "【BLACK FRIDAY】年末年始出発1名様につき500円引き",
+    "basis": "コード一致",
+    "code": "2fna25zm3e65uudd"
    },
    {
     "key": "his/73b9e6727c2b",
@@ -320,12 +366,6 @@
     "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
     "basis": "コード一致",
     "code": "tsdcc"
-   },
-   {
-    "key": "jtb/2611jtbcpnew",
-    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
-    "basis": "コード一致",
-    "code": "cpnew"
    },
    {
     "key": "jtb/2611mdscp",
@@ -621,6 +661,12 @@
     "code": "okisy"
    },
    {
+    "key": "jtb/2611jtbcpnew",
+    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
+    "basis": "コード一致",
+    "code": "cpnew"
+   },
+   {
     "key": "jtb/2609akifuyu",
     "title": "JTBのおすすめ施設で使える秋冬旅割引クーポン",
     "basis": "コード一致",
@@ -885,12 +931,6 @@
     "code": "2607g1"
    },
    {
-    "key": "jtb/2609sk",
-    "title": "ヨーロッパで使える！海外ツアールックJTBMySTYLE割引クーポン【スカンジナビア航空(SK)対象】",
-    "basis": "コード一致",
-    "code": "2609a1"
-   },
-   {
     "key": "jtb/2609any",
     "title": "【リニューアル記念】海外航空券＋ホテルどこでも使える割引クーポン",
     "basis": "コード一致",
@@ -914,12 +954,6 @@
   "date": "2026-12-02",
   "status": "照合済み",
   "matches": [
-   {
-    "key": "jtb/2611jtbcpnew",
-    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
-    "basis": "コード一致",
-    "code": "cpnew"
-   },
    {
     "key": "jtb/2609young",
     "title": "【U-29旅応援！】　国内ツアーで使える割引クーポン＜1～3月出発＞",
@@ -1029,10 +1063,10 @@
     "code": "ztmyz"
    },
    {
-    "key": "jtb/2610premiumcp",
-    "title": "【JTBが厳選した高級旅館・ホテル予約で使える】年末年始・3連休も利用可能な国内ツアークーポン",
+    "key": "jtb/2611jtbcpnew",
+    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
     "basis": "コード一致",
-    "code": "precp"
+    "code": "cpnew"
    }
   ],
   "post_id": 5777
@@ -1290,20 +1324,10 @@
   "status": "照合済み",
   "matches": [
    {
-    "key": "jtb/2611jtbcpnew",
-    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
+    "key": "jtb/2612jtb_tsdccbT29",
+    "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
     "basis": "コード一致",
-    "code": "cpnew"
-   },
-   {
-    "key": "jtb/2611black",
-    "title": "【ブラックフライデー】国内ツアーで使える割引クーポン",
-    "basis": "名称一致"
-   },
-   {
-    "key": "jtb/2611black2",
-    "title": "【ブラックフライデー】割引クーポン",
-    "basis": "名称一致"
+    "code": "tsdcc"
    },
    {
     "key": "jtb/2611mdscp",
@@ -1386,6 +1410,12 @@
     "code": "obodp"
    },
    {
+    "key": "jtb/2612hokka",
+    "title": "【札幌・函館・帯広・ルスツ】北海道オススメホテルで使える割引クーポン",
+    "basis": "コード一致",
+    "code": "hokka"
+   },
+   {
     "key": "jtb/2610dohoku",
     "title": "道北エリアのおすすめ施設で使える割引クーポン",
     "basis": "コード一致",
@@ -1402,6 +1432,11 @@
     "title": "北海道へ！【道南エリア～大沼・函館湯の川・松前～】おすすめ旅館・ホテル限定割引クーポン",
     "basis": "コード一致",
     "code": "donan"
+   },
+   {
+    "key": "jtb/2612iwate",
+    "title": "おでんせ！いわて旅割キャンペーン＜第3弾＞",
+    "basis": "名称一致"
    },
    {
     "key": "jtb/2611fukushima",
@@ -1473,6 +1508,12 @@
     "title": "がんばろう！八丈島で使えるクーポン",
     "basis": "コード一致",
     "code": "hacha"
+   },
+   {
+    "key": "jtb/2612bouso",
+    "title": "今こそ房総！旅応援クーポン",
+    "basis": "コード一致",
+    "code": "bouso"
    },
    {
     "key": "jtb/2610orientalhorels",
@@ -1649,6 +1690,12 @@
     "code": "okisy"
    },
    {
+    "key": "jtb/2611jtbcpnew",
+    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
+    "basis": "コード一致",
+    "code": "cpnew"
+   },
+   {
     "key": "jtb/2611sum",
     "title": "【先どり】夏休み・秋旅にも使える！海外ツアールックJTBMySTYLEどこでも使えるクーポン＜2027年7-10月出発＞",
     "basis": "コード一致",
@@ -1695,30 +1742,6 @@
     "title": "【ヨーロッパフェス】海外ツアールックJTBMySTYLEどこでも使える割引クーポン【エミレーツ航空（EK）対象】",
     "basis": "コード一致",
     "code": "2611b1"
-   },
-   {
-    "key": "jtb/2611bf",
-    "title": "【ブラックフライデー】海外航空券+ホテルどこでも使える割引クーポン",
-    "basis": "コード一致",
-    "code": "2611p1"
-   },
-   {
-    "key": "jtb/2611bf25",
-    "title": "【ブラックフライデー】海外ツアールックJTBMySTYLEどこでも使えるクーポン（おひとり様25,000円引）",
-    "basis": "コード一致",
-    "code": "2611q1"
-   },
-   {
-    "key": "jtb/2611bf5",
-    "title": "【ブラックフライデー】海外ツアールックJTBMySTYLEどこでも使えるクーポン（おひとり様5,000円引）",
-    "basis": "コード一致",
-    "code": "2611r1"
-   },
-   {
-    "key": "jtb/2611bf10",
-    "title": "【ブラックフライデー】海外ツアールックJTBMySTYLEどこでも使えるクーポン（おひとり様10,000円引）",
-    "basis": "コード一致",
-    "code": "2611s1"
    },
    {
     "key": "jtb/2609yng",
@@ -1986,12 +2009,6 @@
     "code": "ruapp5m"
    },
    {
-    "key": "rurubu_travel/rurubu_travel-blkfd26nv10-1544812b70",
-    "title": "【ブラックフライデー】割引クーポン",
-    "basis": "コード一致",
-    "code": "blkfd26nv10"
-   },
-   {
     "key": "rurubu_travel/rurubu_travel-itht26nov10-bef17e103c",
     "title": "伊東園ホテルズのおすすめ施設で使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
@@ -2032,6 +2049,12 @@
     "title": "北海道 ホテル大雪 ＯＮＳＥＮ ＆ ＣＡＮＹＯＮ ＲＥＳＯＲＴで使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
     "code": "pp26tais15"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-pp26edelh20-7d4079e53c",
+    "title": "北海道 ホテルモントレエーデルホフ札幌で使えるクーポン（最大10,000円引き）＜第二弾＞",
+    "basis": "コード一致",
+    "code": "pp26edelh20"
    },
    {
     "key": "rurubu_travel/rurubu_travel-pp26hkdht20-9bb5f98841",
@@ -2088,6 +2111,12 @@
     "code": "pp263suis15"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26toho50-3c8d9a665c",
+    "title": "福島県 東山温泉 御宿東鳳で使えるクーポン",
+    "basis": "コード一致",
+    "code": "pp26toho50"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26banky15-e67ed4ea9b",
     "title": "栃木県 湯西川温泉 本家伴久で使えるクーポン（最大9,300円引き）",
     "basis": "コード一致",
@@ -2118,6 +2147,12 @@
     "code": "pp26view15"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26kzan20-a452f6a341",
+    "title": "山梨県 石和温泉 華やぎの章 慶山で使える割引クーポン（最大10,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26kzan20"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26okada10-pp26okada70-pp26okada30-11e60eb9e0",
     "title": "神奈川県 箱根湯本温泉 ホテルおかだで使えるクーポン",
     "basis": "コード一致",
@@ -2146,6 +2181,12 @@
     "title": "静岡県 つま恋リゾート 彩の郷で使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
     "code": "pp26atsuma15"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-pp26haman30-e1e0625cf6",
+    "title": "静岡県 グランドメルキュール浜名湖リゾート＆スパで使えるクーポン",
+    "basis": "コード一致",
+    "code": "pp26haman30"
    },
    {
     "key": "rurubu_travel/rurubu_travel-pp26kagki10-3be5b49453",
@@ -2184,10 +2225,22 @@
     "code": "pp26grosk10"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26sirar15-3ff796afe2",
+    "title": "和歌山県 白浜温泉 白良荘グランドホテルで使えるクーポン（最大5,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26sirar15"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26exhkt15-4df100d733",
     "title": "福岡県 博多エクセルホテル東急で使えるクーポン（最大6,000円引き）",
     "basis": "コード一致",
     "code": "pp26exhkt15"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-pp26sskar15-a647a2d3c4",
+    "title": "佐賀県 唐津シーサイドホテルで使えるクーポン（最大10,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26sskar15"
    },
    {
     "key": "rurubu_travel/rurubu_travel-pp26inasa50-883cad4046",
@@ -2196,10 +2249,22 @@
     "code": "pp26inasa50"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26seya100-26f0494330",
+    "title": "熊本県 人吉温泉 あゆの里で使えるクーポン",
+    "basis": "コード一致",
+    "code": "pp26seya100"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26miyaz15-697af20b64",
     "title": "宮崎県 宮崎観光ホテルで使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
     "code": "pp26miyaz15"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-pp26kirsh15-cb89d4e094",
+    "title": "鹿児島県 霧島温泉 霧島ホテルで使えるクーポン（最大10,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26kirsh15"
    },
    {
     "key": "rurubu_travel/rurubu_travel-pp26motob10-pp26motob50-07b4ca9a21",
@@ -2232,10 +2297,22 @@
     "code": "pp26busen15"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26beach10-bd5326851c",
+    "title": "沖縄県 ザ・ビーチタワー沖縄（共立リゾート）で使えるクーポン（最大5,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26beach10"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26jlnah60-pp26jlnah30-59af8861be",
     "title": "沖縄県 ホテルＪＡＬシティ那覇で使えるクーポン",
     "basis": "コード一致",
     "code": "pp26jlnah30"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-pp26novo15-508fd61338",
+    "title": "【12月～3月出発】沖縄県 インフィニシス 那覇 首里城 ｂｙ ヒューイットリゾートで使えるクーポン（最大5,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26novo15"
    },
    {
     "key": "rurubu_travel/rurubu_travel-cgks26oct15-b730282736",
