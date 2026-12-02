@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "candidate_id": "skymark-e10b35ef62054c8c",
+  "provider_id": "skymark",
+  "page_summary": "お知らせの一覧と、SKYセールの専用ページの記録。",
+  "change_summary": "初回の基準づくり。今の発売の範囲（冬ダイヤ）1件。",
+  "recommendation": "draft",
+  "priority": 70,
+  "uncertainty_reasons": [],
+  "audit_notes": "SKYセールの専用ページは開かれていない。お知らせの一覧に SKYセールの行は無い。夏ダイヤの発売2件（搭乗期間が過ぎた回）、運賃の変更1件、SNSの懸賞・臨時便・機内販売・グッズなどの行は載せていない。",
+  "deals": [
+    {
+      "title": "2026年度冬ダイヤの運航と各種運賃",
+      "campaign_type": "campaign",
+      "status": "active",
+      "classification": "publishable",
+      "discount": null,
+      "coupon_code": null,
+      "booking_start": null,
+      "booking_end": null,
+      "travel_start": "2026-10-25",
+      "travel_end": "2027-03-27",
+      "eligibility": "2026年度冬ダイヤ(2026年10月25日(日)～2027年3月27日(土))。8月25日午前7:00より販売開始",
+      "official_url": "https://www.skymark.co.jp/ja/news/",
+      "evidence_quote": "2026年度冬ダイヤ(2026年10月25日(日)～2027年3月27日(土))の 運航と各種運賃について ～8月25日午前7:00より販売開始！～",
+      "confidence": "high"
+    }
+  ]
+}
