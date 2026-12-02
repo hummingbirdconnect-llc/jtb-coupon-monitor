@@ -1,22 +1,30 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "note": "本人が開いた代表ページから読んだ行。rep_to_rows.py が作る",
   "items": [
     {
       "kind": "セール",
       "title": "超得ブラックフライデー",
-      "discount": "期間は読めていません（画像の中にあることが多い）",
-      "period": "",
+      "discount": "",
+      "period": "2026年11月19日(木) 12:00〜2026年12月1日(火) 12:00",
       "url": "https://travel.yahoo.co.jp/feature/timesale_chotoku_rr/search",
-      "evidence": "ページの文字に期間が無い。終わったセールの題が残っていることがある"
+      "evidence": "本人が開いたページから読んだ開催期間"
     },
     {
       "kind": "セール",
       "title": "超得セール！ホテル・リゾートスペシャル",
-      "discount": "期間は読めていません（画像の中にあることが多い）",
-      "period": "",
+      "discount": "",
+      "period": "2026年11月9日(月) 12:00〜2026年11月19日(木) 12:00",
       "url": "https://travel.yahoo.co.jp/feature/timesale_chotoku_hr/search",
-      "evidence": "ページの文字に期間が無い。終わったセールの題が残っていることがある"
+      "evidence": "本人が開いたページから読んだ開催期間"
+    },
+    {
+      "kind": "セール",
+      "title": "超PayPay祭 人気宿スぺシャル",
+      "discount": "",
+      "period": "2026年12月1日(火) 12:00〜2026年12月9日(水) 12:00",
+      "url": "https://travel.yahoo.co.jp/feature/timesale_chotoku/search",
+      "evidence": "本人が開いたページから読んだ開催期間"
     },
     {
       "kind": "パックの券",
@@ -28,25 +36,9 @@
     },
     {
       "kind": "パックの券",
-      "title": "ヤフーパック JAL限定 ブラックフライデークーポン",
-      "discount": "1,500円〜30,000円引き・15種（すべて完売御礼）",
-      "period": "予約 2026/12/1 24時まで",
-      "url": "https://travel.yahoo.co.jp/promo/coupon/list",
-      "evidence": "クーポン一覧のページに並ぶ券を、企画ごとにまとめた行。額と人数の条件は公式ページで見る"
-    },
-    {
-      "kind": "パックの券",
       "title": "ヤフーパック JAL限定 早期予約クーポン",
       "discount": "3,000円〜5,000円引き・2種（すべて完売御礼）",
       "period": "予約 2026/12/4 24時まで",
-      "url": "https://travel.yahoo.co.jp/promo/coupon/list",
-      "evidence": "クーポン一覧のページに並ぶ券を、企画ごとにまとめた行。額と人数の条件は公式ページで見る"
-    },
-    {
-      "kind": "パックの券",
-      "title": "ヤフーパック ANA限定 ブラックフライデークーポン",
-      "discount": "3,000円〜50,000円引き・12種（すべて完売御礼）",
-      "period": "予約 2026/12/1 24時まで",
       "url": "https://travel.yahoo.co.jp/promo/coupon/list",
       "evidence": "クーポン一覧のページに並ぶ券を、企画ごとにまとめた行。額と人数の条件は公式ページで見る"
     },
