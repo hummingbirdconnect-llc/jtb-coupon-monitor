@@ -72,7 +72,33 @@ def _date_tokens_supported(value: str, evidence: str) -> bool:
         f"{year}/{int(month)}/{int(day)}",
         f"{year}年{int(month)}月{int(day)}日",
     ]
-    return any(variant in evidence for variant in variants)
+    if any(variant in evidence for variant in variants):
+        return True
+    return _range_end_supported(int(year), int(month), int(day), evidence)
+
+
+_RANGE_PATTERN = re.compile(
+    r"(\d{4})年(\d{1,2})月(\d{1,2})日[^～〜~。]{0,24}[～〜~]\s*(\d{1,2})月(\d{1,2})日"
+)
+
+
+def _range_end_supported(year: int, month: int, day: int, evidence: str) -> bool:
+    """期間の終わりで年を省いた書き方を認める。
+
+    例「2026年11月13日（金）0:00～11月19日（木）23:59」の終わりは 2026-11-19。
+    終わりの月日が始まりより前なら、年をまたいだと読む（2026年12月28日～1月5日 → 2027-01-05）。
+    年つきの始まりのすぐ後ろに「～」で続く月日だけが対象で、離れた日付には年を補わない。
+    """
+    for match in _RANGE_PATTERN.finditer(evidence):
+        start_year, start_month, start_day, end_month, end_day = (
+            int(part) for part in match.groups()
+        )
+        end_year = start_year
+        if (end_month, end_day) < (start_month, start_day):
+            end_year += 1
+        if (end_year, end_month, end_day) == (year, month, day):
+            return True
+    return False
 
 
 def validate_audit_result(

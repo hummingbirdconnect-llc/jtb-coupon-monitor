@@ -1230,6 +1230,65 @@
         "../vault_blog/オーセン山道具ブログ/会社別/エルブレス/2026-11-エルブレスクーポン/article.html"
       ],
       "note": "o-sen.net（アウトドア&山道具紹介ブログbyオーセン）向け。旅行会社ではなくアウトドア店。週1回だけ取得する。監査で載せるのは店名が L-Breath の札だけ（CLAUDE_COUPON_AUDIT.md「エルブレスの範囲」）。Grokの候補集めには入れない（discovery: false）。"
+    },
+    {
+      "id": "ana",
+      "label": "ANA（航空券のセール）",
+      "site_targets": [
+        "yakushimafan"
+      ],
+      "classification": "B/C",
+      "coverage_status": "official_on_demand",
+      "data_dir": "official_coupon_data/ana",
+      "source_type": "official_page_candidate",
+      "count_scope_label": "セール",
+      "discovery": false,
+      "official_domains": [
+        "ana.co.jp"
+      ],
+      "official_sources": [
+        {
+          "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
+          "fetch_method": "html",
+          "purpose": "国内線航空券タイムセール（販売期間・搭乗期間）"
+        },
+        {
+          "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
+          "fetch_method": "html",
+          "purpose": "国内ツアー（航空券＋宿泊）タイムセールとクーポン"
+        }
+      ],
+      "note": "航空会社のセール（2026-12-02 試作）。屋久島ファンの ANAタイムセール記事（54049）を照らすために足した。クーポンのコードではなくセールの日程が中心。取得は素のHTMLだけにし、拒否されたらブラウザ方式へ切り替えない（fetch_method: html）。終わったセールもページに残るので、終了は期間で決める（CLAUDE_COUPON_AUDIT.md「航空会社の範囲」）。Grokの候補集めには入れない（discovery: false）。"
+    },
+    {
+      "id": "skymark",
+      "label": "スカイマーク（航空券のセール）",
+      "site_targets": [
+        "yakushimafan"
+      ],
+      "classification": "B/C",
+      "coverage_status": "official_on_demand",
+      "data_dir": "official_coupon_data/skymark",
+      "source_type": "official_page_candidate",
+      "count_scope_label": "セール",
+      "discovery": false,
+      "official_domains": [
+        "skymark.co.jp"
+      ],
+      "official_sources": [
+        {
+          "url": "https://www.skymark.co.jp/ja/campaign/sky_sale/index.html",
+          "fetch_method": "html",
+          "redirect_marks_absent": true,
+          "purpose": "SKYセールの専用ページ（開催が無い時はトップへ転送される）"
+        },
+        {
+          "url": "https://www.skymark.co.jp/ja/news/",
+          "fetch_method": "html",
+          "purpose": "公式のお知らせ（セール・キャンペーン・運賃の発売）"
+        }
+      ],
+      "note": "航空会社のセール（2026-12-02 試作）。屋久島ファンのスカイマークセール記事（91242）を照らすために足した。SKYセールの専用ページは開催中だけ開き、無い時はトップへ転送される。転送は失敗ではなく「今は開かれていない」の記録にする（redirect_marks_absent）。航空券＋宿泊「たす旅」の券は skypack_tours が持つので、ここでは重ねて持たない。取得は素のHTMLだけ（fetch_method: html）。Grokの候補集めには入れない（discovery: false）。"
     }
   ]
 }

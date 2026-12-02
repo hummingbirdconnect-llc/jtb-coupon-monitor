@@ -250,8 +250,62 @@ def _playwright_fetch(url: str, timeout: int = 45) -> str:
         raise OfficialFetchError(f"Playwright {exc.__class__.__name__}") from exc
 
 
+REDIRECT_STATUS_CODES = {301, 302, 303, 307, 308}
+
+
+def _fetch_redirect_marker(source: dict[str, Any], timeout: int = 30) -> dict[str, Any]:
+    """開催中だけ開く専用ページを1回だけ読む（redirect_marks_absent）。
+
+    別のページへ転送されたら、転送先は読まず「今は開かれていない」という1文を本文にする。
+    失敗ではないので ok=True。文は毎回同じなので、開催が無い間は内容のhashも変わらない。
+    """
+    url = source["url"]
+    try:
+        response = requests.get(
+            url,
+            headers={"User-Agent": USER_AGENT, "Accept-Language": "ja,en;q=0.8"},
+            timeout=timeout,
+            allow_redirects=False,
+        )
+    except requests.RequestException as exc:
+        return _source_result(
+            source, ok=False, status_code="", fetch_method="html", text="",
+            error=exc.__class__.__name__,
+        )
+    if response.status_code in REDIRECT_STATUS_CODES:
+        target = urljoin(url, response.headers.get("Location", ""))
+        label = source.get("purpose") or url
+        text = (
+            f"{label}：公式の専用ページ {url} は {target} へ転送された。"
+            "専用ページは今は開かれていない。"
+        )
+        return _source_result(
+            source, ok=True, status_code=response.status_code,
+            fetch_method="redirect_marker", text=text, error="",
+        )
+    if response.status_code != 200:
+        return _source_result(
+            source, ok=False, status_code=response.status_code, fetch_method="html",
+            text="", error=f"HTTP {response.status_code}",
+        )
+    html = _decode_response_html(response)
+    visible = _visible_text(html)
+    min_page_text = max(1, int(source.get("min_page_text", MIN_PAGE_TEXT)))
+    if len(visible) < min_page_text:
+        return _source_result(
+            source, ok=False, status_code=200, fetch_method="html", text="",
+            error=f"page text too short ({len(visible)})",
+        )
+    return _source_result(
+        source, ok=True, status_code=200, fetch_method="html", text=visible, error="",
+        html=html,
+    )
+
+
 def fetch_official_source(source: dict[str, Any], timeout: int = 30) -> dict[str, Any]:
     url = source["url"]
+    if source.get("redirect_marks_absent"):
+        return _fetch_redirect_marker(source, timeout=timeout)
     requested_method = source.get("fetch_method", "auto")
     min_page_text = max(1, int(source.get("min_page_text", MIN_PAGE_TEXT)))
     html = ""

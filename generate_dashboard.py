@@ -1081,6 +1081,19 @@ def period_is_over(period: str, today: Any) -> bool:
     return bool(dates) and max(dates) < today
 
 
+def campaign_item_is_over(item: dict[str, Any], today: Any) -> bool:
+    """キャンペーン欄の行が終わったかを決める。
+
+    予約（販売）期間に年つきの日付があれば、それだけで決める。航空券のセールのように
+    「販売は終わったが搭乗期間は先」の行を、開催中として残さないため。
+    予約期間が無い行は、今までどおり period に書かれた日付すべてで決める。
+    """
+    booking = str(item.get("booking_period", "") or "")
+    if re.search(r"\d{4}[年/.-]\d{1,2}[月/.-]\d{1,2}", booking):
+        return period_is_over(booking, today)
+    return period_is_over(str(item.get("period", "") or ""), today)
+
+
 REP_PAGE_FIELDS = ("kind", "title", "discount", "period", "url", "evidence")
 
 
@@ -1218,6 +1231,7 @@ def build_flash_data(
                 "title": row.get("タイトル", ""),
                 "discount": row.get("割引額", ""),
                 "period": " ／ ".join(v for v in [row.get("予約期間", ""), row.get("出発/宿泊期間", "")] if v),
+                "booking_period": row.get("予約期間", ""),
                 "url": row.get("詳細URL", ""),
                 "evidence": row.get("条件", ""),
                 "as_of": provider.get("data_date", ""),
@@ -1239,7 +1253,7 @@ def build_flash_data(
                 "as_of": hint.get("観測日", ""),
                 "hint_status": hint.get("状態", ""),
             })
-    campaigns = [item for item in campaigns if not period_is_over(item["period"], today)]
+    campaigns = [item for item in campaigns if not campaign_item_is_over(item, today)]
     for item in campaigns:
         as_of = parse_date_value(item["as_of"])
         item["stale"] = bool(as_of and (today - as_of).days > CAMPAIGN_STALE_DAYS)
