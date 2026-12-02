@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "3024a19c8463475607deac192911e1519f6bb8af8459c060d33af156a39b4e60",
-  "last_checked_at": "2026-12-02T07:23:42.597992+09:00",
+  "observed_hash": "cf6eeee93f81c05e2d4aab92da18e827a552e3ec8367442acad72af5a1ba7eec",
+  "last_checked_at": "2026-12-02T16:06:02.091129+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -28,8 +28,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 12716,
-      "content_hash": "3b8ee30fc53d9e80a8a4c95be940373d7111e3cadc179288d2ef12526c53d576"
+      "text_chars": 12709,
+      "content_hash": "d0a58d1099aa3f7222f072e3820b046c0c0c20cdea326754eae62505108524db"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/blackfriday/",
@@ -56,8 +56,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 5671,
-      "content_hash": "418830b8f88d42985007a15f6c854aa14f700c1637e331bca65631de13297531"
+      "text_chars": 5868,
+      "content_hash": "962a292fe5499a68f9970c58465530af3b9401cd8383b4301d3407dc03f8ebb3"
     },
     {
       "url": "https://travel.rakuten.co.jp/service/smartphone/",
@@ -88,9 +88,9 @@
       "content_hash": "97289e329416c256dd606ea5032dce9b5f288709bbf72b67e3d41b7e6c034141"
     }
   ],
-  "queued_hash": "3024a19c8463475607deac192911e1519f6bb8af8459c060d33af156a39b4e60",
-  "queued_candidate_id": "rakuten_travel-3024a19c84634756",
-  "queued_at": "2026-12-01T16:04:33.570836+09:00",
+  "queued_hash": "cf6eeee93f81c05e2d4aab92da18e827a552e3ec8367442acad72af5a1ba7eec",
+  "queued_candidate_id": "rakuten_travel-cf6eeee93f81c05e",
+  "queued_at": "2026-12-02T16:06:02.093898+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-01T09:10:07.480163+09:00",
   "last_audit_candidate_id": "rakuten_travel-3a16925ba6076df5",
