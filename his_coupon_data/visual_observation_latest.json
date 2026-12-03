@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.his-j.com/campaign/shisaku/",
-  "official_checked_at": "2026-12-03T07:00:36+09:00",
+  "official_checked_at": "2026-12-03T15:45:30+09:00",
   "official_area": "全11地域版",
   "coverage_status": "complete",
   "region_count": 11,
@@ -13,12 +13,12 @@
       "official_area": "首都圏版",
       "switch_url": "https://www.his-j.com/Default.aspx?param=1",
       "tab_counts": {
-        "海外旅行": 8,
+        "海外旅行": 9,
         "国内旅行": 18
       },
-      "visible_count": 26,
+      "visible_count": 27,
       "total_dom_count": 46,
-      "hidden_dom_count": 20
+      "hidden_dom_count": 19
     },
     {
       "code": "hokkaido",
@@ -152,15 +152,15 @@
     }
   ],
   "tab_counts": {
-    "海外旅行": 129,
+    "海外旅行": 130,
     "国内旅行": 181
   },
-  "visible_count": 72,
-  "regional_visible_count": 310,
+  "visible_count": 73,
+  "regional_visible_count": 311,
   "total_dom_count": 506,
-  "hidden_dom_count": 196,
-  "capture_count": 72,
+  "hidden_dom_count": 195,
+  "capture_count": 73,
   "capture_method": "deduplicated_individual_element_screenshot",
-  "derived_image_count": 72,
+  "derived_image_count": 73,
   "evidence_directory": "evidence/his"
 }
