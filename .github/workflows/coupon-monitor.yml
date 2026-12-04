@@ -135,10 +135,11 @@ jobs:
           fi
           if [ -n "$AFFILIATE_LINKS_CONFIG" ]; then
             # 会社ID → 設定 のJSONを1社1ファイルへ展開する
-            printf '%s' "$AFFILIATE_LINKS_CONFIG" | python - <<'PY'
-          import json, sys
+            # 台本をヒアドキュメントで渡すと標準入力がふさがるため、設定は環境変数から読む（2026-12-04）
+            python - <<'PY'
+          import json, os
           from pathlib import Path
-          data = json.load(sys.stdin)
+          data = json.loads(os.environ["AFFILIATE_LINKS_CONFIG"])
           for provider_id, config in data.items():
               Path("config/affiliate_links", f"{provider_id}.json").write_text(
                   json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
