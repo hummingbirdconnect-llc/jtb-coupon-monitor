@@ -2,9 +2,9 @@
   "provider_id": "skymark",
   "provider_label": "スカイマーク（航空券のセール）",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-04T15:30:14.100596+09:00",
-  "completed_at": "2026-12-04T15:30:14.896701+09:00",
-  "official_fetched_at": "2026-12-04T15:30:14.896708+09:00",
+  "started_at": "2026-12-05T06:45:15.041861+09:00",
+  "completed_at": "2026-12-05T06:45:15.927097+09:00",
+  "official_fetched_at": "2026-12-05T06:45:15.927102+09:00",
   "source_results": [
     {
       "url": "https://www.skymark.co.jp/ja/campaign/sky_sale/index.html",
@@ -31,8 +31,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 5248,
-      "content_hash": "691d3cad476eaa2b0d6b4917d8af00e6fd5364ae1cb27926fd5c5db6631b9e6f"
+      "text_chars": 5313,
+      "content_hash": "2254db3923390b21439671456efa71d113fc17379555f8ccc69a654b99bf2aa7"
     }
   ],
   "failed_source_count": 0,
@@ -49,14 +49,14 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "bd940fd9248ac2584a1442edd2cfb8655b7688f45aa1ad660cf98863340a128f",
+  "content_hash": "7b5728f448caf18af644715a7f5e66710c354b9c00a9c0191f83660d638f3857",
   "data_date": "2026-12-02",
   "latest_file": "coupons_2026-12-02.json",
   "coupon_count": 1,
-  "audit_candidate_id": "skymark-bd940fd9248ac258",
-  "audit_candidate_path": "codex_audit_queue/skymark/skymark-bd940fd9248ac258.json",
+  "audit_candidate_id": "skymark-7b5728f448caf18a",
+  "audit_candidate_path": "codex_audit_queue/skymark/skymark-7b5728f448caf18a.json",
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-04T15:30:14.896701+09:00"
+  "deep_dive_at": "2026-12-05T06:45:15.927097+09:00"
 }
