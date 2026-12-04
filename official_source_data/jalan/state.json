@@ -1,7 +1,7 @@
 {
   "provider_id": "jalan",
-  "observed_hash": "b5f3f6da22a9379e61b1d7152db25af39faa80be0dad9eeca49514b4e5367eda",
-  "last_checked_at": "2026-12-02T16:05:57.715171+09:00",
+  "observed_hash": "da580302596457fae983dff8e7449a5b3300e7f8ca44eb0c2501c8c27e67a8dc",
+  "last_checked_at": "2026-12-04T14:33:07.778061+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -14,8 +14,7 @@
       "include_in_audit": false,
       "discovered_from": "",
       "discovered_urls": [
-        "https://www.jalan.net/dp/theme/jp_coupon/",
-        "https://www.jalan.net/rentacar/coupons/"
+        "https://www.jalan.net/dp/theme/jp_coupon/"
       ],
       "text_chars": 1073,
       "content_hash": "fc464c11a168e5d58c78b8107a6cfc2622f4a78af636ff6e7101a9b83089ace5"
@@ -77,20 +76,6 @@
       "content_hash": "ba5e9da321f9b2917a6bb30a986e2449a1f8d0754a91d3907b1f473b65bf8a33"
     },
     {
-      "url": "https://www.jalan.net/rentacar/coupons/",
-      "ok": true,
-      "status_code": 200,
-      "fetch_method": "html",
-      "error": "",
-      "purpose": "じゃらんレンタカークーポン",
-      "source_role": "representative_campaign",
-      "include_in_audit": true,
-      "discovered_from": "",
-      "discovered_urls": [],
-      "text_chars": 478,
-      "content_hash": "6b4fc1a9bab3cd7af4a7fd5d50021c571ed1361c3b8a3f14e1217fc89f768995"
-    },
-    {
       "url": "https://www.jalan.net/theme/PointUpCampaign_202611_02/",
       "ok": true,
       "status_code": 200,
@@ -105,10 +90,10 @@
       "content_hash": "1ef81b4e6a9bfec8ac15967ba2c1de3460df9f180afdd3697161a008c055e847"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-12-01T16:04:28.668244+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "da580302596457fae983dff8e7449a5b3300e7f8ca44eb0c2501c8c27e67a8dc",
+  "queued_candidate_id": "jalan-da580302596457fa",
+  "queued_at": "2026-12-04T14:33:07.779411+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-04T09:12:46.132415+09:00",
   "last_audit_candidate_id": "jalan-b5f3f6da22a9379e",
   "processed_hash": "b5f3f6da22a9379e61b1d7152db25af39faa80be0dad9eeca49514b4e5367eda",
