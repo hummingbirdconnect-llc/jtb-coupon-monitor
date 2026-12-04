@@ -1,19 +1,19 @@
 {
-  "completed_at": "2026-12-04T07:41:35.513607+09:00",
+  "completed_at": "2026-12-05T07:39:32.523597+09:00",
   "scope": "codex-auto",
   "provider_count": 13,
-  "error_count": 3,
-  "candidate_count": 25,
+  "error_count": 2,
+  "candidate_count": 23,
   "new_count": 2,
   "results": [
     {
       "provider_id": "his",
       "provider_label": "HIS",
       "status": "ok",
-      "error": "国内航空券の新候補ページは拒否: 403",
+      "error": "",
       "candidate_count": 1,
       "new_count": 0,
-      "hints_file": "discovery_hints/his/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/his/hints_2026-12-05.json"
     },
     {
       "provider_id": "jtb",
@@ -22,7 +22,7 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/jtb/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/jtb/hints_2026-12-05.json"
     },
     {
       "provider_id": "knt",
@@ -31,16 +31,16 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/knt/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/knt/hints_2026-12-05.json"
     },
     {
       "provider_id": "jalpack",
       "provider_label": "JALパック",
-      "status": "error",
-      "error": "新候補ページは拒否: 403。監視データは12月2日",
+      "status": "ok",
+      "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalpack/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/jalpack/hints_2026-12-05.json"
     },
     {
       "provider_id": "jalan",
@@ -49,7 +49,7 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalan/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/jalan/hints_2026-12-05.json"
     },
     {
       "provider_id": "rakuten_travel",
@@ -58,7 +58,7 @@
       "error": "",
       "candidate_count": 2,
       "new_count": 2,
-      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-05.json"
     },
     {
       "provider_id": "ikkyu",
@@ -67,7 +67,7 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/ikkyu/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/ikkyu/hints_2026-12-05.json"
     },
     {
       "provider_id": "yahoo_travel",
@@ -76,16 +76,16 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-05.json"
     },
     {
       "provider_id": "asoview",
       "provider_label": "アソビュー",
       "status": "ok",
       "error": "",
-      "candidate_count": 2,
+      "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/asoview/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/asoview/hints_2026-12-05.json"
     },
     {
       "provider_id": "tobu_top_tours",
@@ -94,16 +94,16 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-05.json"
     },
     {
       "provider_id": "booking",
       "provider_label": "Booking.com",
       "status": "error",
-      "error": "公式セール入口404。新施策の条件未確認",
+      "error": "公開ページにセール名はあるが、割引額・期間を確認できない",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/booking/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/booking/hints_2026-12-05.json"
     },
     {
       "provider_id": "rurubu_travel",
@@ -112,16 +112,16 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-05.json"
     },
     {
       "provider_id": "klook",
       "provider_label": "Klook",
       "status": "error",
-      "error": "公式dealsの表示地域がUSA。国内施策の条件未確認",
+      "error": "年末セール詳細は拒否: 403。再取得せず。公開一覧は海外商品表示",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/klook/hints_2026-12-04.json"
+      "hints_file": "discovery_hints/klook/hints_2026-12-05.json"
     }
   ]
 }
