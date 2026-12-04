@@ -1,13 +1,44 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04 14:33 JST",
+  "generated_at": "2026-12-04 16:04 JST",
   "sites": [
     {
       "site_id": "yakushimafan",
       "display_name": "屋久島ファン",
       "x_account": "@yakushimafan",
-      "candidates": 401,
+      "candidates": 406,
       "threads": [
+        {
+          "provider_id": "his",
+          "provider_label": "HIS",
+          "coupon_id": "4a65989ea216",
+          "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
+          "score": 55,
+          "reasons": [
+            "本日新規",
+            "割引6,000円"
+          ],
+          "pattern": "weekend_plan",
+          "pattern_name": "週末計画型",
+          "article_url": "https://yakushima.fun/his-coupon/",
+          "posts": [
+            {
+              "text": "週末に旅の計画を立てる人へ。\n【HIS】に最大6,000円引きクーポンが出ています\n\n対象はHISが企画・実施する飛行機利用の国内ツアー・国内航空券＋…。\n予約は2/28までです。\n\n詳しい条件はこの下に👇\n(1/3)",
+              "weight": 191,
+              "chars": 109
+            },
+            {
+              "text": "条件を短くまとめるとこうなります。\n\n✅割引: 最大6,000円引き\n✅対象: HISが企画・実施する飛行機利用の国内ツアー・国内航空券＋…\n✅予約期限: 2/28まで\n\n⚠️対象外の商品があるので予約前に確認してください\n(2/3)",
+              "weight": 204,
+              "chars": 117
+            },
+            {
+              "text": "クーポンの取り方と使い方はこちら\n→ https://yakushima.fun/his-coupon/\n\n配布状況は毎朝チェックして更新しています。\n\n#旅行クーポン #HIS\n(3/3)",
+              "weight": 129,
+              "chars": 95
+            }
+          ]
+        },
         {
           "provider_id": "jtb",
           "provider_label": "JTB",
@@ -18,14 +49,14 @@
             "本日新規",
             "割引8,000円"
           ],
-          "pattern": "weekend_plan",
-          "pattern_name": "週末計画型",
+          "pattern": "ukigane",
+          "pattern_name": "ういたお金型",
           "article_url": "https://yakushima.fun/jtb-first/",
           "posts": [
             {
-              "text": "週末に旅の計画を立てる人へ。\n【JTB】に最大8,000円引きクーポンが出ています\n\n対象はツアー。\n予約は3/29までです。\n\n詳しい条件はこの下に👇\n(1/3)",
-              "weight": 140,
-              "chars": 82
+              "text": "クーポンで最大8,000円引きなら、ういたぶんは旅先のごはん代になります。\n【JTB】で配布中です\n\n対象はツアーです。\n予約期限は3/29まで。\n\n使える条件はこの下です👇\n(1/3)",
+              "weight": 162,
+              "chars": 93
             },
             {
               "text": "条件を短くまとめるとこうなります。\n\n✅割引: 最大8,000円引\n✅対象: ツアー\n✅予約期限: 3/29まで\n\n⚠️30,000円以上の予約が条件です\n(2/3)",
@@ -33,9 +64,9 @@
               "chars": 83
             },
             {
-              "text": "クーポンの取り方と使い方はこちら\n→ https://yakushima.fun/jtb-first/\n\n配布状況は毎朝チェックして更新しています。\n\n#旅行クーポン #JTB\n(3/3)",
-              "weight": 129,
-              "chars": 94
+              "text": "取得手順と注意点はここにまとめています\n→ https://yakushima.fun/jtb-first/\n\n配布状況は毎朝チェックして更新しています。\n\n#旅行クーポン #JTB\n(3/3)",
+              "weight": 135,
+              "chars": 97
             }
           ]
         },
@@ -49,50 +80,19 @@
             "割引10,000円",
             "残り3日"
           ],
-          "pattern": "ukigane",
-          "pattern_name": "ういたお金型",
-          "article_url": "https://yakushima.fun/his-coupon/",
-          "posts": [
-            {
-              "text": "クーポンで10,000円引きなら、ういたぶんは旅先のごはん代になります。\n【HIS】で配布中です\n\n対象はHISが企画・実施するJAL・JTA利用の国内航空券＋ホテ…です。\n予約は12/7まで、急ぎめです。\n\n使える条件はこの下です👇\n(1/3)",
-              "weight": 212,
-              "chars": 123
-            },
-            {
-              "text": "条件を短くまとめるとこうなります。\n\n✅割引: 10,000円引き\n✅対象: HISが企画・実施するJAL・JTA利用の国内航空券＋ホテ…\n✅予約期限: 12/7まで\n\n⚠️対象外の商品があるので予約前に確認してください\n(2/3)",
-              "weight": 195,
-              "chars": 116
-            },
-            {
-              "text": "取得手順と注意点はここにまとめています\n→ https://yakushima.fun/his-coupon/\n\n配布状況は毎朝チェックして更新しています。\n\n#旅行クーポン #HIS\n(3/3)",
-              "weight": 135,
-              "chars": 98
-            }
-          ]
-        },
-        {
-          "provider_id": "his",
-          "provider_label": "HIS",
-          "coupon_id": "2bb8664cba50",
-          "title": "【BLACK FRIDAY】早めの予約がお得！1グループ最大10,000円引き",
-          "score": 44,
-          "reasons": [
-            "割引10,000円",
-            "残り3日"
-          ],
           "pattern": "casual_aside",
           "pattern_name": "ひとりごと型",
           "article_url": "https://yakushima.fun/his-coupon/",
           "posts": [
             {
-              "text": "【HIS】最大10,000円引きクーポンが配布中です\n（どこ行くか考える時間が、いちばん楽しいんですよね）\n\n対象はHISが旅行企画・実施する首都圏発の飛行機・鉄道利用国内添…です。\n予約は12/7まで、急ぎめです。\n\n使える条件はこの下です👇\n(1/3)",
-              "weight": 228,
-              "chars": 128
+              "text": "【HIS】10,000円引きクーポンが配布中です\n（どこ行くか考える時間が、いちばん楽しいんですよね）\n\n対象はHISが企画・実施するJAL・JTA利用の国内航空券＋ホテ…です。\n予約は12/7まで、急ぎめです。\n\n使える条件はこの下です👇\n(1/3)",
+              "weight": 218,
+              "chars": 126
             },
             {
-              "text": "条件を短くまとめるとこうなります。\n\n✅割引: 最大10,000円引き\n✅対象: HISが旅行企画・実施する首都圏発の飛行機・鉄道利用国内添…\n✅予約期限: 12/7まで\n\n⚠️対象外の商品があるので予約前に確認してください\n(2/3)",
-              "weight": 205,
-              "chars": 118
+              "text": "条件を短くまとめるとこうなります。\n\n✅割引: 10,000円引き\n✅対象: HISが企画・実施するJAL・JTA利用の国内航空券＋ホテ…\n✅予約期限: 12/7まで\n\n⚠️対象外の商品があるので予約前に確認してください\n(2/3)",
+              "weight": 195,
+              "chars": 116
             },
             {
               "text": "クーポンの取り方と使い方はこちら\n→ https://yakushima.fun/his-coupon/\n\n屋久島の旅の計画に。予約前にチェックしてみてください。\n\n#旅行クーポン #HIS\n(3/3)",
@@ -110,6 +110,37 @@
       "candidates": 285,
       "threads": [
         {
+          "provider_id": "his",
+          "provider_label": "HIS",
+          "coupon_id": "4a65989ea216",
+          "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
+          "score": 55,
+          "reasons": [
+            "本日新規",
+            "割引6,000円"
+          ],
+          "pattern": "memo_style",
+          "pattern_name": "メモ共有型",
+          "article_url": "https://travel.hb-connect.co.jp/his-coupon/",
+          "posts": [
+            {
+              "text": "旅行の予定がある人向けの覚え書きです📝\n【HIS】最大6,000円引きクーポンが配布中\n\nHISが企画・実施する飛行機利用の国内ツアー・国内航空券＋…で使えます。\n予約期限は2/28まで。\n\n使える条件をまとめました👇\n(1/3)",
+              "weight": 203,
+              "chars": 115
+            },
+            {
+              "text": "使える条件を整理しました。\n\n✅割引: 最大6,000円引き\n✅対象: HISが企画・実施する飛行機利用の国内ツアー・国内航空券＋…\n✅予約期限: 2/28まで\n\n⚠️対象外の商品があるので予約前に確認してください\n(2/3)",
+              "weight": 196,
+              "chars": 113
+            },
+            {
+              "text": "取得方法と使い方の手順はこちらに\n→ https://travel.hb-connect.co.jp/his-coupon/\n\n予約前のひと確認で、旅の予算がすこし浮きます。\n\n#旅行クーポン #HIS\n(3/3)",
+              "weight": 133,
+              "chars": 107
+            }
+          ]
+        },
+        {
           "provider_id": "jtb",
           "provider_label": "JTB",
           "coupon_id": "2612hagiiwami",
@@ -119,14 +150,14 @@
             "本日新規",
             "割引8,000円"
           ],
-          "pattern": "memo_style",
-          "pattern_name": "メモ共有型",
+          "pattern": "season_context",
+          "pattern_name": "季節文脈型",
           "article_url": "https://travel.hb-connect.co.jp/jtb-coupon/",
           "posts": [
             {
-              "text": "旅行の予定がある人向けの覚え書きです📝\n【JTB】最大8,000円引きクーポンが配布中\n\nツアーで使えます。\n予約期限は3/29まで。\n\n使える条件をまとめました👇\n(1/3)",
-              "weight": 152,
-              "chars": 88
+              "text": "冬の旅の計画、これからの人へ。\n【JTB】で最大8,000円引きクーポンが配布中です\n\n対象はツアー。\n予約期限は3/29まで。\n\n詳しい条件は下に続きます👇\n(1/3)",
+              "weight": 146,
+              "chars": 85
             },
             {
               "text": "使える条件を整理しました。\n\n✅割引: 最大8,000円引\n✅対象: ツアー\n✅予約期限: 3/29まで\n\n⚠️30,000円以上の予約が条件です\n(2/3)",
@@ -134,9 +165,9 @@
               "chars": 79
             },
             {
-              "text": "取得方法と使い方の手順はこちらに\n→ https://travel.hb-connect.co.jp/jtb-coupon/\n\n予約前のひと確認で、旅の予算がすこし浮きます。\n\n#旅行クーポン #JTB\n(3/3)",
-              "weight": 133,
-              "chars": 107
+              "text": "取得方法と使い方の手順はこちらに\n→ https://travel.hb-connect.co.jp/jtb-coupon/\n\n旅の予定がある方はのぞいてみてください。\n\n#旅行クーポン #JTB\n(3/3)",
+              "weight": 127,
+              "chars": 104
             }
           ]
         },
@@ -150,50 +181,19 @@
             "昨日新着",
             "割引30,000円"
           ],
-          "pattern": "season_context",
-          "pattern_name": "季節文脈型",
+          "pattern": "price_diff",
+          "pattern_name": "差額実感型",
           "article_url": "https://travel.hb-connect.co.jp/his-coupon/",
           "posts": [
             {
-              "text": "冬の旅の計画、これからの人へ。\n【HIS】で最大30,000円引きクーポンが配布中です\n\n対象はHISが企画・実施する成田・羽田発着の海外添乗員同行ツアー…。\n予約期限は12/14まで。\n\n詳しい条件は下に続きます👇\n(1/3)",
-              "weight": 199,
-              "chars": 114
+              "text": "【HIS】で最大30,000円引きクーポンが配布中です。\n同じ予約でも、1枚使うかどうかでこの差がつきます\n\n対象はHISが企画・実施する成田・羽田発着の海外添乗員同行ツアー…。\n予約期限は12/14まで。\n\n条件はこちらです👇\n(1/3)",
+              "weight": 210,
+              "chars": 120
             },
             {
               "text": "使える条件を整理しました。\n\n✅割引: 最大30,000円引き\n✅対象: HISが企画・実施する成田・羽田発着の海外添乗員同行ツアー…\n✅予約期限: 12/14まで\n\n⚠️対象外の商品があるので予約前に確認してください\n(2/3)",
               "weight": 198,
               "chars": 115
-            },
-            {
-              "text": "取得方法と使い方の手順はこちらに\n→ https://travel.hb-connect.co.jp/his-coupon/\n\n旅の予定がある方はのぞいてみてください。\n\n#旅行クーポン #HIS\n(3/3)",
-              "weight": 127,
-              "chars": 104
-            }
-          ]
-        },
-        {
-          "provider_id": "his",
-          "provider_label": "HIS",
-          "coupon_id": "fc57a093922d",
-          "title": "【BLACK FRIDAY】JAL利用がお得！1グループ10,000円引き",
-          "score": 44,
-          "reasons": [
-            "割引10,000円",
-            "残り3日"
-          ],
-          "pattern": "weekend_plan",
-          "pattern_name": "週末計画型",
-          "article_url": "https://travel.hb-connect.co.jp/his-coupon/",
-          "posts": [
-            {
-              "text": "週末に旅の計画を立てる人へ。\n【HIS】に10,000円引きクーポンが出ています\n\n対象はHISが企画・実施するJAL・JTA利用の国内航空券＋ホテ…。\n予約は12/7まで、急ぎめです。\n\n条件はこちらです👇\n(1/3)",
-              "weight": 186,
-              "chars": 110
-            },
-            {
-              "text": "使える条件を整理しました。\n\n✅割引: 10,000円引き\n✅対象: HISが企画・実施するJAL・JTA利用の国内航空券＋ホテ…\n✅予約期限: 12/7まで\n\n⚠️対象外の商品があるので予約前に確認してください\n(2/3)",
-              "weight": 187,
-              "chars": 112
             },
             {
               "text": "使い方の手順はこちらから確認できます\n→ https://travel.hb-connect.co.jp/his-coupon/\n\n次の旅の計画に、よければ役立ててください。\n\n#旅行クーポン #HIS\n(3/3)",
