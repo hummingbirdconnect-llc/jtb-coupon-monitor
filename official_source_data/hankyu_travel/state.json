@@ -74,15 +74,15 @@
       "content_hash": ""
     }
   ],
-  "queued_hash": "764406829771311eaecd4598050e215627092e16642cc1333e040dbb02e171b3",
-  "queued_candidate_id": "hankyu_travel-764406829771311e",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2026-12-04T06:45:30.658181+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2026-12-02T18:04:40.943557+09:00",
-  "last_audit_candidate_id": "hankyu_travel-4595eb394c1308cf",
-  "processed_hash": "4595eb394c1308cf2b2ff9fc85c037729c3e8968565badcc597677609e01c20c",
-  "last_processed_at": "2026-12-02T18:04:40.943557+09:00",
-  "last_changed_at": "2026-12-02T18:04:40.943557+09:00",
-  "latest_file": "coupons_2026-12-02.json",
-  "semantic_hash": "7281c98c6bdbc8557d6c5a5b7e86379c4a76a58bdfd89d2302a3340f289cbb1a"
+  "last_audit_status": "processed",
+  "last_audited_at": "2026-12-04T09:12:46.130247+09:00",
+  "last_audit_candidate_id": "hankyu_travel-764406829771311e",
+  "processed_hash": "764406829771311eaecd4598050e215627092e16642cc1333e040dbb02e171b3",
+  "last_processed_at": "2026-12-04T09:12:46.130247+09:00",
+  "last_changed_at": "2026-12-04T09:12:46.130247+09:00",
+  "latest_file": "coupons_2026-12-04.json",
+  "semantic_hash": "35bd8a76f554f627456f59e03edee0bc8074ecb5b9e33a47c45e6dcff59671a0"
 }
