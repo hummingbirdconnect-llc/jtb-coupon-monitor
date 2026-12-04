@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T15:49:31.078558+09:00",
+  "last_updated": "2026-12-05T07:04:34.215757+09:00",
   "ids": {
     "51613be99557": {
       "category": "海外航空券・AirZ（海外航空券＋ホテル）",
@@ -41,6 +41,37 @@
       ],
       "region_labels": [
         "首都圏版"
+      ]
+    },
+    "1fea0af35a06": {
+      "category": "オーストラリアツアー",
+      "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアーお1人様最大20,000円引き",
+      "discount": "最大20,000円引き",
+      "region_codes": [
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
+      ],
+      "region_labels": [
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
       ]
     },
     "8064ec7f7034": {
@@ -539,68 +570,6 @@
       ],
       "region_labels": [
         "首都圏版"
-      ]
-    },
-    "06f004280d64": {
-      "category": "北海道ツアー",
-      "title": "【北海道キャンペーン】90日以上前までのお申し込みで1グループ最大10％引き",
-      "discount": "最大10%引き",
-      "region_codes": [
-        "kanto",
-        "hokkaido",
-        "tohoku",
-        "koshinetsu",
-        "chubu",
-        "hokuriku",
-        "kansai",
-        "chugoku",
-        "shikoku",
-        "kyushu",
-        "okinawa"
-      ],
-      "region_labels": [
-        "首都圏版",
-        "北海道版",
-        "東北版",
-        "甲信越（新潟）版",
-        "中部版",
-        "北陸版",
-        "関西版",
-        "中国版",
-        "四国版",
-        "九州版",
-        "沖縄版"
-      ]
-    },
-    "b38d07a03d5a": {
-      "category": "北海道行き航空券＋ホテル",
-      "title": "【北海道キャンペーン】1グループ3,000円引き",
-      "discount": "3,000円引き",
-      "region_codes": [
-        "kanto",
-        "hokkaido",
-        "tohoku",
-        "koshinetsu",
-        "chubu",
-        "hokuriku",
-        "kansai",
-        "chugoku",
-        "shikoku",
-        "kyushu",
-        "okinawa"
-      ],
-      "region_labels": [
-        "首都圏版",
-        "北海道版",
-        "東北版",
-        "甲信越（新潟）版",
-        "中部版",
-        "北陸版",
-        "関西版",
-        "中国版",
-        "四国版",
-        "九州版",
-        "沖縄版"
       ]
     },
     "2291e0cd6211": {

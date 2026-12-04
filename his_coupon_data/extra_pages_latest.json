@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T15:49:31+09:00",
+  "generated_at": "2026-12-05T07:04:34+09:00",
   "pages": [
     {
       "url": "https://www.his-j.com/coupon/chugoku/coupon_line_chugoku.html",
       "label": "HIS中四国発 LINE新規会員限定クーポン",
-      "checked_at": "2026-12-04T15:49:31+09:00",
+      "checked_at": "2026-12-05T07:04:34+09:00",
       "ok": true,
       "error": "",
-      "last_success_at": "2026-12-04T15:49:31+09:00",
+      "last_success_at": "2026-12-05T07:04:34+09:00",
       "coupons": [
         {
           "id": "7b0d7fb61f80",
@@ -36,7 +36,7 @@
           ],
           "target": "LINE登録された方のみ割引適用されます。",
           "official_area": "中四国発着",
-          "official_checked_at": "2026-12-04T15:49:31+09:00",
+          "official_checked_at": "2026-12-05T07:04:34+09:00",
           "source_url": "https://www.his-j.com/coupon/chugoku/coupon_line_chugoku.html",
           "source_type": "official_static_page",
           "fetch_method": "requests_static_html",
@@ -68,7 +68,7 @@
           ],
           "target": "LINE登録された方のみ割引適用されます。",
           "official_area": "中四国発着",
-          "official_checked_at": "2026-12-04T15:49:31+09:00",
+          "official_checked_at": "2026-12-05T07:04:34+09:00",
           "source_url": "https://www.his-j.com/coupon/chugoku/coupon_line_chugoku.html",
           "source_type": "official_static_page",
           "fetch_method": "requests_static_html",
