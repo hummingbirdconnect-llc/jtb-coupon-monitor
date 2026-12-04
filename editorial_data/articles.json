@@ -83,6 +83,11 @@
   "status": "照合済み",
   "matches": [
    {
+    "key": "asoview/asoview-ad40cb55d79f7728",
+    "title": "名古屋おでかけ特集クーポン 第3弾",
+    "basis": "名称一致"
+   },
+   {
     "key": "asoview/asoview-f6e70cb0f9362237",
     "title": "ナイトペアチケットで使える100円OFFクーポン",
     "basis": "名称一致"
@@ -95,6 +100,11 @@
    {
     "key": "asoview/asoview-9241ba7390e436bf",
     "title": "【12月】「千葉遊び尽くし！応援割 26」平日30%OFF/休日10%OFFクーポン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "asoview/asoview-b0a39fcbd33b4558",
+    "title": "神戸須磨シーワールド 3%OFFクーポン",
     "basis": "名称一致"
    },
    {
@@ -125,16 +135,6 @@
    {
     "key": "asoview/asoview-d57e48fa988c2be5",
     "title": "神戸おでかけ特集クーポン",
-    "basis": "名称一致"
-   },
-   {
-    "key": "asoview/lead-0100e6a179db6b44cafa",
-    "title": "名古屋おでかけ特集クーポン 第3弾",
-    "basis": "名称一致"
-   },
-   {
-    "key": "asoview/lead-a5a1f7fbfecf0ab342cb",
-    "title": "神戸須磨シーワールド 3%OFFクーポン",
     "basis": "名称一致"
    }
   ],
@@ -372,12 +372,6 @@
   "date": "2026-12-04",
   "status": "照合済み",
   "matches": [
-   {
-    "key": "jtb/2612jtb_tsdccbT29",
-    "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
-    "basis": "コード一致",
-    "code": "tsdcc"
-   },
    {
     "key": "jtb/2612thkcp",
     "title": "＜年末年始・3連休も使える＞3月までの国内ツアー割引クーポン",
@@ -648,12 +642,6 @@
     "code": "sagak"
    },
    {
-    "key": "jtb/2608fdacp",
-    "title": "日本の旬九州特別企画　九州内の宿泊＋往復FDA利用で使える割引クーポン",
-    "basis": "コード一致",
-    "code": "fdacp"
-   },
-   {
     "key": "jtb/2610nagasakimarriott",
     "title": "長崎マリオットホテルのスイートルームで使える割引クーポン",
     "basis": "コード一致",
@@ -678,6 +666,12 @@
     "code": "okisy"
    },
    {
+    "key": "jtb/2612jtb_tsdccbT29",
+    "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
+    "basis": "コード一致",
+    "code": "tsdcc"
+   },
+   {
     "key": "jtb/2611jtbcpnew",
     "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
     "basis": "コード一致",
@@ -688,6 +682,12 @@
     "title": "JTBのおすすめ施設で使える秋冬旅割引クーポン",
     "basis": "コード一致",
     "code": "akifu"
+   },
+   {
+    "key": "jtb/2608fdacp",
+    "title": "日本の旬九州特別企画　九州内の宿泊＋往復FDA利用で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "fdacp"
    },
    {
     "key": "jtb/2606kintetsu",
@@ -1206,6 +1206,12 @@
     "code": "bf20upncrsullhys"
    },
    {
+    "key": "his/59479c04aee7",
+    "title": "期間限定！歳末クーポン1グループ最大30,000円引き",
+    "basis": "コード一致",
+    "code": "imp1mzepxrlqbwun"
+   },
+   {
     "key": "his/8064ec7f7034",
     "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スイスツアーお1人様10,000円引き",
     "basis": "コード一致",
@@ -1364,12 +1370,6 @@
   "date": "2026-12-04",
   "status": "照合済み",
   "matches": [
-   {
-    "key": "jtb/2612jtb_tsdccbT29",
-    "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
-    "basis": "コード一致",
-    "code": "tsdcc"
-   },
    {
     "key": "jtb/2611mdscp",
     "title": "3月までの宿泊で使える国内宿泊クーポン",
@@ -1659,12 +1659,6 @@
     "code": "sagak"
    },
    {
-    "key": "jtb/2608fdacp",
-    "title": "日本の旬九州特別企画　九州内の宿泊＋往復FDA利用で使える割引クーポン",
-    "basis": "コード一致",
-    "code": "fdacp"
-   },
-   {
     "key": "jtb/2609kyushufukuoka",
     "title": "九州ふっこう応援割 ふくおかキャンペーン",
     "basis": "コード一致",
@@ -1731,10 +1725,22 @@
     "code": "okisy"
    },
    {
+    "key": "jtb/2612jtb_tsdccbT29",
+    "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
+    "basis": "コード一致",
+    "code": "tsdcc"
+   },
+   {
     "key": "jtb/2611jtbcpnew",
     "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
     "basis": "コード一致",
     "code": "cpnew"
+   },
+   {
+    "key": "jtb/2608fdacp",
+    "title": "日本の旬九州特別企画　九州内の宿泊＋往復FDA利用で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "fdacp"
    },
    {
     "key": "jtb/2611sum",
