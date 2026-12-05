@@ -911,17 +911,12 @@
           "url": "https://www.hankyu-travel.com/hankyu_matsuri/",
           "fetch_method": "html",
           "purpose": "89（ハンキュー）まつり（8月のクーポン企画。獲得・利用期間と額）"
-        },
-        {
-          "url": "https://blog.hankyu-travel.com/news/2026/09/kyushu.php",
-          "fetch_method": "html",
-          "purpose": "九州ふっこう応援割の取扱い（県ごとの割引対象期間・割引率・限度額）"
         }
       ],
       "article_paths": [
         "../vault_blog/ウェルトリップ/会社別/阪急交通社/coupon-migration-20260612/hankyu-travel-coupon-swell.html"
       ],
-      "note": "2026-10-19に公式クーポンページのHTML取得を確認。公開中は誕生月クーポン（1,000円・5,000円・10,000円）。2026-12-02 に季節のクーポン企画3ページ（福たび・夏たび・89まつり）と九州ふっこう応援割のお知らせを足した（試作）。3つの企画ページは、終わった後も期間・額・終了の表示が残る。タイムセール /timesale/ と早期割引 /hayawari/ は、期間の文字が無くプランの一覧が日々入れ替わるので登録しない。足した4ページは素のHTMLだけで読む（fetch_method: html）。"
+      "note": "2026-10-19に公式クーポンページのHTML取得を確認。公開中は誕生月クーポン（1,000円・5,000円・10,000円）。2026-12-02 に季節のクーポン企画3ページ（福たび・夏たび・89まつり）と九州ふっこう応援割のお知らせを足した（試作）。九州ふっこう応援割のお知らせ（blog.hankyu-travel.com）は 12/4 朝から続けて接続できず（ConnectionError）、2026-12-05 本人「外してよい」で外した。3つの企画ページは、終わった後も期間・額・終了の表示が残る。タイムセール /timesale/ と早期割引 /hayawari/ は、期間の文字が無くプランの一覧が日々入れ替わるので登録しない。足した4ページは素のHTMLだけで読む（fetch_method: html）。"
     },
     {
       "id": "jamjam",
