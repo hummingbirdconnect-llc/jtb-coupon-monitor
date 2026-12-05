@@ -2,9 +2,9 @@
   "provider_id": "jalan_activity",
   "provider_label": "じゃらん遊び体験",
   "check_type": "official_page_candidate",
-  "started_at": "2026-11-09T09:04:23.572811+09:00",
-  "completed_at": "2026-11-09T09:04:26.262909+09:00",
-  "official_fetched_at": "2026-11-09T09:04:26.262913+09:00",
+  "started_at": "2026-12-06T06:45:16.270422+09:00",
+  "completed_at": "2026-12-06T06:45:18.522483+09:00",
+  "official_fetched_at": "2026-12-06T06:45:18.522493+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/activity/theme/otoku_10days/",
@@ -18,7 +18,7 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 650,
-      "content_hash": "ca8ae94e396798d4c050b0c9381f07c084ecf71b2d09041f6db5ed2da686528e"
+      "content_hash": "370f0755cdbee0137dcc29473e42263aebf60cd043bcf4b10e725cd9ce058a88"
     },
     {
       "url": "https://www.jalan.net/activity/theme/specialweek/",
@@ -51,6 +51,7 @@
   ],
   "failed_source_count": 0,
   "configured_source_count": 3,
+  "hint_source_count": 0,
   "discovered_source_count": 0,
   "audit_source_count": 3,
   "manual_source_count": 0,
@@ -60,16 +61,16 @@
   "ai_used": false,
   "codex_audit_required": true,
   "wp_review_eligible": false,
-  "status": "baseline_pending",
-  "change_kind": "baseline",
-  "content_hash": "3196d132a9967cea3cc8e0695768dd8e4fcebeef2b267dc96ed3f4951734c72b",
-  "data_date": "2026-05-20",
-  "latest_file": "coupons_2026-05-20.json",
-  "coupon_count": 16,
-  "audit_candidate_id": "jalan_activity-3196d132a9967cea",
-  "audit_candidate_path": "codex_audit_queue/jalan_activity/jalan_activity-3196d132a9967cea.json",
+  "status": "audit_pending",
+  "change_kind": "update",
+  "content_hash": "6505f40c1330125c89b2e8ed4f7394209f228b3935258eb56575fbb7729cd1b6",
+  "data_date": "",
+  "latest_file": "",
+  "coupon_count": 0,
+  "audit_candidate_id": "jalan_activity-6505f40c1330125c",
+  "audit_candidate_path": "codex_audit_queue/jalan_activity/jalan_activity-6505f40c1330125c.json",
   "error": "",
-  "freshness_status": "stale",
+  "freshness_status": "unknown",
   "deep_dive": true,
-  "deep_dive_at": "2026-11-09T09:04:26.262909+09:00"
+  "deep_dive_at": "2026-12-06T06:45:18.522483+09:00"
 }

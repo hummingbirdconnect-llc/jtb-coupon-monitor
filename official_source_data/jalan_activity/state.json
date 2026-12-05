@@ -1,7 +1,7 @@
 {
   "provider_id": "jalan_activity",
-  "observed_hash": "3196d132a9967cea3cc8e0695768dd8e4fcebeef2b267dc96ed3f4951734c72b",
-  "last_checked_at": "2026-11-09T09:04:26.264651+09:00",
+  "observed_hash": "6505f40c1330125c89b2e8ed4f7394209f228b3935258eb56575fbb7729cd1b6",
+  "last_checked_at": "2026-12-06T06:45:18.522910+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/activity/theme/otoku_10days/",
@@ -15,7 +15,7 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 650,
-      "content_hash": "ca8ae94e396798d4c050b0c9381f07c084ecf71b2d09041f6db5ed2da686528e"
+      "content_hash": "370f0755cdbee0137dcc29473e42263aebf60cd043bcf4b10e725cd9ce058a88"
     },
     {
       "url": "https://www.jalan.net/activity/theme/specialweek/",
@@ -46,10 +46,10 @@
       "content_hash": "7c5cc5f9c494e745df13f8af09d31f2703d7c8ff6cb55ca3ea25477c8d04592e"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-11-09T09:04:26.265680+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "6505f40c1330125c89b2e8ed4f7394209f228b3935258eb56575fbb7729cd1b6",
+  "queued_candidate_id": "jalan_activity-6505f40c1330125c",
+  "queued_at": "2026-12-06T06:45:18.523444+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-11-15T09:13:02.780062+09:00",
   "last_audit_candidate_id": "jalan_activity-3196d132a9967cea",
   "processed_hash": "3196d132a9967cea3cc8e0695768dd8e4fcebeef2b267dc96ed3f4951734c72b",
