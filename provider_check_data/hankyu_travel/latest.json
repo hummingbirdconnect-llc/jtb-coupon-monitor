@@ -2,9 +2,9 @@
   "provider_id": "hankyu_travel",
   "provider_label": "阪急交通社",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-05T06:45:16.084561+09:00",
-  "completed_at": "2026-12-05T06:45:22.158564+09:00",
-  "official_fetched_at": "2026-12-05T06:45:22.158577+09:00",
+  "started_at": "2026-12-05T15:30:14.974337+09:00",
+  "completed_at": "2026-12-05T15:30:17.221088+09:00",
+  "official_fetched_at": "2026-12-05T15:30:17.221093+09:00",
   "source_results": [
     {
       "url": "https://www.hankyu-travel.com/coupon/",
@@ -61,24 +61,10 @@
       "discovered_urls": [],
       "text_chars": 822,
       "content_hash": "c3f342e781acbb7f0946166372e58700d213b3b036773d627f3203af3e64063d"
-    },
-    {
-      "url": "https://blog.hankyu-travel.com/news/2026/09/kyushu.php",
-      "ok": false,
-      "status_code": "",
-      "fetch_method": "html",
-      "error": "ConnectionError",
-      "purpose": "九州ふっこう応援割の取扱い（県ごとの割引対象期間・割引率・限度額）",
-      "source_role": "official_source",
-      "include_in_audit": true,
-      "discovered_from": "",
-      "discovered_urls": [],
-      "text_chars": 0,
-      "content_hash": ""
     }
   ],
-  "failed_source_count": 1,
-  "configured_source_count": 5,
+  "failed_source_count": 0,
+  "configured_source_count": 4,
   "hint_source_count": 0,
   "discovered_source_count": 0,
   "audit_source_count": 4,
@@ -98,5 +84,5 @@
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-05T06:45:22.158564+09:00"
+  "deep_dive_at": "2026-12-05T15:30:17.221088+09:00"
 }

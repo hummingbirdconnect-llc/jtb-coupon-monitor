@@ -1,7 +1,7 @@
 {
   "provider_id": "hankyu_travel",
   "observed_hash": "764406829771311eaecd4598050e215627092e16642cc1333e040dbb02e171b3",
-  "last_checked_at": "2026-12-05T06:45:22.162143+09:00",
+  "last_checked_at": "2026-12-05T15:30:17.222088+09:00",
   "sources": [
     {
       "url": "https://www.hankyu-travel.com/coupon/",
@@ -58,20 +58,6 @@
       "discovered_urls": [],
       "text_chars": 822,
       "content_hash": "c3f342e781acbb7f0946166372e58700d213b3b036773d627f3203af3e64063d"
-    },
-    {
-      "url": "https://blog.hankyu-travel.com/news/2026/09/kyushu.php",
-      "ok": false,
-      "status_code": "",
-      "fetch_method": "html",
-      "error": "ConnectionError",
-      "purpose": "九州ふっこう応援割の取扱い（県ごとの割引対象期間・割引率・限度額）",
-      "source_role": "official_source",
-      "include_in_audit": true,
-      "discovered_from": "",
-      "discovered_urls": [],
-      "text_chars": 0,
-      "content_hash": ""
     }
   ],
   "queued_hash": "",
