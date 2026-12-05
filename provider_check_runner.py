@@ -366,6 +366,14 @@ def is_jp_only(provider: dict) -> bool:
     return provider.get("fetch_location") == "jp_mac"
 
 
+def is_external_collected(provider: dict) -> bool:
+    """この監視では取りに行かず、外の収集が置き場へ書く会社か（割引きっぷ：Macの朝の収集）。
+
+    取り込みは import_kippu_daily.py が受け持つ。まとめ実行でも --provider-id でも取得しない。
+    """
+    return provider.get("coverage_status") == "external_daily"
+
+
 def provider_due(provider: dict, current_date: date) -> bool:
     if is_on_demand(provider):
         return False
@@ -388,10 +396,15 @@ def select_providers(
     取得する会社をこの実行から外すために使う。
     """
     excluded = set(exclude_provider_ids or ())
+    excluded.update(provider["id"] for provider in registry if is_external_collected(provider))
     if provider_id and provider_id != "all":
         selected = [provider for provider in registry if provider["id"] == provider_id]
         if not selected:
             raise SystemExit(f"unknown provider_id: {provider_id}")
+        if is_external_collected(selected[0]):
+            raise SystemExit(
+                f"{provider_id} は朝の収集が書く置き場です（取り込みは import_kippu_daily.py）"
+            )
         return [provider for provider in selected if provider["id"] not in excluded]
     if scope == "jp_mac":
         return [
