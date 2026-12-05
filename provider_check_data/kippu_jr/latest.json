@@ -1,0 +1,20 @@
+{
+  "provider_id": "kippu_jr",
+  "provider_label": "JRのおトクなきっぷ",
+  "check_type": "official_page_candidate",
+  "started_at": "2026-12-05T14:19:06.953254+09:00",
+  "completed_at": "2026-12-05T14:19:06.953254+09:00",
+  "official_fetched_at": "2026-12-05T07:39:32+09:00",
+  "fetch_location": "kippu_daily",
+  "source_note": "Macの朝の収集が公式で5項目を確かめたきっぷを import_kippu_daily.py で取り込んだ",
+  "ai_used": false,
+  "codex_audit_required": false,
+  "status": "success",
+  "change_kind": "changed",
+  "data_date": "2026-12-05",
+  "latest_file": "coupons_2026-12-05.json",
+  "coupon_count": 23,
+  "verified_count": 98,
+  "error": "",
+  "freshness_status": "fresh"
+}
