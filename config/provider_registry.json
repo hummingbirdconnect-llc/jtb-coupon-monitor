@@ -10,7 +10,8 @@
       "rakuten_travel",
       "rurubu_travel",
       "tobu_top_tours",
-      "asoview"
+      "asoview",
+      "yukoyuko"
     ],
     "jp_daily_provider_ids": ["booking", "ikkyu", "yahoo_travel"],
     "every_5_days_provider_ids": [],
@@ -666,7 +667,7 @@
       "article_paths": [
         "../vault_blog/ウェルトリップ/会社別/ゆこゆこネット/reputation-migration-20260604/yukoyuko-reputation.html"
       ],
-      "note": "公開クーポンページの gaiaApi.endpoint（/api/gaia）を読み、キーなしの公開プロキシでクーポン一覧を取得する。v1Key はページから消えたため使わない。獲得型クーポンは公開コードなしとして扱う。2026-09-18以降は指定時だけ実行。"
+      "note": "公開クーポンページの gaiaApi.endpoint（/api/gaia）を読み、キーなしの公開プロキシでクーポン一覧を取得する。v1Key はページから消えたため使わない。獲得型クーポンは公開コードなしとして扱う。2026-09-18〜11-28は指定時だけ実行。2026-11-29 本人「両方を毎日取り込む」で毎日の取得に戻した。"
     },
     {
       "id": "booking",
