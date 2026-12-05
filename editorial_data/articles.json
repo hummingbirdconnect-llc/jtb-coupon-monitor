@@ -1200,6 +1200,12 @@
     "code": "imp1mzepxrlqbwun"
    },
    {
+    "key": "his/1fea0af35a06",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアーお1人様最大20,000円引き",
+    "basis": "コード一致",
+    "code": "dcq1tbqtlymlwyaq"
+   },
+   {
     "key": "his/8064ec7f7034",
     "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スイスツアーお1人様10,000円引き",
     "basis": "コード一致",
@@ -1346,6 +1352,12 @@
   "date": "2026-12-05",
   "status": "照合済み",
   "matches": [
+   {
+    "key": "jtb/2612thkcp",
+    "title": "＜年末年始・3連休も使える＞3月までの国内ツアー割引クーポン",
+    "basis": "コード一致",
+    "code": "thkcp"
+   },
    {
     "key": "jtb/2611mdscp",
     "title": "3月までの宿泊で使える国内宿泊クーポン",
@@ -1611,6 +1623,12 @@
     "code": "totto"
    },
    {
+    "key": "jtb/2612hagiiwami",
+    "title": "萩・石見空港利用で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "iwami"
+   },
+   {
     "key": "jtb/2611shimane",
     "title": "だんだん島根割引クーポン",
     "basis": "コード一致",
@@ -1701,22 +1719,16 @@
     "code": "okisy"
    },
    {
-    "key": "jtb/2612jtb_tsdccbT29",
-    "title": "【JTB旅する木トクデー】12月3日（木）予約限定　国内旅行で使える割引クーポン＜10:00開始＞",
-    "basis": "コード一致",
-    "code": "tsdcc"
-   },
-   {
     "key": "jtb/2611jtbcpnew",
     "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
     "basis": "コード一致",
     "code": "cpnew"
    },
    {
-    "key": "jtb/2608fdacp",
-    "title": "日本の旬九州特別企画　九州内の宿泊＋往復FDA利用で使える割引クーポン",
+    "key": "jtb/2612hpcpn",
+    "title": "海外ツアールックJTBMySTYLEどこでも使えるクーポン＜2026年12月-2027年3月出発＞",
     "basis": "コード一致",
-    "code": "fdacp"
+    "code": "2612a1"
    },
    {
     "key": "jtb/2611sum",
@@ -1967,6 +1979,16 @@
   "status": "照合済み",
   "matches": [
    {
+    "key": "knt/yado-sp-kyoto-kcp-117d09",
+    "title": "GOGO！天橋立・丹後キャンペーン 第2弾",
+    "basis": "名称一致"
+   },
+   {
+    "key": "knt/yado-sp-miyazaki-hinatabi-52df2b",
+    "title": "ひなタビみやざき宿泊キャンペーン 第2期",
+    "basis": "名称一致"
+   },
+   {
     "key": "knt/yado-sp-nara-kcp-b91c6e",
     "title": "奈良県を楽しもうキャンペーン",
     "basis": "名称一致"
@@ -1974,6 +1996,11 @@
    {
     "key": "knt/yado-sp-kagawa-kcp-3052c8",
     "title": "香川たびクーポンキャンペーン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "knt/lead-abc18106e6f43f8013c7",
+    "title": "ひなタビみやざき宿泊キャンペーン",
     "basis": "名称一致"
    }
   ],
@@ -2290,6 +2317,12 @@
     "code": "pp26kirsh15"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26lavik15-ed9d5c4dfd",
+    "title": "鹿児島県 ラビスタ霧島ヒルズ（共立リゾート）で使えるクーポン（最大10,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26lavik15"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26motob10-pp26motob50-07b4ca9a21",
     "title": "沖縄県 オリオンホテル モトブ リゾート＆スパで使えるクーポン",
     "basis": "コード一致",
@@ -2350,10 +2383,22 @@
     "code": "crsp26oct15"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-sprp26dec60-sprp26dec20-e2d21f0537",
+    "title": "北海道 札幌パークホテルで使える 冬の札幌 お出かけクーポン",
+    "basis": "コード一致",
+    "code": "sprp26dec20"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-jzk26nov15-jzk26nov10-5c110c8f1a",
     "title": "北海道 定山渓温泉 定山渓ビューホテルで使えるクーポン（旅行代金25,000円以上で10％引き・最大割引額4,000円、旅行代金60,000円以上で15％引き・最大割引額10,000円）",
     "basis": "コード一致",
     "code": "jzk26nov10"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-hdhr26dec10-9f533b1990",
+    "title": "北海道 ＨＡＫＯＤＡＴＥ男爵倶楽部ＨＯＴＥＬ＆ＲＥＳＯＲＴＳで使えるクーポン（最大5,000円引き）",
+    "basis": "コード一致",
+    "code": "hdhr26dec10"
    },
    {
     "key": "rurubu_travel/rurubu_travel-srnw26nov10-3a9d623763",
@@ -2380,6 +2425,18 @@
     "code": "wsn26jul100"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-hiso26dec15-57c0c1fa8b",
+    "title": "千葉県 ホテル一宮シーサイドオーツカで使えるクーポン（最大5,000円引き）",
+    "basis": "コード一致",
+    "code": "hiso26dec15"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-kcmu26dec10-c6cf80bb0b",
+    "title": "千葉県 小湊温泉 満ちてくる心の宿吉夢で使えるクーポン（最大15,000円引き）",
+    "basis": "コード一致",
+    "code": "kcmu26dec10"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-mcr26oct150-mcr26oct100-mcr26oct70-c674cea006",
     "title": "神奈川県 箱根湯本温泉 ホテル マイユクール 祥月で使えるクーポン",
     "basis": "コード一致",
@@ -2390,6 +2447,12 @@
     "title": "【1月～3月出発】神奈川県 箱根湯本温泉 ホテルおかだで使えるクーポン",
     "basis": "コード一致",
     "code": "okada26oc30"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-griw26dec10-f1ba3c462c",
+    "title": "静岡県 ＧＲＥＥＮＩＴＹ ＩＷＡＴＡで使えるクーポン（最大5,000円引き）",
+    "basis": "コード一致",
+    "code": "griw26dec10"
    },
    {
     "key": "rurubu_travel/rurubu_travel-icz26nov15-588a76b3c4",
@@ -2444,6 +2507,18 @@
     "title": "三重県 石鏡温泉源泉の宿 ホテルいじか荘で使えるクーポン（最大6,000円引き）",
     "basis": "コード一致",
     "code": "ijk26aug12"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-asks26dec10-57c058aa31",
+    "title": "奈良県 飛鳥荘で使えるクーポン（最大5,000円引き）",
+    "basis": "コード一致",
+    "code": "asks26dec10"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-srk26dec10-7083c5669d",
+    "title": "和歌山県 ホテル 三楽荘で使えるクーポン（最大10,000円引き）＜第二弾＞",
+    "basis": "コード一致",
+    "code": "srk26dec10"
    }
   ],
   "post_id": 61633
