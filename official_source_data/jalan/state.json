@@ -90,15 +90,15 @@
       "content_hash": "1ef81b4e6a9bfec8ac15967ba2c1de3460df9f180afdd3697161a008c055e847"
     }
   ],
-  "queued_hash": "da580302596457fae983dff8e7449a5b3300e7f8ca44eb0c2501c8c27e67a8dc",
-  "queued_candidate_id": "jalan-da580302596457fa",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2026-12-04T14:33:07.779411+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2026-12-04T09:12:46.132415+09:00",
-  "last_audit_candidate_id": "jalan-b5f3f6da22a9379e",
-  "processed_hash": "b5f3f6da22a9379e61b1d7152db25af39faa80be0dad9eeca49514b4e5367eda",
-  "last_processed_at": "2026-12-04T09:12:46.132415+09:00",
-  "last_changed_at": "2026-11-30T09:10:21.828070+09:00",
-  "latest_file": "coupons_2026-12-04.json",
-  "semantic_hash": "a37e75e5cc75d08e28c2009eb5f279146f1c988629016bb66bb32f056b01a3bb"
+  "last_audit_status": "processed",
+  "last_audited_at": "2026-12-05T09:10:15.988302+09:00",
+  "last_audit_candidate_id": "jalan-da580302596457fa",
+  "processed_hash": "da580302596457fae983dff8e7449a5b3300e7f8ca44eb0c2501c8c27e67a8dc",
+  "last_processed_at": "2026-12-05T09:10:15.988302+09:00",
+  "last_changed_at": "2026-12-05T09:10:15.988302+09:00",
+  "latest_file": "coupons_2026-12-05.json",
+  "semantic_hash": "97f1102fe88558daaeb30b7dceb4cfe66f60b18dae0c8f056968d9c4a5bc9b4e"
 }
