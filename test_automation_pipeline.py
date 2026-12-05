@@ -84,7 +84,11 @@ ON_DEMAND_DEEP_IDS = {
 
 
 def test_registry_frequency_counts() -> None:
-    providers = runner.load_registry()
+    registry = runner.load_registry()
+    # 割引きっぷの4つは朝の収集が書く置き場で、取得の実行には入らない（2026-12-05）
+    external = {provider["id"] for provider in registry if runner.is_external_collected(provider)}
+    assert external == {"kippu_jr", "kippu_ferry", "kippu_air", "kippu_package"}
+    providers = [provider for provider in registry if not runner.is_external_collected(provider)]
     assert len(providers) == 46
     daily = {provider["id"] for provider in providers if provider["cadence_days"] == 1}
     assert daily == ALWAYS_ON_IDS
