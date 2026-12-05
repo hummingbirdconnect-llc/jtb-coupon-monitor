@@ -61,6 +61,7 @@ COVERAGE_LABELS = {
     "master_import": "手元マスター",
     "manual_queue": "半自動確認待ち",
     "article_exists": "記事あり・取得未整備",
+    "external_daily": "朝の収集（公式で確認済み）の取り込み",
     "not_started": "未着手",
 }
 
@@ -401,6 +402,16 @@ def manual_gh_command(provider_id: str, deep: bool = False) -> str:
     return command
 
 
+def kippu_import_command() -> str:
+    """きっぷの置き場は朝の収集が書く。手で取り込み直すときのコマンド。"""
+    return "python3 import_kippu_daily.py --queue ~/agent-tools/coupon-daily/x-queue-extra-$(date +%Y%m%d).json"
+
+
+def is_external_collected(provider: dict[str, Any]) -> bool:
+    """この監視ではなく、外の収集（Macの朝の収集）が書く置き場か。"""
+    return provider.get("coverage_status") == "external_daily"
+
+
 def local_deep_command(provider_id: str) -> str:
     return f"python provider_check_runner.py --provider-id {provider_id} --deep && python generate_dashboard.py"
 
@@ -473,12 +484,13 @@ def normalize_conditions(coupon: dict[str, Any]) -> str:
 def kind_label(coupon: dict[str, Any]) -> str:
     display_type = first_value(coupon, ["display_type"])
     campaign_type = first_value(coupon, ["type", "campaign_type"])
-    if display_type == "campaign" or campaign_type in {"sale", "campaign", "points", "member_benefit"}:
+    if display_type == "campaign" or campaign_type in {"sale", "campaign", "points", "member_benefit", "kippu"}:
         return {
             "sale": "セール",
             "campaign": "キャンペーン",
             "points": "ポイント",
             "member_benefit": "会員特典",
+            "kippu": "割引きっぷ",
         }.get(campaign_type, "キャンペーン")
     return "クーポン"
 
@@ -803,6 +815,8 @@ def next_action(provider: dict[str, Any], rows: list[dict[str, str]]) -> str:
         return "公式ページ差分をCodex定期監査へ送り、高確度差分だけレビュー下書きへ回す。"
     if status == "official_on_demand":
         return "必要なときだけ「深掘り」を実行し、公式ページの変更をCodex監査へ送る。"
+    if status == "external_daily":
+        return "Macの朝の収集が公式で確かめたきっぷを毎朝取り込む。終わる日を過ぎた行は配布終了にする。"
     if status == "auto_on_demand":
         return "必要なときだけ手動チェックを実行する。自動スクレイパーはそのまま使える。"
     if status == "master_import" and rows:
@@ -1003,7 +1017,8 @@ def build_provider_payload(
     )
     on_demand = is_on_demand(provider)
     jp_only = provider.get("fetch_location") == "jp_mac"
-    monitor_mode = "指定時" if on_demand else ("常時（Mac）" if jp_only else "常時")
+    external = is_external_collected(provider)
+    monitor_mode = "指定時" if on_demand else ("常時（Mac）" if jp_only or external else "常時")
     pending_audits = (pending_audit_counts or {}).get(provider["id"], 0)
     affiliate_status = affiliate_setup_status(provider["id"])
     if page_mode:
@@ -1057,6 +1072,8 @@ def build_provider_payload(
             source_label = "記事抽出暫定JSON"
         elif coverage in {"official_on_demand", "auto_on_demand"}:
             source_label = "公式取得JSON（指定時）"
+        elif coverage == "external_daily":
+            source_label = "朝の収集JSON（公式で5項目を確認）"
         else:
             source_label = "暫定JSON"
     elif coverage == "official_codex":
@@ -1114,11 +1131,13 @@ def build_provider_payload(
         "freshness_sla_hours": int(provider.get("freshness_sla_hours", 30)),
         "manual_action_url": WORKFLOW_URL,
         "manual_gh_command": (
-            local_deep_command(provider["id"])
+            kippu_import_command()
+            if external
+            else local_deep_command(provider["id"])
             if jp_only
             else manual_gh_command(provider["id"], deep=on_demand)
         ),
-        "local_deep_command": local_deep_command(provider["id"]),
+        "local_deep_command": kippu_import_command() if external else local_deep_command(provider["id"]),
         "on_demand": on_demand,
         "jp_only": jp_only,
         "monitor_mode": monitor_mode,

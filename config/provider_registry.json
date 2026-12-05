@@ -1307,6 +1307,135 @@
         }
       ],
       "note": "航空会社のセール（2026-12-02 試作）。屋久島ファンのスカイマークセール記事（91242）を照らすために足した。SKYセールの専用ページは開催中だけ開き、無い時はトップへ転送される。転送は失敗ではなく「今は開かれていない」の記録にする（redirect_marks_absent）。航空券＋宿泊「たす旅」の券は skypack_tours が持つので、ここでは重ねて持たない。取得は素のHTMLだけ（fetch_method: html）。Grokの候補集めには入れない（discovery: false）。"
+    },
+    {
+      "id": "kippu_jr",
+      "label": "JRのおトクなきっぷ",
+      "site_targets": [
+        "welltrip"
+      ],
+      "classification": "B/C",
+      "coverage_status": "external_daily",
+      "source_type": "official_page_candidate",
+      "check_frequency": "daily",
+      "cadence_days": 1,
+      "freshness_sla_hours": 36,
+      "fetch_location": "kippu_daily",
+      "check_frequency_label": "毎朝（Macの朝の収集 7:30〜。一部ずつ公式で確かめる）",
+      "discovery": false,
+      "data_dir": "official_coupon_data/kippu_jr",
+      "count_scope_label": "きっぷ",
+      "kippu_group": "jr",
+      "kippu_row_type": "kippu",
+      "official_domains": [
+        "jrhokkaido.co.jp",
+        "jreast.co.jp",
+        "eki-net.com",
+        "jr-central.co.jp",
+        "railway.jr-central.co.jp",
+        "westjr.co.jp",
+        "jr-odekake.net",
+        "jr-shikoku.co.jp",
+        "jrkyushu.co.jp",
+        "jrkyushu-kippu.jp"
+      ],
+      "note": "割引きっぷの置き場を一覧へ寄せた（2026-12-05 本人「おすすめどおりで」）。取得はこの監視ではなく、Macの朝の収集（~/agent-tools/coupon-daily）が公式ページで5項目（商品名・発売期間・利用期間・値段・対象）を確かめた物だけを import_kippu_daily.py で取り込む。まとめ実行（provider_check_runner.py）からは外す（fetch_location: kippu_daily）。朝の収集は毎日一部ずつ確かめるので、前日までの行は発売終了日まで残し、過ぎたら配布終了にする。JR6社と共同発表（青春18きっぷなど）。"
+    },
+    {
+      "id": "kippu_ferry",
+      "label": "長距離フェリー",
+      "site_targets": [
+        "welltrip"
+      ],
+      "classification": "B/C",
+      "coverage_status": "external_daily",
+      "source_type": "official_page_candidate",
+      "check_frequency": "daily",
+      "cadence_days": 1,
+      "freshness_sla_hours": 36,
+      "fetch_location": "kippu_daily",
+      "check_frequency_label": "毎朝（Macの朝の収集 7:30〜。一部ずつ公式で確かめる）",
+      "discovery": false,
+      "data_dir": "official_coupon_data/kippu_ferry",
+      "count_scope_label": "割引運賃",
+      "kippu_group": "ferry",
+      "kippu_row_type": "kippu",
+      "official_domains": [
+        "snf.jp",
+        "ferry-sunflower.co.jp",
+        "cityline.co.jp",
+        "han9f.co.jp",
+        "otf.jp",
+        "taiheiyo-ferry.co.jp",
+        "miyazakicarferry.com",
+        "tsugarukaikyo.co.jp",
+        "ferry.co.jp"
+      ],
+      "note": "割引きっぷの置き場を一覧へ寄せた（2026-12-05 本人「おすすめどおりで」）。取得はこの監視ではなく、Macの朝の収集（~/agent-tools/coupon-daily）が公式ページで5項目（商品名・発売期間・利用期間・値段・対象）を確かめた物だけを import_kippu_daily.py で取り込む。まとめ実行（provider_check_runner.py）からは外す（fetch_location: kippu_daily）。朝の収集は毎日一部ずつ確かめるので、前日までの行は発売終了日まで残し、過ぎたら配布終了にする。長距離フェリー9社の早得・割引運賃。"
+    },
+    {
+      "id": "kippu_air",
+      "label": "航空会社のセール（ANA・スカイマーク以外）",
+      "site_targets": [
+        "welltrip"
+      ],
+      "classification": "B/C",
+      "coverage_status": "external_daily",
+      "source_type": "official_page_candidate",
+      "check_frequency": "daily",
+      "cadence_days": 1,
+      "freshness_sla_hours": 36,
+      "fetch_location": "kippu_daily",
+      "check_frequency_label": "毎朝（Macの朝の収集 7:30〜。一部ずつ公式で確かめる）",
+      "discovery": false,
+      "data_dir": "official_coupon_data/kippu_air",
+      "count_scope_label": "セール",
+      "kippu_group": "air",
+      "kippu_row_type": "sale",
+      "kippu_exclude_source_ids": [
+        "ana",
+        "skymark"
+      ],
+      "official_domains": [
+        "jal.co.jp",
+        "press.jal.co.jp",
+        "flypeach.com",
+        "jetstar.com",
+        "solaseedair.jp",
+        "starflyer.jp",
+        "airdo.jp"
+      ],
+      "note": "割引きっぷの置き場を一覧へ寄せた（2026-12-05 本人「おすすめどおりで」）。取得はこの監視ではなく、Macの朝の収集（~/agent-tools/coupon-daily）が公式ページで5項目（商品名・発売期間・利用期間・値段・対象）を確かめた物だけを import_kippu_daily.py で取り込む。まとめ実行（provider_check_runner.py）からは外す（fetch_location: kippu_daily）。朝の収集は毎日一部ずつ確かめるので、前日までの行は発売終了日まで残し、過ぎたら配布終了にする。航空8社のうち、一覧に専用の行がある ANA・スカイマークは重ねない（kippu_exclude_source_ids）。"
+    },
+    {
+      "id": "kippu_package",
+      "label": "きっぷ付きのパック旅行",
+      "site_targets": [
+        "welltrip"
+      ],
+      "classification": "B/C",
+      "coverage_status": "external_daily",
+      "source_type": "official_page_candidate",
+      "check_frequency": "daily",
+      "cadence_days": 1,
+      "freshness_sla_hours": 36,
+      "fetch_location": "kippu_daily",
+      "check_frequency_label": "毎朝（Macの朝の収集 7:30〜。一部ずつ公式で確かめる）",
+      "discovery": false,
+      "data_dir": "official_coupon_data/kippu_package",
+      "count_scope_label": "パック",
+      "kippu_group": "package",
+      "kippu_row_type": "campaign",
+      "kippu_skip_if_listed_by": [
+        "jr_tokai_tours",
+        "nippon_travel"
+      ],
+      "official_domains": [
+        "jrtours.co.jp",
+        "eki-net.com",
+        "nta.co.jp"
+      ],
+      "note": "割引きっぷの置き場を一覧へ寄せた（2026-12-05 本人「おすすめどおりで」）。取得はこの監視ではなく、Macの朝の収集（~/agent-tools/coupon-daily）が公式ページで5項目（商品名・発売期間・利用期間・値段・対象）を確かめた物だけを import_kippu_daily.py で取り込む。まとめ実行（provider_check_runner.py）からは外す（fetch_location: kippu_daily）。朝の収集は毎日一部ずつ確かめるので、前日までの行は発売終了日まで残し、過ぎたら配布終了にする。JR東海ツアーズ・えきねっと・日本旅行の鉄道の旅。JR東海ツアーズ・日本旅行の行と詳細URLが同じ物は重ねない（kippu_skip_if_listed_by）。"
     }
   ]
 }
