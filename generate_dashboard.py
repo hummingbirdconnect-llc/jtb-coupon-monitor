@@ -1112,6 +1112,17 @@ def build_provider_payload(
         else:
             audit_label = "未実施"
     official_fetched_at = check_status.get("official_fetched_at", "")
+    # 最後に取得した中身の判定が済んでいれば（変化なしの判定を含む）、その取得の時刻で確かめたと言える。
+    # 判定の結果が「変化なし」の回は券のファイルが新しくならないので、データの日付だけでは古く見える。
+    judged_hash = str(official_state.get("processed_hash") or "")
+    official_judged_at = (
+        official_fetched_at
+        if official_fetched_at
+        and official_state.get("last_audit_status") == "processed"
+        and judged_hash
+        and judged_hash == str(official_state.get("observed_hash") or "")
+        else ""
+    )
     url_checked_at = check_status.get("url_checked_at", "")
     deep_dive_at = check_status.get("deep_dive_at", "") if check_status.get("deep_dive") else ""
     if not deep_dive_at and on_demand and check_status.get("check_type") in {
@@ -1170,6 +1181,7 @@ def build_provider_payload(
         "freshness_status": freshness,
         "freshness_label": freshness_label(freshness),
         "official_fetched_at": official_fetched_at,
+        "official_judged_at": official_judged_at,
         "url_checked_at": url_checked_at,
         "ai_label": audit_label,
         "count_status": count_status,

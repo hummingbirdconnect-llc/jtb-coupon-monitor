@@ -151,5 +151,31 @@ class PendingRowPeriodTest(unittest.TestCase):
         self.assertIn("1件", waiting[0]["内容"])
 
 
+class JudgedFetchTest(unittest.TestCase):
+    """取得の後で判定が済んだ回は、取得の時刻で確かめたと数える。"""
+
+    TIER = {"id": "main", "label": "主力", "cadence_label": "毎日1〜2回", "allowed_hours": 36}
+    NOW = "2026-12-05T09:00:00+09:00"
+
+    def provider(self, judged_at: str) -> dict:
+        return {
+            "id": "sample", "label": "見本", "site_targets": ["yakushimafan"],
+            "data_date": "2026-12-02", "official_fetched_at": "2026-12-05T06:45:00+09:00",
+            "official_judged_at": judged_at,
+            "check_status": {"status": "audit_pending"}, "rows": [],
+        }
+
+    def test_judged_fetch_keeps_the_provider_fresh(self) -> None:
+        provider = self.provider("2026-12-05T06:45:00+09:00")
+        self.assertEqual(le.provider_confirmed_at(provider), at("2026-12-05T06:45:00+09:00"))
+        self.assertEqual(le.provider_alerts(provider, self.TIER, at(self.NOW), 24), [])
+
+    def test_waiting_judgement_still_uses_the_data_date(self) -> None:
+        provider = self.provider("")
+        self.assertEqual(le.provider_confirmed_at(provider).date().isoformat(), "2026-12-02")
+        kinds = [a["種類"] for a in le.provider_alerts(provider, self.TIER, at(self.NOW), 24)]
+        self.assertIn("許容時間の超過", kinds)
+
+
 if __name__ == "__main__":
     unittest.main()
