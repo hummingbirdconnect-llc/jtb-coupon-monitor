@@ -196,30 +196,31 @@
       "label": "じゃらん遊び体験",
       "site_targets": ["welltrip"],
       "classification": "B",
-      "coverage_status": "master_import",
-      "data_dir": "manual_coupon_data/jalan_activity",
+      "coverage_status": "official_on_demand",
+      "data_dir": "official_coupon_data/jalan_activity",
+      "legacy_data_dir": "manual_coupon_data/jalan_activity",
       "source_type": "official_page_candidate",
       "official_domains": ["jalan.net"],
       "official_sources": [
         {
           "url": "https://www.jalan.net/activity/theme/otoku_10days/",
-          "fetch_method": "auto",
+          "fetch_method": "html",
           "purpose": "お得な10日間（毎月20日から）の掲載期間と割引"
         },
         {
           "url": "https://www.jalan.net/activity/theme/specialweek/",
-          "fetch_method": "auto",
+          "fetch_method": "html",
           "purpose": "スペシャルウィークの掲載期間と割引。注意：このページは開催中でも「11/19（木）をもちまして終了いたしました」という文が本文に常設で載っている。終了判定はこの文ではなく本文の「掲載期間：」の日付で行い、掲載期間の終了日の23:59（日本時間）を過ぎるまで ended にしない。"
         },
         {
           "url": "https://www.jalan.net/jalan/activity/doc/howto/coupon_help.html",
-          "fetch_method": "auto",
+          "fetch_method": "html",
           "purpose": "遊び・体験クーポンの使い方と条件"
         }
       ],
       "master_path": "../vault_blog/ウェルトリップ/会社別/じゃらん遊び体験/coupon-master/master.md",
-      "next_action": "指定時に公開特集2本とクーポン説明ページを深掘りし、掲載期間の変化をCodex監査へ送る。",
-      "note": "coupon-master由来の暫定データ。じゃらん本体とは別管理。公開されている特集2本とクーポン説明ページは2026-11-02に匿名HTTPで取得できると確認して登録。クーポン一覧（/activity/theme/coupon/）はリクルートIDのログインへ遷移するため登録しない（じゃらん側の manual_sources に既出）。スペシャルウィークのページは開催中でも終了文が本文に出るため、終了判定は「掲載期間：」の日付だけを根拠にする（2026年開催分は2026-11-19 23:59 JSTまで配布中）。"
+      "next_action": "日本の Mac の毎朝の取得で特集2本とクーポン説明ページを読み、掲載期間の変化を監査へ送る。",
+      "note": "2026-12-05 本人「期間だけ自動で入れて」: 保存先を公式から判定した券の置き場へ切り替えた。持つのはお得な10日間とスペシャルウィークの掲載期間だけで、クーポンの額と枚数は持たない（一覧はログインが要るため読まない）。取得は素のHTMLだけで、拒否されてもブラウザ方式へ切り替えない。以下は以前の記録。coupon-master由来の暫定データ。じゃらん本体とは別管理。公開されている特集2本とクーポン説明ページは2026-11-02に匿名HTTPで取得できると確認して登録。クーポン一覧（/activity/theme/coupon/）はリクルートIDのログインへ遷移するため登録しない（じゃらん側の manual_sources に既出）。スペシャルウィークのページは開催中でも終了文が本文に出るため、終了判定は「掲載期間：」の日付だけを根拠にする（2026年開催分は2026-11-19 23:59 JSTまで配布中）。"
     },
     {
       "id": "klook",
