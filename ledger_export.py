@@ -152,6 +152,7 @@ def provider_confirmed_at(provider: dict[str, Any]) -> datetime | None:
 
     取得して判定まで済んだ回（success・unchanged）は、取得の時刻を使う。
     取得だけ済んで判定が待ちの回は、券の中身は前の判定のままなので、データの日付を使う。
+    取得の後で判定が済んだ回（変化なしの判定を含む）は、取得の時刻を使う（official_judged_at）。
     """
     check = provider.get("check_status") or {}
     data_time = parse_timestamp(provider.get("data_date"))
@@ -159,6 +160,8 @@ def provider_confirmed_at(provider: dict[str, Any]) -> datetime | None:
     candidates = [data_time]
     if check.get("status") in CONFIRMING_STATUSES:
         candidates.append(fetched)
+    # 取得の後で判定が済み、判定した中身が最後に取得した中身と同じなら、その取得の時刻を使う
+    candidates.append(parse_timestamp(provider.get("official_judged_at")))
     known = [value for value in candidates if value is not None]
     return max(known) if known else None
 
