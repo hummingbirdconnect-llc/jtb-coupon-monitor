@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "candidate_id": "jalan_activity-6505f40c1330125c",
+  "provider_id": "jalan_activity",
+  "page_summary": "お得な10日間とスペシャルウィークの掲載期間を確認。クーポン額・枚数は掲載なし。使い方ページは額も期間もなし。",
+  "change_summary": "前回の掲載データなし。特集2件の掲載期間を新規に確認。",
+  "recommendation": "draft",
+  "priority": 70,
+  "uncertainty_reasons": [],
+  "audit_notes": "スペシャルウィークのページにある「11/19（木）をもちまして終了いたしました」は、期間による終了判定を台帳に任せるためendedにしない。お得な10日間は「該当するプランはありませんでした」のみだが掲載期間あり。coupon_help.htmlは額・期間なしのためunpublishable。",
+  "deals": [
+    {
+      "title": "毎月20日から！じゃらんのお得な10日間",
+      "campaign_type": "sale",
+      "status": "active",
+      "classification": "publishable",
+      "discount": null,
+      "coupon_code": null,
+      "booking_start": "2026-11-20",
+      "booking_end": "2026-11-30",
+      "travel_start": null,
+      "travel_end": null,
+      "eligibility": "掲載期間：2026年11月20日〜2026年11月30日",
+      "official_url": "https://www.jalan.net/activity/theme/otoku_10days/",
+      "evidence_quote": "毎月20日から！じゃらんのお得な10日間 (遊び・体験) 掲載期間：2026年11月20日〜2026年11月30日",
+      "confidence": "high"
+    },
+    {
+      "title": "じゃらん遊び・体験予約 スペシャルウィーク",
+      "campaign_type": "sale",
+      "status": "active",
+      "classification": "publishable",
+      "discount": null,
+      "coupon_code": null,
+      "booking_start": "2026-10-30",
+      "booking_end": "2026-11-19",
+      "travel_start": null,
+      "travel_end": null,
+      "eligibility": "掲載期間：2026年10月30日〜2026年11月19日",
+      "official_url": "https://www.jalan.net/activity/theme/specialweek/",
+      "evidence_quote": "じゃらん遊び・体験予約 スペシャルウィーク 掲載期間：2026年10月30日〜2026年11月19日",
+      "confidence": "high"
+    },
+    {
+      "title": "クーポンについて",
+      "campaign_type": "coupon",
+      "status": "unknown",
+      "classification": "unpublishable",
+      "discount": null,
+      "coupon_code": null,
+      "booking_start": null,
+      "booking_end": null,
+      "travel_start": null,
+      "travel_end": null,
+      "eligibility": null,
+      "official_url": "https://www.jalan.net/jalan/activity/doc/howto/coupon_help.html",
+      "evidence_quote": "じゃらん遊び・体験クーポンは、じゃらんnetの遊び・体験予約の際に利用できるお得なクーポンです。",
+      "confidence": "low"
+    }
+  ]
+}
