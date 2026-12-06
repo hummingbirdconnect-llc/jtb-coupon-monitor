@@ -1,0 +1,29 @@
+[
+  {
+    "id": "kippu_air-1892d343dfbe",
+    "title": "ソラシドスペシャル",
+    "category": "ソラシドエア",
+    "type": "sale",
+    "display_type": "campaign",
+    "discount": "東京(羽田) - 沖縄(那覇) 9,900円～",
+    "stock_status": "配布中",
+    "booking_period": "2026年12月8日（火）0:00～12月13日（日）23:59",
+    "travel_period": "2027年1月6日（水）～3月11日（木）",
+    "conditions": "羽田－宮崎・熊本・長崎・大分・那覇、那覇－宮崎・鹿児島、中部－宮崎。座席数限定。小児・障がい者割引対象外。／利用期間 2027年1月6日（水）～3月11日（木）",
+    "coupon_codes": [],
+    "detail_url": "https://www.solaseedair.jp/fare/limited-special-saver/",
+    "source_url": "https://www.solaseedair.jp/fare/limited-special-saver/",
+    "source_type": "official_kippu_daily",
+    "fetch_method": "coupon-daily-kippu",
+    "confidence": "high",
+    "classification": "publishable",
+    "evidence_quote": "公式本文で名称・発売期間・利用期間・価格・対象を確認。発売前の予告。",
+    "official_checked_at": "2026-12-07T07:42:11+09:00",
+    "valid_until": "2026-12-13",
+    "valid_until_basis": "sale_end",
+    "kippu_group": "air",
+    "source_id": "solaseed",
+    "first_seen": "2026-12-05",
+    "last_verified": "2026-12-07"
+  }
+]

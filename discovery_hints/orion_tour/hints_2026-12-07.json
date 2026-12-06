@@ -1,0 +1,32 @@
+{
+  "provider_id": "orion_tour",
+  "provider_label": "オリオンツアー",
+  "generated_at": "2026-12-07T07:42:11.231532+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 4,
+  "registered_url_count": 1,
+  "candidates": [
+    {
+      "title": "ブラックフライデークーポン",
+      "kind": "coupon",
+      "found_url": "https://www.orion-tour.co.jp/air/fair/feature/coupon/",
+      "official_url": "https://www.orion-tour.co.jp/air/fair/feature/coupon/",
+      "official_domain_match": true,
+      "evidence": "JAL利用の国内ツアー全商品対象。1名あたり旅行代金10％を上限に最大3,000円割引。幼児対象外。",
+      "observed_date": "2026-12-07",
+      "discount": "最大3,000円割引（お1人様につき／1名あたりの旅行代金10％上限）",
+      "period": "予約：2026年11月20日(金)～2026年12月16日(水)／出発：2026年12月01日(火)～2027年3月31日(水)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 1,
+  "hints_file": "discovery_hints/orion_tour/hints_2026-12-07.json"
+}

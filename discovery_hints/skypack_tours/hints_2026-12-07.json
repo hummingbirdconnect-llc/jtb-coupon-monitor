@@ -1,0 +1,17 @@
+{
+  "provider_id": "skypack_tours",
+  "provider_label": "スカイパックツアーズ",
+  "generated_at": "2026-12-07T07:42:11.231532+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "メンテナンス画面で現在のクーポンを取得できない。",
+  "known_title_count": 4,
+  "registered_url_count": 3,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/skypack_tours/hints_2026-12-07.json"
+}
