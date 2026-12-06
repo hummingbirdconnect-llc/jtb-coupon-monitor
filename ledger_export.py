@@ -280,6 +280,8 @@ def provider_alerts(
 
 
 _START_MARK = re.compile(r"[～〜~－—–]|\s-\s|から")
+# 日を書かない予定の書き方（「2027年1〜2月の5日、15日、25日」）。最初の月と、続く「の◯日」を読む
+_MONTH_START = re.compile(r"^(\d{4})\s*年\s*(\d{1,2})\s*(?:[～〜~－—–-]\s*\d{1,2}\s*)?月(?:\s*の\s*(\d{1,2})\s*日)?")
 
 
 def parse_period_start(text: Any) -> str:
@@ -291,9 +293,26 @@ def parse_period_start(text: Any) -> str:
     raw = str(text or "").strip()
     first = _FULL_DATE.search(raw)
     if not first or not _START_MARK.search(raw[first.end():first.end() + 20]):
-        return ""
+        return _month_start(raw)
     try:
         return date(int(first.group(1)), int(first.group(2)), int(first.group(3))).isoformat()
+    except ValueError:
+        return ""
+
+
+def _month_start(raw: str) -> str:
+    """「2027年1〜2月の5日、…」のように日付を月で書いた予定から、最初の回の日を読む。
+
+    「の◯日」が無ければ月の1日とする（開催前かどうかの判定に使うので、早めに倒す）。
+    「2027年1月まで」のような終わりだけの書き方は、始まりと読まない（2026-12-06 本人「来年の日付のセール2件も直して」）。
+    """
+    match = _MONTH_START.match(raw)
+    rest = raw[match.end():].lstrip() if match else ""
+    # 「2027年1月31日まで」のように日まで書いた終わりの日は、ここで読まない
+    if not match or rest.startswith(("まで", "末")) or (not match.group(3) and rest[:1].isdigit()):
+        return ""
+    try:
+        return date(int(match.group(1)), int(match.group(2)), int(match.group(3) or 1)).isoformat()
     except ValueError:
         return ""
 
