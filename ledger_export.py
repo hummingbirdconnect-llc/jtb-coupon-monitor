@@ -17,6 +17,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import re
 from datetime import date, datetime, time, timedelta, timezone
@@ -277,6 +278,103 @@ def provider_alerts(
     return alerts
 
 
+_START_MARK = re.compile(r"[～〜~－—–]|\s-\s|から")
+
+
+def parse_period_start(text: Any) -> str:
+    """期間の文字から始まりの日を読む。最初の日付のすぐ後ろ（20字の内）に「〜」「から」がある時だけ。
+
+    セールは先の回まで並ぶので、照合で「開催前」を載せ漏れに数えないために使う（2026-12-06）。
+    「2026/12/27 24時まで」のような終わりだけの書き方は、始まりと読まない。
+    """
+    raw = str(text or "").strip()
+    first = _FULL_DATE.search(raw)
+    if not first or not _START_MARK.search(raw[first.end():first.end() + 20]):
+        return ""
+    try:
+        return date(int(first.group(1)), int(first.group(2)), int(first.group(3))).isoformat()
+    except ValueError:
+        return ""
+
+
+def campaign_rows(dashboard: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+    """ダッシュボードのセール欄（flash.campaigns）を、会社ごとに分ける。
+
+    セール・航空券付きパックの券・初回限定など、券の一覧（rows）に入らない行。
+    一休・Yahoo!トラベルの記事の主な節がこれを受け持つため、台帳でも照らせるようにする（2026-12-06 本人「改修して」）。
+    """
+    grouped: dict[str, list[dict[str, Any]]] = {}
+    for item in (dashboard.get("flash") or {}).get("campaigns") or []:
+        provider_id = str(item.get("provider_id") or "")
+        if provider_id:
+            grouped.setdefault(provider_id, []).append(item)
+    return grouped
+
+
+def campaign_id(provider_id: str, item: dict[str, Any]) -> str:
+    """種類・題名・ページが同じなら同じ番号。期間が変わっても番号は変えない。"""
+    key = "|".join(str(item.get(name) or "") for name in ("kind", "title", "url"))
+    return f"{provider_id}-camp-{hashlib.sha1(key.encode('utf-8')).hexdigest()[:10]}"
+
+
+def classify_campaign(
+    item: dict[str, Any],
+    tier: dict[str, Any],
+    now: datetime,
+) -> dict[str, str]:
+    """セール欄の1行の台帳の状態を決める。券と同じく、公式で許容時間の内に見た行だけが配布中・配布終了を名乗れる。"""
+    end = parse_period_end(item.get("period"))
+    seen = parse_timestamp(item.get("as_of"))
+    result = {
+        "台帳の状態": UNCONFIRMED,
+        "未確認の理由": "",
+        "確認時刻": seen.isoformat(timespec="minutes") if seen else "",
+        "始まりの日": parse_period_start(item.get("period")),
+        "終わりの日": end["end_date"],
+        "終わりの時刻": end["end_time"],
+    }
+    allowed = tier.get("allowed_hours")
+    if str(item.get("source") or "") != "official":
+        result["未確認の理由"] = REASON_COPY
+    elif allowed is None:
+        result["未確認の理由"] = REASON_PAUSED
+    elif seen is None:
+        result["未確認の理由"] = REASON_NO_TIME
+    elif item.get("stale") or (now - seen) > timedelta(hours=allowed):
+        result["未確認の理由"] = REASON_STALE
+    elif period_has_passed(end, now):
+        result["台帳の状態"] = ENDED
+    else:
+        result["台帳の状態"] = ACTIVE
+    return result
+
+
+def build_campaign_rows(
+    provider_id: str,
+    items: list[dict[str, Any]],
+    tier: dict[str, Any],
+    now: datetime,
+) -> list[dict[str, Any]]:
+    rows = []
+    for item in items:
+        verdict = classify_campaign(item, tier, now)
+        merged = {
+            "ID": campaign_id(provider_id, item),
+            "タイトル": item.get("title") or "",
+            "カテゴリ": item.get("kind") or "",
+            "割引額": item.get("discount") or "",
+            "予約期間": item.get("period") or "",
+            "詳細URL": item.get("url") or "",
+            "根拠": item.get("evidence") or "",
+            "データ元": item.get("source") or "",
+        }
+        merged = {key: value for key, value in merged.items() if value}
+        merged.update({key: value for key, value in verdict.items() if value != ""})
+        merged["台帳の状態"] = verdict["台帳の状態"]
+        rows.append(merged)
+    return rows
+
+
 def build_ledger(
     dashboard: dict[str, Any],
     tiers: dict[str, Any],
@@ -292,6 +390,7 @@ def build_ledger(
     if missing:
         raise ValueError(f"段が決まっていない会社があります: {', '.join(missing)}")
 
+    campaigns = campaign_rows(dashboard)
     roster: list[dict[str, Any]] = []
     files: dict[str, dict[str, Any]] = {}
     totals = {ACTIVE: 0, ENDED: 0, UNCONFIRMED: 0}
@@ -343,6 +442,13 @@ def build_ledger(
             "品切れの件数": sold_out,
             "データ": f"providers/{provider['id']}.json",
         }
+        campaign_out = build_campaign_rows(provider["id"], campaigns.get(provider["id"], []), tier, now)
+        if campaign_out:
+            # 券の件数（件数）とは分けて数える。既存の照合と画面の数字を変えないため
+            campaign_counts = {ACTIVE: 0, ENDED: 0, UNCONFIRMED: 0}
+            for item in campaign_out:
+                campaign_counts[item["台帳の状態"]] += 1
+            entry["セール欄の件数"] = campaign_counts
         roster.append(entry)
         files[provider["id"]] = {
             "schema_version": LEDGER_SCHEMA_VERSION,
@@ -351,6 +457,8 @@ def build_ledger(
             **{key: entry[key] for key in entry if key != "データ"},
             "券": rows_out,
         }
+        if campaign_out:
+            files[provider["id"]]["セール欄"] = campaign_out
 
     index = {
         "schema_version": LEDGER_SCHEMA_VERSION,

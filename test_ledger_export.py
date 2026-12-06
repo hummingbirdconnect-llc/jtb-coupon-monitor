@@ -241,5 +241,65 @@ class LedgerOutputTest(unittest.TestCase):
             self.assertEqual(detail["券"][0]["配布状況"], "配布中")  # 元の列は変えない
 
 
+def campaign(**overrides):
+    base = {"kind": "セール", "title": "一休の日セール！人気宿スペシャル", "discount": "",
+            "period": "2026/12/1（火）12:00 から 2026/12/9（水）12:00 まで",
+            "url": "https://www.ikyu.com/special/timesale_ikyu_sale/search", "evidence": "本人が開いたページ",
+            "provider_id": "a", "provider": "見本", "source": "official", "as_of": "2026-12-06", "stale": False}
+    base.update(overrides)
+    return base
+
+
+class CampaignTest(unittest.TestCase):
+    """セール欄（flash.campaigns）を台帳の会社別データへ入れる（2026-12-06）。"""
+    NOW = at("2026-12-06T15:00:00+09:00")
+
+    def state(self, item, tier=TIER_MAIN):
+        verdict = le.classify_campaign(item, tier, self.NOW)
+        return verdict["台帳の状態"], verdict["未確認の理由"]
+
+    def test_states(self):
+        self.assertEqual(self.state(campaign()), (le.ACTIVE, ""))
+        self.assertEqual(self.state(campaign(period="2026年11月19日(木)12:00〜12月1日(火)12:00")), (le.ENDED, ""))
+        self.assertEqual(self.state(campaign(as_of="2026-12-02")), (le.UNCONFIRMED, le.REASON_STALE))
+        self.assertEqual(self.state(campaign(stale=True)), (le.UNCONFIRMED, le.REASON_STALE))
+        self.assertEqual(self.state(campaign(source="search_snapshot")), (le.UNCONFIRMED, le.REASON_COPY))
+        self.assertEqual(self.state(campaign(as_of="")), (le.UNCONFIRMED, le.REASON_NO_TIME))
+        self.assertEqual(self.state(campaign(), TIER_PAUSED), (le.UNCONFIRMED, le.REASON_PAUSED))
+
+    def test_start_date(self):
+        cases = {
+            "2026/12/1（火）12:00 から 2026/12/9（水）12:00 まで": "2026-12-01",
+            "2026年12月9日12:00〜2026年12月19日11:59": "2026-12-09",
+            "予約 2026/12/27 24時まで ／ 2027/1/30 24時まで": "",
+            "2026/12/1まで": "",
+            "2027年1〜2月の5日、15日、25日の12:00〜24時間": "",
+        }
+        for text, start in cases.items():
+            with self.subTest(text=text):
+                self.assertEqual(le.parse_period_start(text), start)
+        self.assertEqual(le.classify_campaign(campaign(), TIER_MAIN, self.NOW)["始まりの日"], "2026-12-01")
+
+    def test_id_does_not_change_with_period(self):
+        self.assertEqual(le.campaign_id("a", campaign()), le.campaign_id("a", campaign(period="別の期間")))
+        self.assertNotEqual(le.campaign_id("a", campaign()), le.campaign_id("a", campaign(kind="パックの券")))
+
+    def test_campaigns_go_to_their_own_list(self):
+        tiers = {"tiers": [dict(TIER_MAIN, provider_ids=["a", "b"])]}
+        dashboard = {
+            "generated_at": "2026-12-06 15:00 JST",
+            "providers": [provider(id="a", rows=[row()]), provider(id="b", rows=[row()])],
+            "flash": {"campaigns": [campaign(), campaign(kind="パックの券", title="JAL限定", provider_id="a"),
+                                    campaign(provider_id="")]},
+        }
+        index, files = le.build_ledger(dashboard, tiers, self.NOW)
+        self.assertEqual([r["カテゴリ"] for r in files["a"]["セール欄"]], ["セール", "パックの券"])
+        self.assertEqual(len(files["a"]["券"]), 1)  # 券の一覧は変えない
+        self.assertEqual(index["会社"][0]["件数"], files["b"]["件数"])  # 券の件数に混ぜない
+        self.assertEqual(index["会社"][0]["セール欄の件数"], {le.ACTIVE: 2, le.ENDED: 0, le.UNCONFIRMED: 0})
+        self.assertNotIn("セール欄", files["b"])
+        self.assertNotIn("セール欄の件数", index["会社"][1])
+
+
 if __name__ == "__main__":
     unittest.main()
