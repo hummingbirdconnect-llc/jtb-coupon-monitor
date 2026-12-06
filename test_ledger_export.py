@@ -300,6 +300,17 @@ class CampaignTest(unittest.TestCase):
         self.assertNotIn("セール欄", files["b"])
         self.assertNotIn("セール欄の件数", index["会社"][1])
 
+    def test_kana_variant_titles_become_one_row(self):
+        wrong = campaign(title="超PayPay祭 人気宿スぺシャル", url="https://example.com/sale")
+        right = campaign(title="超PayPay祭 人気宿スペシャル", url="https://example.com/notice")
+        pack = campaign(kind="パックの券", title="超PayPay祭 人気宿スペシャル")
+        other = campaign(title="一休の日セール！人気宿スペシャル")
+        grouped = le.campaign_rows({"flash": {"campaigns": [wrong, right, pack, other]}})
+        titles = [(c["kind"], c["title"]) for c in grouped["a"]]
+        self.assertEqual(titles, [("セール", "超PayPay祭 人気宿スペシャル"), ("パックの券", "超PayPay祭 人気宿スペシャル"),
+                                  ("セール", "一休の日セール！人気宿スペシャル")])
+        self.assertEqual(le.mixed_kana_count("一休の日セール！"), 0)
+
 
 if __name__ == "__main__":
     unittest.main()

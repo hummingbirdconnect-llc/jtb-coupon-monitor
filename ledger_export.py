@@ -20,6 +20,7 @@ import argparse
 import hashlib
 import json
 import re
+import unicodedata
 from datetime import date, datetime, time, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -302,13 +303,52 @@ def campaign_rows(dashboard: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
 
     セール・航空券付きパックの券・初回限定など、券の一覧（rows）に入らない行。
     一休・Yahoo!トラベルの記事の主な節がこれを受け持つため、台帳でも照らせるようにする（2026-12-06 本人「改修して」）。
+    同じ会社・同じ種類で、題名がかなの表記違いだけの行（「スぺシャル」と「スペシャル」など）は1行にまとめる。
+    残すのは、カタカナ語の中にひらがなが混ざっていない方の行（2026-12-06 本人「表記違いのスぺシャルも直して」）。
     """
     grouped: dict[str, list[dict[str, Any]]] = {}
+    seen: dict[tuple[str, str, str], int] = {}
     for item in (dashboard.get("flash") or {}).get("campaigns") or []:
         provider_id = str(item.get("provider_id") or "")
-        if provider_id:
-            grouped.setdefault(provider_id, []).append(item)
+        if not provider_id:
+            continue
+        rows = grouped.setdefault(provider_id, [])
+        key = (provider_id, str(item.get("kind") or ""), campaign_title_key(item.get("title")))
+        if key in seen:
+            index = seen[key]
+            if mixed_kana_count(item.get("title")) < mixed_kana_count(rows[index].get("title")):
+                rows[index] = item
+            continue
+        seen[key] = len(rows)
+        rows.append(item)
     return grouped
+
+
+def _to_katakana(text: str) -> str:
+    return "".join(chr(ord(ch) + 0x60) if "ぁ" <= ch <= "ゖ" else ch for ch in text)
+
+
+def campaign_title_key(title: Any) -> str:
+    """表記違いをそろえた題名。幅・空白・ひらがなとカタカナの違いを無視する。"""
+    text = unicodedata.normalize("NFKC", str(title or ""))
+    return re.sub(r"\s+", "", _to_katakana(text))
+
+
+def _is_katakana(ch: str) -> bool:
+    return "ァ" <= ch <= "ヺ" or ch == "ー"
+
+
+def mixed_kana_count(title: Any) -> int:
+    """カタカナ語の中に混ざったひらがなの数（「スぺシャル」の「ぺ」なら1）。"""
+    text = str(title or "")
+    count = 0
+    for i, ch in enumerate(text):
+        if "ぁ" <= ch <= "ゖ":
+            left = text[i - 1] if i > 0 else ""
+            right = text[i + 1] if i + 1 < len(text) else ""
+            if (left and _is_katakana(left)) or (right and _is_katakana(right) and right != "ー"):
+                count += 1
+    return count
 
 
 def campaign_id(provider_id: str, item: dict[str, Any]) -> str:
