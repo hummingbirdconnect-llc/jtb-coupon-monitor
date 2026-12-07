@@ -1,172 +1,5 @@
 [
   {
-    "id": "51613be99557",
-    "category": "海外航空券・AirZ（海外航空券＋ホテル）",
-    "title": "【BLACK FRIDAY】オンライン予約限定！1グループ2,000円引き",
-    "discount": "2,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月27日(金)11:00～2026年12月7日(月)9:59",
-    "travel_period": "2026年11月28日(土)～2027年10月31日(日)",
-    "coupon_codes": [
-      {
-        "code": "BF20UPNCRSULLHYS",
-        "condition": "海外航空券",
-        "discount": "1グループ2,000円割引航空券代金20,000円以上で利用可。※燃油サーチャージ・諸税は除く"
-      },
-      {
-        "code": "BFAZYTBNGYHXFBDB",
-        "condition": "AirZ（海外航空券＋ホテル）",
-        "discount": "1グループ2,000円割引"
-      }
-    ],
-    "target": "海外航空券、AirZ（海外航空券＋ホテル） 【対象外】日帰り航空券、沖縄発海外航空券、正規割引運賃・および一部航空券、幼児のお客様。",
-    "notes": [
-      "・オンライン予約限定です。",
-      "・航空券代金（燃油・諸税除く）がクーポン額を下回る場合はご利用いただけません。",
-      "・1回のご予約で1グループにつき1クーポンのみご利用いただけます。",
-      "・予約完了後のご利用はできません。予めご注意ください。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・クーポンの重複利用はできません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "51613be99557",
-    "official_visibility": "visible",
-    "official_tab": "海外旅行",
-    "official_tabs": [
-      "海外旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/51613be99557.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
     "id": "59479c04aee7",
     "category": "海外添乗員同行ツアー",
     "title": "期間限定！歳末クーポン1グループ最大30,000円引き",
@@ -225,7 +58,7 @@
     "region_labels": [
       "首都圏版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/59479c04aee7.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -234,7 +67,7 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -348,7 +181,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/1fea0af35a06.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -357,77 +190,77 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokkaido",
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chubu",
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kansai",
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 11,
@@ -526,7 +359,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/8064ec7f7034.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -535,77 +368,77 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokkaido",
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chubu",
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kansai",
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 11,
@@ -704,7 +537,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7a38a30441e8.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -713,77 +546,77 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokkaido",
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chubu",
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kansai",
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 11,
@@ -879,7 +712,7 @@
     "region_labels": [
       "首都圏版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4bb65e7011ec.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -888,7 +721,7 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -986,7 +819,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/2af5cfea09cd.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -995,77 +828,77 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokkaido",
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chubu",
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kansai",
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 11,
@@ -1163,7 +996,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/a35860d1e2ee.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -1172,77 +1005,77 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokkaido",
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chubu",
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kansai",
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 11,
@@ -1330,7 +1163,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/a180dbc69442.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -1339,1818 +1172,77 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokkaido",
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chubu",
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kansai",
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "d31268ef4651",
-    "category": "海外お土産",
-    "title": "【BLACK FRIDAY】500円引きクーポン",
-    "discount": "500円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月11日(水)～2026年12月6日(日)",
-    "travel_period": "",
-    "coupon_codes": [
-      {
-        "code": "vk9x36lwt6udbv4qk62q",
-        "condition": "",
-        "discount": "1名様につき500円引き※税込18,000円以上のご注文（送料を除く）"
-      }
-    ],
-    "target": "海外お土産商品 【対象外】各種フェア、セール商品 ※HIS地球旅市場サイトで購入する場合のみ。",
-    "notes": [
-      "・利用回数：期間中お一人様1回まで。",
-      "・クーポンの利用には「HIS地球旅市場」への会員登録が必要です。海外旅行および国内旅行予約サイトとは会員情報が異なります。あらかじめご了承ください。",
-      "・本クーポンは送料には適用されません。",
-      "・他クーポンとの併用およびご注文完了後のクーポンの変更はできません。",
-      "・ご注文完了後のクーポン適用はできません。",
-      "・クーポンの換金、譲渡、転売、転送はできません。",
-      "・譲渡、転売、転送されたクーポンはご利用いただけませんので、ご注意ください。",
-      "・20歳未満の方への酒類の販売はいたしておりません。"
-    ],
-    "regional_base_id": "d31268ef4651",
-    "official_visibility": "visible",
-    "official_tab": "海外旅行",
-    "official_tabs": [
-      "海外旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/d31268ef4651.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "0e1612a99e83",
-    "category": "国内ツアー",
-    "title": "【BLACK FRIDAY】早めの予約がお得！4月以降出発1グループ5,000円引き",
-    "discount": "5,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-    "travel_period": "2027年4月1日(木)～2027年9月30日(木)",
-    "coupon_codes": [
-      {
-        "code": "CWRMUBAY9MFKEJM8",
-        "condition": "2027年4月～2027年9月出発",
-        "discount": "1グループ5,000円引き"
-      }
-    ],
-    "target": "HISが旅行企画・実施する飛行機利用国内ツアー 【対象外】沖縄発の飛行機利用国内ツアー、国内航空券＋ホテル（ダイナミックパッケージ）、国内添乗員同行ツアー（飛行機利用・鉄道利用）、鉄道ツアー、バスツアー、鉄道＋ホテル、国内ホテル、国内航空券、鉄道チケット、高速バス、スタディツアーデスク・エコツアーデスク・ユニバーサルツーリズムデスク・スポーツ観戦・体験ツアーの商品、旅行企画・実施がHIS以外のツア",
-    "notes": [
-      "・HIS全国すべての店舗で受付可能です。（クオリタ、HIS沖縄、提携販売営業所は対象外です。）",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "0e1612a99e83",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/0e1612a99e83.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "02e425af2b92",
-    "category": "国内航空券＋ホテル",
-    "title": "【BLACK FRIDAY】1グループ最大10％引き",
-    "discount": "最大10%引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-    "travel_period": "2026年11月14日(土)～2027年9月30日(木)",
-    "coupon_codes": [
-      {
-        "code": "NCW23SJ54M4BTEG3",
-        "condition": "2027年4月～2027年9月出発",
-        "discount": "1グループ10％引き（上限2万円まで）※2名様以上のご予約かつ旅行代金総額12万円以上"
-      },
-      {
-        "code": "DC8QHZYQTUG9Z3DD",
-        "condition": "2026年11月～2027年3月出発",
-        "discount": "1グループ5％引き（上限2万円まで）※2名様以上のご予約かつ旅行代金総額12万円以上"
-      },
-      {
-        "code": "QMWF65EXW54VYVPA",
-        "condition": "2026年11月～2027年9月出発",
-        "discount": "1グループ5％引き（上限1万円まで）※1名様のご予約限定かつ旅行代金総額7万円以上"
-      }
-    ],
-    "target": "HISが企画・実施する国内航空券＋ホテル（ダイナミックパッケージ） 【対象外】国内ツアー、国内添乗員同行ツアー、鉄道ツアー、バスツアー、クルーズツアー、鉄道＋ホテル、国内ホテル、国内航空券、鉄道チケット、高速バス、スタディツアーデスク・エコツアーデスク・ユニバーサルツーリズムデスク・スポーツ観戦・体験ツアーの商品、旅行企画・実施がHIS以外のツアー。",
-    "notes": [
-      "・HIS全国すべての店舗で受付可能です。（クオリタ、HIS沖縄、提携販売営業所は対象外です。）",
-      "・1名様用の割引クーポンは1人参加のご旅行でのみ使用できます。あらかじめご了承ください。",
-      "・お支払い画面に進み、クーポン利用画面での登録完了を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "02e425af2b92",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/02e425af2b92.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "fc57a093922d",
-    "category": "国内航空券＋ホテル",
-    "title": "【BLACK FRIDAY】JAL利用がお得！1グループ10,000円引き",
-    "discount": "10,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-    "travel_period": "2026年11月14日(土)～2027年3月31日(水)",
-    "coupon_codes": [
-      {
-        "code": "M9FBGB7W7C2A4FCC",
-        "condition": "JAL・JTA利用",
-        "discount": "1グループ10,000円引き※2名様以上のご予約"
-      }
-    ],
-    "target": "HISが企画・実施するJAL・JTA利用の国内航空券＋ホテル（ダイナミックパッケージ） 【対象外】JAL・JTA以外を利用する国内航空券＋ホテル（ダイナミックパッケージ）、国内ツアー、国内添乗員同行ツアー、鉄道ツアー、バスツアー、クルーズツアー、鉄道＋ホテル、国内ホテル、国内航空券、鉄道チケット、高速バス、スタディツアーデスク・エコツアーデスク・ユニバーサルツーリズムデスク・スポーツ観戦・体験ツア",
-    "notes": [
-      "・HIS全国すべての店舗で受付可能です。（クオリタ、HIS沖縄、提携販売営業所は対象外です。）",
-      "・お支払い画面に進み、クーポン利用画面での登録完了を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "fc57a093922d",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/fc57a093922d.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "9c1e71353fa1",
-    "category": "国内航空券＋ホテル",
-    "title": "【BLACK FRIDAY】間際の出発もお得！1グループ3,000円引き",
-    "discount": "3,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月12日(木)10:00～2026年12月7日(月)10:00",
-    "travel_period": "2026年11月15日(日)～2027年2月5日(金)",
-    "coupon_codes": [
-      {
-        "code": "GX5D3ABQF38ZUPRC",
-        "condition": "ご予約日から3～60日以内の出発",
-        "discount": "1グループ3,000円引き※旅行代金総額60,000円以上"
-      }
-    ],
-    "target": "HISが企画・実施するジェットスター・ジャパン、Peach、SPRING JAPAN、フジドリームエアラインズ利用の国内航空券＋ホテル（ダイナミックパッケージ）で、ご予約日から60日以内に出発する旅行商品 【対象外】ジェットスター・ジャパン、Peach、SPRING JAPAN、フジドリームエアラインズ以外を利用またはご予約日から61日以上先に出発する国内航空券＋ホテル（ダイナミックパッケージ）、",
-    "notes": [
-      "・HIS全国すべての店舗で受付可能です。（クオリタ、HIS沖縄、提携販売営業所は対象外です。）",
-      "・お支払い画面に進み、クーポン利用画面での登録完了を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "9c1e71353fa1",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/9c1e71353fa1.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "d11d2ec8eb32",
-    "category": "国内航空券＋ホテル",
-    "title": "【BLACK FRIDAY】オリックスレンタカー同時予約で1グループ2,000円引き",
-    "discount": "2,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月27日(金)10:00～2026年12月7日(月)10:00",
-    "travel_period": "2026年12月6日(日)～2027年9月30日(金)",
-    "coupon_codes": [
-      {
-        "code": "26P7UP9KS8T7H3K6",
-        "condition": "先着500枚限定",
-        "discount": "1グループ2,000円引き"
-      }
-    ],
-    "target": "HISが企画・実施する国内航空券＋ホテル（ダイナミックパッケージ）で、北海道・福岡県・沖縄県の営業所で配車されるオリックスレンタカーを同時予約された方 【対象外】レンタカー同時予約がない、オリックスレンタカー以外のレンタカー会社利用、北海道・福岡県・沖縄県以外の営業所で配車されたオリックスレンタカー利用のいずれかにあたる国内航空券＋ホテル（ダイナミックパッケージ）、国内ツアー、国内添乗員同行ツアー",
-    "notes": [
-      "・HIS全国すべての店舗で受付可能です。（クオリタ、HIS沖縄、提携販売営業所は対象外です。）",
-      "・お支払い画面に進み、クーポン利用画面での登録完了を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・レンタカーは乗り捨て利用も対象です。ただし配車営業所が北海道・福岡県・沖縄県のオリックスレンタカーである場合に限ります。その他の都道府県で配車を希望される場合は対象外です。あらかじめご了承ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "d11d2ec8eb32",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/d11d2ec8eb32.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "2bb8664cba50",
-    "category": "国内添乗員同行ツアー",
-    "title": "【BLACK FRIDAY】早めの予約がお得！1グループ最大10,000円引き",
-    "discount": "最大10,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-    "travel_period": "2027年2月9日(火)～2027年7月31日(土)",
-    "coupon_codes": [
-      {
-        "code": "KBLA3G9HZF7RNJX5",
-        "condition": "出発の150日以上前まで",
-        "discount": "1グループ10,000円引き"
-      },
-      {
-        "code": "9HA2M3R8RVR7U4EE",
-        "condition": "出発の120日以上前まで",
-        "discount": "1グループ5,000円引き"
-      },
-      {
-        "code": "HKYFHQEL5URNCYDD",
-        "condition": "出発の90日以上前まで",
-        "discount": "1グループ3,000円引き"
-      }
-    ],
-    "target": "HISが旅行企画・実施する首都圏発の飛行機・鉄道利用国内添乗員同行ツアー 【対象外】首都圏発以外の国内添乗員同行ツアー、国内ツアー、鉄道ツアー、バスツアー、鉄道＋ホテル、国内ホテル、国内航空券、鉄道チケット、高速バス、スタディツアーデスク、エコツアーデスク、ユニバーサルツーリズムデスク・スポーツ観戦・体験ツアーの商品、旅行企画・実施がHIS以外のツアー。",
-    "notes": [
-      "・HIS首都圏すべての店舗で受付可能です。（クオリタ、提携販売営業所は対象外です。）",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "2bb8664cba50",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "首都圏版",
-    "official_areas": [
-      "首都圏版"
-    ],
-    "region_codes": [
-      "kanto"
-    ],
-    "region_labels": [
-      "首都圏版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/2bb8664cba50.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 1,
-    "is_nationwide": false,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "20409b3c3251",
-    "category": "国内ホテル",
-    "title": "【BLACK FRIDAY】1グループ8％引き",
-    "discount": "8%引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-    "travel_period": "2026年11月12日(木)～2027年6月30日(水)",
-    "coupon_codes": [
-      {
-        "code": "RZWWJLAZL6VTKUK6",
-        "condition": "",
-        "discount": "1グループ8％引き宿泊代金総額30,000円以上"
-      }
-    ],
-    "target": "国内ホテル宿泊 ※HIS国内ホテル予約サイトからご予約の場合のみ。",
-    "notes": [
-      "・オンライン予約限定です。",
-      "・予約情報入力ページでクーポンを登録後、予約完了ページの表示を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "20409b3c3251",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/20409b3c3251.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "3e6805c2d304",
-    "category": "グランピング・コテージ・貸し別荘宿泊",
-    "title": "【BLACK FRIDAY】1グループ8％引き",
-    "discount": "8%引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-    "travel_period": "2026年11月12日(木)～2027年6月30日(水)",
-    "coupon_codes": [
-      {
-        "code": "WOWPLUSBF20268%OFF",
-        "condition": "",
-        "discount": "1グループ8％引き宿泊代金総額30,000円以上"
-      }
-    ],
-    "target": "WOW+公式サイトで取り扱いのグランピング、コテージ・貸別荘、ペットと泊まれる施設 【対象外】WOW+公式サイトで取り扱い農泊、寺泊、離島泊の施設。 ※WOW+公式サイトからご予約の場合のみ。",
-    "notes": [
-      "・オンライン予約限定です。",
-      "・予約情報入力ページでクーポンを登録後、予約完了ページの表示を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "3e6805c2d304",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/3e6805c2d304.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "a65ab7c7a802",
-    "category": "国内航空券",
-    "title": "【BLACK FRIDAY】2・3月出発のLCC・FDA利用で1グループ3,000円引き",
-    "discount": "3,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月19日(木)11:00～2026年12月7日(月)10:00",
-    "travel_period": "2027年2月1日(月)～2027年3月31日(水)",
-    "coupon_codes": [
-      {
-        "code": "7HEL3XSY66SDUWPA",
-        "condition": "オンライン予約限定",
-        "discount": "1グループ3,000円引き"
-      }
-    ],
-    "target": "ジェットスター・ジャパン、Peach、SPRING JAPAN、フジドリームエアラインズ利用の往復国内航空券 【対象外】ジェットスター・ジャパン、Peach、SPRING JAPAN、フジドリームエアラインズ以外の国内往復航空券、片道航空券 ※HIS国内航空券予約サイトからご予約の場合のみ。",
-    "notes": [
-      "・オンライン予約限定です。",
-      "・予約情報入力ページでクーポンを登録後、予約完了ページの表示を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "a65ab7c7a802",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/a65ab7c7a802.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 11,
-    "is_nationwide": true,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "21cee2ee2f14",
-    "category": "高速バス・夜行バス",
-    "title": "【BLACK FRIDAY】年末年始出発1名様につき500円引き",
-    "discount": "500円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月19日(木)11:00～2026年12月7日(月)10:00",
-    "travel_period": "2026年12月26日(土)～2027年1月3日(日)",
-    "coupon_codes": [
-      {
-        "code": "2FNA25ZM3E65UUDD",
-        "condition": "オンライン予約限定",
-        "discount": "500円引き1名様あたりのバス代金6,000円以上"
-      }
-    ],
-    "target": "高速バス・夜行バスチケット ※HIS国内高速バス・夜行バス予約サイトからご予約の場合のみ。",
-    "notes": [
-      "・オンライン予約限定です。",
-      "・予約情報入力ページでクーポンを登録後、予約完了ページの表示を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "21cee2ee2f14",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "全国共通",
-    "official_areas": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/21cee2ee2f14.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "kanto",
-        "region_label": "首都圏版",
-        "official_area": "首都圏版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokkaido",
-        "region_label": "北海道版",
-        "official_area": "北海道版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chubu",
-        "region_label": "中部版",
-        "official_area": "中部版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "hokuriku",
-        "region_label": "北陸版",
-        "official_area": "北陸版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kansai",
-        "region_label": "関西版",
-        "official_area": "関西版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "chugoku",
-        "region_label": "中国版",
-        "official_area": "中国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "kyushu",
-        "region_label": "九州版",
-        "official_area": "九州版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "okinawa",
-        "region_label": "沖縄版",
-        "official_area": "沖縄版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 11,
@@ -3206,7 +1298,7 @@
     "region_labels": [
       "首都圏版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/73b9e6727c2b.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3215,11 +1307,198 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
     "is_nationwide": false,
+    "source_url": "https://www.his-j.com/campaign/shisaku/",
+    "source_type": "official_visible_dom",
+    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
+    "confidence": "公式画面表示確認済み"
+  },
+  {
+    "id": "ee6c43ff5adf",
+    "category": "国内航空券＋ホテル",
+    "title": "早めの予約がお得！1グループ最大10,000円引き",
+    "discount": "最大10,000円引き",
+    "stock_status": "配布中",
+    "booking_period": "2026年12月7日(月)10:00～2026年12月17日(木)9:00",
+    "travel_period": "2027年2月5日(金)～2027年9月30日(木)",
+    "coupon_codes": [
+      {
+        "code": "5SJVDAEST7YTP488",
+        "condition": "出発180日以上前",
+        "discount": "1グループ10,000引き※旅行代金総額10万円以上"
+      },
+      {
+        "code": "3EUTD4YDM8K2PKSD",
+        "condition": "出発150～179日前",
+        "discount": "1グループ7,000引き※旅行代金総額10万円以上"
+      },
+      {
+        "code": "6H9CWUSBMLDRTL22",
+        "condition": "出発120～149日前",
+        "discount": "1グループ5,000引き※旅行代金総額10万円以上"
+      },
+      {
+        "code": "HNU7LZ9GS6EUWVV3",
+        "condition": "出発90～119日前",
+        "discount": "1グループ3,000引き※旅行代金総額7万円以上"
+      },
+      {
+        "code": "VE5WHG8GXNPRSA99",
+        "condition": "出発60～89日前",
+        "discount": "1グループ2,000引き※旅行代金総額7万円以上"
+      }
+    ],
+    "target": "HISが企画・実施する国内航空券＋ホテル（ダイナミックパッケージ） 【対象外】国内ツアー、国内添乗員同行ツアー、鉄道ツアー、バスツアー、クルーズツアー、鉄道＋ホテル、国内ホテル、国内航空券、鉄道チケット、高速バス、スタディツアーデスク・エコツアーデスク・ユニバーサルツーリズムデスク・スポーツ観戦・体験ツアーの商品、旅行企画・実施がHIS以外のツアー。",
+    "notes": [
+      "・HIS全国すべての店舗で受付可能です。（クオリタ、HIS沖縄、提携販売営業所は対象外です。）",
+      "・1名様用の割引クーポンは1人参加のご旅行でのみ使用できます。あらかじめご了承ください。",
+      "・お支払い画面に進み、クーポン利用画面での登録完了を持って権利確定となります。クーポンコード取得で権利確定ではありません。ご注意ください。",
+      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
+      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
+      "・他クーポンとの併用はできません。が可能です。",
+      "・HIS株主優待券との併用はできません。",
+      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
+      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
+      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
+      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
+      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
+      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
+      "・クーポンがなくなり次第、予告なく終了いたします。"
+    ],
+    "regional_base_id": "ee6c43ff5adf",
+    "official_visibility": "visible",
+    "official_tab": "国内旅行",
+    "official_tabs": [
+      "国内旅行"
+    ],
+    "official_area": "全国共通",
+    "official_areas": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ],
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ],
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
+    "screenshot_url": "evidence/his/ee6c43ff5adf.png",
+    "screenshot_capture_method": "deduplicated_element_screenshot",
+    "regional_observations": [
+      {
+        "region_code": "kanto",
+        "region_label": "首都圏版",
+        "official_area": "首都圏版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "hokkaido",
+        "region_label": "北海道版",
+        "official_area": "北海道版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "tohoku",
+        "region_label": "東北版",
+        "official_area": "東北版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "koshinetsu",
+        "region_label": "甲信越（新潟）版",
+        "official_area": "甲信越（新潟）版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "chubu",
+        "region_label": "中部版",
+        "official_area": "中部版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "hokuriku",
+        "region_label": "北陸版",
+        "official_area": "北陸版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "kansai",
+        "region_label": "関西版",
+        "official_area": "関西版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "chugoku",
+        "region_label": "中国版",
+        "official_area": "中国版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "shikoku",
+        "region_label": "四国版",
+        "official_area": "四国版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "kyushu",
+        "region_label": "九州版",
+        "official_area": "九州版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "okinawa",
+        "region_label": "沖縄版",
+        "official_area": "沖縄版",
+        "official_tab": "国内旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      }
+    ],
+    "official_region_count": 11,
+    "is_nationwide": true,
     "source_url": "https://www.his-j.com/campaign/shisaku/",
     "source_type": "official_visible_dom",
     "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
@@ -3276,7 +1555,7 @@
     "region_labels": [
       "首都圏版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/2291e0cd6211.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3285,7 +1564,7 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -3381,7 +1660,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/6a0f41c74707.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3390,77 +1669,77 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokkaido",
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chubu",
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kansai",
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 11,
@@ -3528,7 +1807,7 @@
     "region_labels": [
       "首都圏版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3537,7 +1816,7 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -3605,7 +1884,7 @@
     "region_labels": [
       "首都圏版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3614,7 +1893,7 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -3672,7 +1951,7 @@
     "region_labels": [
       "首都圏版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3681,7 +1960,7 @@
         "region_label": "首都圏版",
         "official_area": "首都圏版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -3760,7 +2039,7 @@
       "九州版",
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/2291e0cd6211-1c6fe3.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3769,49 +2048,49 @@
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "tohoku",
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "chugoku",
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "kyushu",
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "okinawa",
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 7,
@@ -3879,7 +2158,7 @@
     "region_labels": [
       "北海道版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-d3bd5e.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3888,7 +2167,7 @@
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -3956,7 +2235,7 @@
     "region_labels": [
       "北海道版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-d34306.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -3965,7 +2244,7 @@
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -4023,7 +2302,7 @@
     "region_labels": [
       "北海道版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-f4629c.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4032,10 +2311,89 @@
         "region_label": "北海道版",
         "official_area": "北海道版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
+    "is_nationwide": false,
+    "source_url": "https://www.his-j.com/campaign/shisaku/",
+    "source_type": "official_visible_dom",
+    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
+    "confidence": "公式画面表示確認済み"
+  },
+  {
+    "id": "56115f418d27-ad1a4d",
+    "category": "東北・新潟発 海外ツアー",
+    "title": "【オンライン予約限定】東北・新潟発 海外ツアーをご予約で1グループあたり1,000円引き",
+    "discount": "1,000円引き",
+    "stock_status": "配布中",
+    "booking_period": "",
+    "travel_period": "2027年1月1日(金)～6月30日(水)出発",
+    "coupon_codes": [
+      {
+        "code": "TH76KRUUGWMELNTG",
+        "condition": "",
+        "discount": "1グループ1,000円引き"
+      }
+    ],
+    "target": "東北・新潟発 海外ツアー ※東北・新潟以外発の海外ツアー、海外航空券+ホテル、海外航空券、海外ホテル、旅行企画・実施がHIS以外のツアーは対象外です。",
+    "notes": [
+      "・オンライン予約限定です。",
+      "・1回のご予約で1グループにつき1クーポンのみご利用いただけます。",
+      "・予約完了後のご利用はできません。予めご注意ください。",
+      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
+      "・クーポンの重複利用はできません。",
+      "・クーポンがなくなり次第、予告なく終了いたします。"
+    ],
+    "regional_base_id": "56115f418d27",
+    "official_visibility": "visible",
+    "official_tab": "海外旅行",
+    "official_tabs": [
+      "海外旅行"
+    ],
+    "official_area": "東北版、甲信越（新潟）版、四国版",
+    "official_areas": [
+      "東北版",
+      "甲信越（新潟）版",
+      "四国版"
+    ],
+    "region_codes": [
+      "tohoku",
+      "koshinetsu",
+      "shikoku"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版",
+      "四国版"
+    ],
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
+    "screenshot_url": "evidence/his/56115f418d27-ad1a4d.png",
+    "screenshot_capture_method": "deduplicated_element_screenshot",
+    "regional_observations": [
+      {
+        "region_code": "tohoku",
+        "region_label": "東北版",
+        "official_area": "東北版",
+        "official_tab": "海外旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "koshinetsu",
+        "region_label": "甲信越（新潟）版",
+        "official_area": "甲信越（新潟）版",
+        "official_tab": "海外旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      },
+      {
+        "region_code": "shikoku",
+        "region_label": "四国版",
+        "official_area": "四国版",
+        "official_tab": "海外旅行",
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
+      }
+    ],
+    "official_region_count": 3,
     "is_nationwide": false,
     "source_url": "https://www.his-j.com/campaign/shisaku/",
     "source_type": "official_visible_dom",
@@ -4075,7 +2433,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/792cd90ac264-747c05.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4084,21 +2442,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4141,7 +2499,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/e850a0705b7d-fae589.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4150,21 +2508,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4206,7 +2564,7 @@
       "東北版",
       "甲信越（新潟）版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/d8281f860aaf-02dac3.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4215,14 +2573,14 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
@@ -4267,7 +2625,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/8022eb20d28d-7d8d27.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4276,21 +2634,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4336,7 +2694,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4f386cab4bfd-272b82.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4345,21 +2703,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4407,7 +2765,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7933f950cba9-feb979.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4416,21 +2774,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4483,7 +2841,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/ac62de71ba88-8c6bcb.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4492,21 +2850,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4559,7 +2917,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/e939af7847f6-241963.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4568,21 +2926,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4635,7 +2993,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/a2a3fe070331-e91ecd.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4644,21 +3002,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4701,7 +3059,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/788d82bac88e-fec582.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4710,21 +3068,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4767,7 +3125,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/a358f728ffe4-a385ac.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4776,21 +3134,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4836,7 +3194,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/c6edf54d0da8-799fbf.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4845,21 +3203,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4904,7 +3262,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/d46507631b15-e11c5a.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4913,21 +3271,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -4972,7 +3330,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/d11e5c07e668-9e2c36.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -4981,21 +3339,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -5040,7 +3398,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/b084e6c49879-5a3e64.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5049,21 +3407,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -5106,7 +3464,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/e4b04b727075-b9e5b9.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5115,21 +3473,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -5172,7 +3530,7 @@
       "甲信越（新潟）版",
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/59bb3df452a4-ab8814.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5181,21 +3539,21 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "shikoku",
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 3,
@@ -5266,7 +3624,7 @@
       "東北版",
       "甲信越（新潟）版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-aee4e7.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5275,14 +3633,14 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
@@ -5353,7 +3711,7 @@
       "東北版",
       "甲信越（新潟）版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-aeb2a4.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5362,14 +3720,14 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
@@ -5430,7 +3788,7 @@
       "東北版",
       "甲信越（新潟）版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-696765.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5439,123 +3797,17 @@
         "region_label": "東北版",
         "official_area": "東北版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "koshinetsu",
         "region_label": "甲信越（新潟）版",
         "official_area": "甲信越（新潟）版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
-    "is_nationwide": false,
-    "source_url": "https://www.his-j.com/campaign/shisaku/",
-    "source_type": "official_visible_dom",
-    "fetch_method": "playwright_visible_dom+regional_contexts+deduplicated_element_screenshot",
-    "confidence": "公式画面表示確認済み"
-  },
-  {
-    "id": "2dc7e09acbda-1114d6",
-    "category": "【東北・新潟発着】国内ツアー",
-    "title": "＼思い立ったら旅に出よう／東北・新潟発着国内ツアーが最大5,000円引き",
-    "discount": "最大5,000円引き",
-    "stock_status": "配布終了",
-    "booking_period": "2026年11月3日(火)00:00～12月7日(月)09:59",
-    "travel_period": "2027年1月12日(火)～3月31日(水)",
-    "coupon_codes": [
-      {
-        "code": "TNH3ZKXVYTK9CKF2",
-        "condition": "お1人様の旅行代金200,000円以上",
-        "discount": "1グループあたり5,000円引き"
-      },
-      {
-        "code": "FJNF9Y7JQZRQ33G3",
-        "condition": "お1人様の旅行代金100,000円以上",
-        "discount": "1グループあたり3,000円引き"
-      },
-      {
-        "code": "YSDHW5E8SJZRXLN9",
-        "condition": "お1人様の旅行代金100,000円未満",
-        "discount": "1グループあたり1,000円引き"
-      }
-    ],
-    "target": "HISが企画・実施する飛行機利用の東北・新潟発国内ツアー 【対象外】東北・新潟以外発国内ツアー、国内添乗員同行ツアー、国内航空券+ホテル（ダイナミックパッケージ）、鉄道ツアー、バスツアー、鉄道＋ホテル、国内ホテル、国内航空券、鉄道チケット、高速バス、オプショナル・送迎、レンタカー、スタディツアーデスク、エコツアーデスク、ユニバーサルツーリズムデスクの商品、旅行企画・実施がHIS以外のツアーは対象外",
-    "notes": [
-      "・HIS東北・新潟のすべての店舗で受付可能です。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。",
-      "・当クーポンは1回のご予約で1クーポンのみご利用いただけます。割引の重複利用はできません。",
-      "・HISが企画実施する国内ツアー商品、国内航空券＋ホテル商品、国内ホテル商品のクーポンとの併用が可能です。",
-      "・他クーポンとの併用はできません。が可能です。",
-      "・HIS株主優待券との併用はできません。",
-      "・ベネフィット（福利厚生割引・補助券）との併用はできません。",
-      "・各省庁や自治体が発出する観光需要喚起策との併用はできません。",
-      "・クーポン適用期間内にご予約・ご入金が必要です。ご予約完了画面やマイページ等で確認できる入金期限とは異なる場合がありますのでご注意ください。",
-      "・お支払いご予約完了後はクーポンコードを入力することができず、割り引きを適用することができません。必ずお支払いご予約完了前にご入力をお願いします。",
-      "・割引クーポンを利用したご予約がキャンセルになった場合、取消料は割引クーポン利用前の旅行代金を基に算出いたします。また、割引クーポンを取消料に充当することはできません。",
-      "・旅行代金には各種諸税、取扱料金、手数料、保険代金は含まれません。",
-      "・クーポンがなくなり次第、予告なく終了いたします。"
-    ],
-    "regional_base_id": "2dc7e09acbda",
-    "official_visibility": "visible",
-    "official_tab": "国内旅行",
-    "official_tabs": [
-      "国内旅行"
-    ],
-    "official_area": "東北版、甲信越（新潟）版、四国版",
-    "official_areas": [
-      "東北版",
-      "甲信越（新潟）版",
-      "四国版"
-    ],
-    "region_codes": [
-      "tohoku",
-      "koshinetsu",
-      "shikoku"
-    ],
-    "region_labels": [
-      "東北版",
-      "甲信越（新潟）版",
-      "四国版"
-    ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
-    "screenshot_url": "evidence/his/2dc7e09acbda-1114d6.png",
-    "screenshot_capture_method": "deduplicated_element_screenshot",
-    "regional_observations": [
-      {
-        "region_code": "tohoku",
-        "region_label": "東北版",
-        "official_area": "東北版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "koshinetsu",
-        "region_label": "甲信越（新潟）版",
-        "official_area": "甲信越（新潟）版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      },
-      {
-        "region_code": "shikoku",
-        "region_label": "四国版",
-        "official_area": "四国版",
-        "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
-      }
-    ],
-    "official_region_count": 3,
     "is_nationwide": false,
     "source_url": "https://www.his-j.com/campaign/shisaku/",
     "source_type": "official_visible_dom",
@@ -5616,7 +3868,7 @@
       "中部版",
       "北陸版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/2291e0cd6211-c9a6aa.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5625,14 +3877,14 @@
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
@@ -5703,7 +3955,7 @@
       "中部版",
       "北陸版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-ef3629.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5712,14 +3964,14 @@
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
@@ -5790,7 +4042,7 @@
       "中部版",
       "北陸版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-0a59eb.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5799,14 +4051,14 @@
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
@@ -5867,7 +4119,7 @@
       "中部版",
       "北陸版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-37a0bc.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5876,14 +4128,14 @@
         "region_label": "中部版",
         "official_area": "中部版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       },
       {
         "region_code": "hokuriku",
         "region_label": "北陸版",
         "official_area": "北陸版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 2,
@@ -5944,7 +4196,7 @@
     "region_labels": [
       "関西版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/2291e0cd6211-039698.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -5953,7 +4205,7 @@
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6021,7 +4273,7 @@
     "region_labels": [
       "関西版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-621741.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6030,7 +4282,7 @@
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6098,7 +4350,7 @@
     "region_labels": [
       "関西版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-71a13e.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6107,7 +4359,7 @@
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6165,7 +4417,7 @@
     "region_labels": [
       "関西版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-37ec2b.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6174,7 +4426,7 @@
         "region_label": "関西版",
         "official_area": "関西版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6242,7 +4494,7 @@
     "region_labels": [
       "中国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-16ac21.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6251,7 +4503,7 @@
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6319,7 +4571,7 @@
     "region_labels": [
       "中国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-2efb8e.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6328,7 +4580,7 @@
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6386,7 +4638,7 @@
     "region_labels": [
       "中国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-db413d.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6395,7 +4647,7 @@
         "region_label": "中国版",
         "official_area": "中国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6434,7 +4686,7 @@
     "region_labels": [
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/d8281f860aaf-2723ae.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6443,7 +4695,7 @@
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "海外旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6511,7 +4763,7 @@
     "region_labels": [
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-1cbf81.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6520,7 +4772,7 @@
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6588,7 +4840,7 @@
     "region_labels": [
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-dac126.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6597,7 +4849,7 @@
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6655,7 +4907,7 @@
     "region_labels": [
       "四国版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-535f66.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6664,7 +4916,7 @@
         "region_label": "四国版",
         "official_area": "四国版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6732,7 +4984,7 @@
     "region_labels": [
       "九州版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-f588f4.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6741,7 +4993,7 @@
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6809,7 +5061,7 @@
     "region_labels": [
       "九州版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-54f07c.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6818,7 +5070,7 @@
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6876,7 +5128,7 @@
     "region_labels": [
       "九州版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-242ca4.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6885,7 +5137,7 @@
         "region_label": "九州版",
         "official_area": "九州版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -6953,7 +5205,7 @@
     "region_labels": [
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/dca1b1ed227f-9f67af.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -6962,7 +5214,7 @@
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -7030,7 +5282,7 @@
     "region_labels": [
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/4a65989ea216-ca80c7.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -7039,7 +5291,7 @@
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,
@@ -7097,7 +5349,7 @@
     "region_labels": [
       "沖縄版"
     ],
-    "official_checked_at": "2026-12-07T07:00:34+09:00",
+    "official_checked_at": "2026-12-07T13:56:55+09:00",
     "screenshot_url": "evidence/his/7f79a514aaa9-6953be.png",
     "screenshot_capture_method": "deduplicated_element_screenshot",
     "regional_observations": [
@@ -7106,7 +5358,7 @@
         "region_label": "沖縄版",
         "official_area": "沖縄版",
         "official_tab": "国内旅行",
-        "official_checked_at": "2026-12-07T07:00:34+09:00"
+        "official_checked_at": "2026-12-07T13:56:55+09:00"
       }
     ],
     "official_region_count": 1,

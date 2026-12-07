@@ -1,81 +1,5 @@
 [
   {
-    "date": "2026-09-07",
-    "type": "❌ 消失",
-    "id": "b7f801ca9936",
-    "category": "国内航空券＋ホテル",
-    "title": "JAL利用がお得！1グループ5,000円引き",
-    "discount": "5,000円引き",
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ]
-  },
-  {
-    "date": "2026-09-07",
-    "type": "❌ 消失",
-    "id": "07c5f73161f8-6cbe2b",
-    "category": "佐賀空港利用 海外旅行",
-    "title": "九州佐賀国際空港利用 国際線グループ旅行支援1名様につき最大4,000円助成",
-    "discount": "",
-    "region_codes": [
-      "kyushu"
-    ],
-    "region_labels": [
-      "九州版"
-    ]
-  },
-  {
-    "date": "2026-09-07",
-    "type": "❌ 消失",
-    "id": "6e6beee59060-cf7532",
-    "category": "九州発 AirZ(海外航空券+ホテル)",
-    "title": "オンライン予約限定！旅トクAirZキャンペーン1グループ5,000円引き",
-    "discount": "5,000円引き",
-    "region_codes": [
-      "kyushu"
-    ],
-    "region_labels": [
-      "九州版"
-    ]
-  },
-  {
-    "date": "2026-09-07",
-    "type": "❌ 消失",
-    "id": "d266989e495d-bee0d4",
-    "category": "佐賀空港利用 海外旅行",
-    "title": "若者（29歳以下）限定！九州佐賀国際空港利用 国際線グループ旅行支援1名様につき最大13,000円助成",
-    "discount": "",
-    "region_codes": [
-      "kyushu"
-    ],
-    "region_labels": [
-      "九州版"
-    ]
-  },
-  {
     "date": "2026-09-08",
     "type": "🆕 新規",
     "id": "07c5f73161f8-6cbe2b",
@@ -9014,6 +8938,464 @@
     "category": "北海道行き航空券＋ホテル",
     "title": "【北海道キャンペーン】1グループ3,000円引き",
     "discount": "3,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "🆕 新規",
+    "id": "56115f418d27-ad1a4d",
+    "category": "東北・新潟発 海外ツアー",
+    "title": "【オンライン予約限定】東北・新潟発 海外ツアーをご予約で1グループあたり1,000円引き",
+    "discount": "1,000円引き",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu",
+      "shikoku"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版",
+      "四国版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "🆕 新規",
+    "id": "ee6c43ff5adf",
+    "category": "国内航空券＋ホテル",
+    "title": "早めの予約がお得！1グループ最大10,000円引き",
+    "discount": "最大10,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "02e425af2b92",
+    "category": "国内航空券＋ホテル",
+    "title": "【BLACK FRIDAY】1グループ最大10％引き",
+    "discount": "最大10%引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "0e1612a99e83",
+    "category": "国内ツアー",
+    "title": "【BLACK FRIDAY】早めの予約がお得！4月以降出発1グループ5,000円引き",
+    "discount": "5,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "20409b3c3251",
+    "category": "国内ホテル",
+    "title": "【BLACK FRIDAY】1グループ8％引き",
+    "discount": "8%引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "21cee2ee2f14",
+    "category": "高速バス・夜行バス",
+    "title": "【BLACK FRIDAY】年末年始出発1名様につき500円引き",
+    "discount": "500円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "2bb8664cba50",
+    "category": "国内添乗員同行ツアー",
+    "title": "【BLACK FRIDAY】早めの予約がお得！1グループ最大10,000円引き",
+    "discount": "最大10,000円引き",
+    "region_codes": [
+      "kanto"
+    ],
+    "region_labels": [
+      "首都圏版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "2dc7e09acbda-1114d6",
+    "category": "【東北・新潟発着】国内ツアー",
+    "title": "＼思い立ったら旅に出よう／東北・新潟発着国内ツアーが最大5,000円引き",
+    "discount": "最大5,000円引き",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu",
+      "shikoku"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版",
+      "四国版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "3e6805c2d304",
+    "category": "グランピング・コテージ・貸し別荘宿泊",
+    "title": "【BLACK FRIDAY】1グループ8％引き",
+    "discount": "8%引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "51613be99557",
+    "category": "海外航空券・AirZ（海外航空券＋ホテル）",
+    "title": "【BLACK FRIDAY】オンライン予約限定！1グループ2,000円引き",
+    "discount": "2,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "9c1e71353fa1",
+    "category": "国内航空券＋ホテル",
+    "title": "【BLACK FRIDAY】間際の出発もお得！1グループ3,000円引き",
+    "discount": "3,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "a65ab7c7a802",
+    "category": "国内航空券",
+    "title": "【BLACK FRIDAY】2・3月出発のLCC・FDA利用で1グループ3,000円引き",
+    "discount": "3,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "d11d2ec8eb32",
+    "category": "国内航空券＋ホテル",
+    "title": "【BLACK FRIDAY】オリックスレンタカー同時予約で1グループ2,000円引き",
+    "discount": "2,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "d31268ef4651",
+    "category": "海外お土産",
+    "title": "【BLACK FRIDAY】500円引きクーポン",
+    "discount": "500円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "❌ 消失",
+    "id": "fc57a093922d",
+    "category": "国内航空券＋ホテル",
+    "title": "【BLACK FRIDAY】JAL利用がお得！1グループ10,000円引き",
+    "discount": "10,000円引き",
     "region_codes": [
       "kanto",
       "hokkaido",
