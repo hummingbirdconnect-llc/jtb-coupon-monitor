@@ -8,6 +8,8 @@ import unicodedata
 from collections import defaultdict
 from urllib.parse import urlsplit
 
+from deal_regions import AREA_CATALOG, extract_regions
+
 KINDS = {"coupon": "クーポン", "sale": "セール", "campaign": "キャンペーン",
          "points": "ポイント", "member_benefit": "会員特典", "other": "その他"}
 
@@ -37,7 +39,7 @@ def group_key(pid, title, url):
 
 def blank(pid, title, url):
     return dict(provider=pid, title=title, url=url, kind="その他", date="", stock="要確認",
-                discount="", period="", sources=[], x=[], articles=[])
+                discount="", period="", region="", areas=[], region_terms=[], sources=[], x=[], articles=[])
 
 
 def unique_add(items, value):
@@ -85,6 +87,16 @@ def build_catalog(root, providers):
                            or p.get("legacy_used") or p.get("latest_file", "").startswith("dry_run"))
             item["sources"] = ["参考資料" if provisional else "監視データ"]
             item["scope"] = " ／ ".join(dict.fromkeys(filter(None, [r.get("カテゴリ"), r.get("表示地域")])))
+            reg = extract_regions(
+                booking_regions=r.get("予約対象地域", ""),
+                title=title,
+                category=r.get("カテゴリ", ""),
+                conditions=r.get("条件", ""),
+                display_area=r.get("表示地域", ""),
+            )
+            item["region"] = reg["region"]
+            item["areas"] = reg["areas"]
+            item["region_terms"] = reg["region_terms"]
             if r["データ元"] == "official_codex_audit":
                 item["sources"].append("AI収集")
             insert(key, item)
@@ -175,9 +187,21 @@ def build_catalog(root, providers):
                                             basis=match["basis"]))
 
     for row in deals.values():
+        if not row.get("areas") and not row.get("region_terms"):
+            reg = extract_regions(
+                title=row.get("title", ""),
+                evidence=row.get("ai_evidence", ""),
+            )
+            row["region"] = row.get("region") or reg["region"]
+            row["areas"] = reg["areas"]
+            row["region_terms"] = reg["region_terms"]
         # One latest receipt per site and stage. A copy of a draft never proves publication.
         latest = {}
         for hit in sorted(row["x"], key=lambda h: h["date"]):
             latest[hit["site"], hit["stage"]] = hit
         row["x"] = list(latest.values())
-    return {"rows": list(deals.values()), "checks": [{k: c[k] for k in ("provider", "site", "url", "date", "status")} for c in checks]}
+    return {
+        "rows": list(deals.values()),
+        "checks": [{k: c[k] for k in ("provider", "site", "url", "date", "status")} for c in checks],
+        "area_catalog": AREA_CATALOG,
+    }

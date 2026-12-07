@@ -15,11 +15,28 @@ function renderDealCatalog(container) {
   const select = (key,label,all,items) => `<label class="${['kind','source','stock'].includes(key) ? 'deal-extra' : ''}">${label}<select aria-label="${esc(label)}" data-field="${key}">${options([['',all], ...items])}</select></label>`;
   const distinct = values => [...new Set(values)].sort().map(v => [v,v]);
   const rows = [...catalog.rows].sort((a,b) => (b.date || '').localeCompare(a.date || '') || a.provider.localeCompare(b.provider) || a.title.localeCompare(b.title,'ja'));
+  const areaCounts = new Map();
+  rows.forEach(r => (r.areas || []).forEach(a => areaCounts.set(a, (areaCounts.get(a) || 0) + 1)));
+  const areaCatalog = catalog.area_catalog || [...areaCounts.keys()].map(name => ({group: 'エリア', name}));
+  const areaGroups = new Map();
+  areaCatalog.forEach(item => {
+    if (!areaGroups.has(item.group)) areaGroups.set(item.group, []);
+    areaGroups.get(item.group).push(item.name);
+  });
+  const areaSelectHtml = `<label>エリア・地域<select aria-label="エリア・地域" data-field="area"><option value="">すべてのエリア</option>${
+    [...areaGroups.entries()].map(([group, names]) =>
+      `<optgroup label="${esc(group)}">${names.map(name => {
+        const count = areaCounts.get(name) || 0;
+        return `<option value="${esc(name)}">${esc(name)}（${count}）</option>`;
+      }).join('')}</optgroup>`
+    ).join('')
+  }</select></label>`;
   container.innerHTML = `<section class="deal-board">
     <div class="deal-heading"><h2>お得情報と掲載状況</h2><a href="#changes">新着・終了の速報を見る</a></div>
     <div class="deal-metrics"></div>
     <div class="deal-filters">
-    <label>案件を検索<input type="search" data-field="query" placeholder="特典名・割引額・会社名"></label>
+    <label>案件を検索<input type="search" data-field="query" placeholder="地域名・特典名・割引額・会社名"></label>
+    ${areaSelectHtml}
     ${select('company','旅行会社','すべての会社',[...companies])}
     ${select('kind','特典の種類','すべての種類',distinct(rows.map(r=>r.kind)))}
     ${select('source','情報源','すべての情報源',distinct(rows.flatMap(r=>r.sources)))}
@@ -50,6 +67,7 @@ function renderDealCatalog(container) {
     return `<p class="deal-meta">案件ID　<code>${esc(r.key)}</code></p><p><b>出典</b>　${link(r.url, r.url?'特典の掲載元':'URL未登録')}　${esc(r.sources.join('・'))}</p>
       ${r.ai_date?`<p><b>AIの発見</b>　${esc(r.ai_date)}　${link(r.ai_url,'発見元')}　${esc(r.ai_evidence)}</p>`:''}
       ${r.period?`<p><b>対象期間</b>　${esc(r.period)}</p>`:''}
+      ${(r.region || (r.areas && r.areas.length))?`<p><b>対象地域・エリア</b>　${esc([r.region, (r.areas || []).filter(a => !(r.region || '').includes(a)).join('・')].filter(Boolean).join(' ／ '))}</p>`:''}
       <p><b>X投稿</b>　${x.join(' ／ ') || 'この案件に結び付く投稿・下書きの記録はありません。'}</p>
       <p><b>公開記事</b>　${articles.join(' ／ ') || (links.length?'一致を確認できた記事はありません。':'照合対象の記事が登録されていません。')}</p>
       ${links.length?`<p class="deal-meta">照合対象　${links.join(' ／ ')}</p>`:''}`;
@@ -58,7 +76,7 @@ function renderDealCatalog(container) {
     const xs=xState(r), as=articleState(r);
     return `<details class="deal-row" data-index="${i}"><summary>
       <span class="deal-who">${esc(companies.get(r.provider))}<small class="deal-sub">${esc(r.kind)}</small></span>
-      <span class="deal-name"><span class="deal-title">${esc(r.title)}</span><small class="deal-sub">${esc([r.discount,r.scope,r.stock && '取得時：'+r.stock,r.sources.join('・'),r.date].filter(Boolean).join('　·　'))}</small></span>
+      <span class="deal-name"><span class="deal-title">${esc(r.title)}</span><small class="deal-sub">${esc([r.discount,r.region && r.region!==r.scope ? r.region : '',r.scope,r.stock && '取得時：'+r.stock,r.sources.join('・'),r.date].filter(Boolean).join('　·　'))}</small></span>
       <span class="deal-channel">X　${pill(xs,xLabels[xs],'posted')}</span>
       <span class="deal-channel">記事　${pill(as,artLabels[as],'found')}</span>
       </summary><div class="deal-details"></div></details>`;
@@ -67,11 +85,16 @@ function renderDealCatalog(container) {
   const size=25;
   function draw() {
     const f=Object.fromEntries(fields.map(el=>[el.dataset.field,el.value]));
-    const query=f.query.normalize('NFKC').trim().toLowerCase();
-    const filtered=rows.filter(r=>(!f.company || r.provider===f.company) && (!f.kind || r.kind===f.kind)
+    const tokens=f.query.normalize('NFKC').trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const filtered=rows.filter(r=>(!f.company || r.provider===f.company)
+      && (!f.area || (r.areas || []).includes(f.area))
+      && (!f.kind || r.kind===f.kind)
       && (!f.source || r.sources.includes(f.source)) && (!f.x || xState(r)===f.x)
       && (!f.article || articleState(r)===f.article) && (!f.stock || r.stock===f.stock)
-      && (!query || [r.title,r.discount,companies.get(r.provider)].join(' ').normalize('NFKC').toLowerCase().includes(query)));
+      && (!tokens.length || (() => {
+        const hay = [r.title, r.discount, r.region, r.scope, (r.areas || []).join(' '), (r.region_terms || []).join(' '), companies.get(r.provider)].join(' ').normalize('NFKC').toLowerCase();
+        return tokens.every(t => hay.includes(t));
+      })()));
     const metrics=[['収集した案件',filtered.length],['AI収集を含む',filtered.filter(r=>r.sources.includes('AI収集')).length],
       ['X投稿済み',filtered.filter(r=>xState(r)==='posted').length],['記事掲載を確認',filtered.filter(r=>articleState(r)==='found').length]];
     $('.deal-metrics').innerHTML=metrics.map(([l,n])=>`<div class="deal-metric"><span>${l}</span><strong>${n.toLocaleString()}</strong></div>`).join('');

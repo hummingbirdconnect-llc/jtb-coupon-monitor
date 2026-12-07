@@ -15,6 +15,7 @@ from pathlib import Path
 from typing import Any
 
 from deal_catalog import build_catalog
+from deal_regions import AREA_CATALOG, extract_regions
 from article_watch import load_article_watch
 from his_regions import coupon_region_codes
 from affiliate_links import (
@@ -1242,7 +1243,7 @@ def build_provider_payload(
     }
 
 
-FLASH_EVENT_FIELDS = ["詳細URL", "割引額", "予約期間", "出発/宿泊期間", "配布状況", "残り枚数", "種別", "カテゴリ"]
+FLASH_EVENT_FIELDS = ["詳細URL", "割引額", "予約期間", "出発/宿泊期間", "配布状況", "残り枚数", "種別", "カテゴリ", "予約対象地域", "表示地域"]
 CAMPAIGN_HINT_KINDS = {"セール", "キャンペーン", "ポイント", "会員特典"}
 CAMPAIGN_STALE_DAYS = 14
 
@@ -1392,6 +1393,16 @@ def build_flash_data(
                 event[field] = source.get(field, "")
             if not event["カテゴリ"]:
                 event["カテゴリ"] = log.get("カテゴリ", "")
+            reg = extract_regions(
+                booking_regions=event.get("予約対象地域", ""),
+                title=event["title"],
+                category=event["カテゴリ"],
+                conditions=source.get("条件", ""),
+                display_area=event.get("表示地域", ""),
+            )
+            event["region"] = reg["region"]
+            event["areas"] = reg["areas"]
+            event["region_terms"] = reg["region_terms"]
             events.append(event)
 
     today = datetime.now(JST).date()
@@ -1435,27 +1446,35 @@ def build_flash_data(
         as_of = parse_date_value(item["as_of"])
         item["stale"] = bool(as_of and (today - as_of).days > CAMPAIGN_STALE_DAYS)
 
-    hint_news = [
-        {
-            "provider_id": provider["id"],
-            "provider": provider["label"],
-            "kind": hint.get("種別", ""),
-            "title": hint.get("題名", ""),
-            "discount": hint.get("割引・コード", ""),
-            "period": hint.get("期間", ""),
-            "url": hint.get("公式URL", "") or hint.get("見つけた場所", ""),
-            "date": hint.get("観測日", ""),
-        }
-        for provider in providers
-        for hint in provider.get("hint_rows", [])
-        if hint.get("状態") == HINT_STATUS_LABELS["new"]
-    ]
+    hint_news = []
+    for provider in providers:
+        for hint in provider.get("hint_rows", []):
+            if hint.get("状態") != HINT_STATUS_LABELS["new"]:
+                continue
+            reg = extract_regions(
+                title=hint.get("題名", ""),
+                evidence=hint.get("根拠", ""),
+            )
+            hint_news.append({
+                "provider_id": provider["id"],
+                "provider": provider["label"],
+                "kind": hint.get("種別", ""),
+                "title": hint.get("題名", ""),
+                "discount": hint.get("割引・コード", ""),
+                "period": hint.get("期間", ""),
+                "url": hint.get("公式URL", "") or hint.get("見つけた場所", ""),
+                "date": hint.get("観測日", ""),
+                "region": reg["region"],
+                "areas": reg["areas"],
+                "region_terms": reg["region_terms"],
+            })
 
     return {
         "freshness": [freshness_chip(provider, latest_date) for provider in providers if not provider.get("on_demand")],
         "events": events,
         "campaigns": campaigns,
         "hint_news": hint_news,
+        "area_catalog": AREA_CATALOG,
     }
 
 
@@ -1619,6 +1638,11 @@ body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; 
 .fresh-chip.fresh::before {{ background: #1f9d5c; }}
 .fresh-chip.stale {{ border-color: #f0d98b; background: #fffaeb; color: #7a5200; }}
 .fresh-chip.stale::before {{ background: #d99a00; }}
+.flash-filters {{ display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: flex-end; background: #fff; border: 1px solid #dfe4ea; border-radius: 10px; padding: 10px 14px; margin-bottom: 14px; }}
+.flash-filters label {{ display: grid; gap: 4px; font-size: 0.8rem; color: #405166; }}
+.flash-filters input, .flash-filters select {{ background: #fff; border: 1px solid #acbdc7; border-radius: 6px; font: inherit; font-size: 0.86rem; color: #213853; padding: 7px 9px; }}
+.flash-filters input {{ min-width: 19em; }}
+.flash-filter-note {{ font-size: 0.8rem; color: #0f5caa; font-weight: 600; margin-left: auto; }}
 .flash-counts {{ display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }}
 .flash-count {{ flex: 1 1 150px; background: #fff; border: 1px solid #dfe4ea; border-radius: 10px; padding: 10px 14px; }}
 .flash-count .num {{ font-size: 1.6rem; font-weight: 800; line-height: 1.1; }}
@@ -1669,6 +1693,9 @@ body {{ font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; 
   .day-tabs {{ flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; }}
   .day-tab {{ flex: none; }}
   .flash-grid {{ grid-template-columns: 1fr; }}
+  .flash-filters label {{ flex: 1 1 100%; min-width: 0; }}
+  .flash-filters input, .flash-filters select {{ width: 100%; min-width: 0; }}
+  .flash-filter-note {{ margin-left: 0; width: 100%; }}
   .move-row {{ grid-template-columns: 1fr; gap: 2px; }}
   .camp-grid {{ grid-template-columns: 1fr; }}
 }}
@@ -2431,8 +2458,10 @@ function flashBadges(event) {{
 }}
 
 function flashCard(event) {{
+  const regionLabel = event['予約対象地域'] || event.region || '';
   const meta = [
     event.discount || event['割引額'],
+    regionLabel && regionLabel !== event['カテゴリ'] ? regionLabel : '',
     event['予約期間'] ? '予約 ' + event['予約期間'] : '',
     event['カテゴリ'],
   ].filter(Boolean).map(escapeHtml).join(' ・ ');
@@ -2471,24 +2500,73 @@ function moveRow(event) {{
 }}
 
 function renderFlash(container) {{
-  const flash = DATA.flash || {{ events: [], freshness: [], hint_news: [] }};
+  const flash = DATA.flash || {{ events: [], freshness: [], hint_news: [], area_catalog: [] }};
   const days = DATA.recent_change_dates || [];
   let current = days[0] ? days[0].label : '';
+  let queryText = '';
+  let selectedArea = '';
+  const areaCounts = new Map();
+  (flash.events || []).forEach(ev => (ev.areas || []).forEach(a => areaCounts.set(a, (areaCounts.get(a) || 0) + 1)));
+  (flash.hint_news || []).forEach(h => (h.areas || []).forEach(a => areaCounts.set(a, (areaCounts.get(a) || 0) + 1)));
+  const areaCatalog = flash.area_catalog && flash.area_catalog.length
+    ? flash.area_catalog
+    : [...areaCounts.keys()].map(name => ({{ group: 'エリア', name }}));
+  const areaGroups = new Map();
+  areaCatalog.forEach(item => {{
+    if (!areaGroups.has(item.group)) areaGroups.set(item.group, []);
+    areaGroups.get(item.group).push(item.name);
+  }});
+  const areaOptionsHtml = [...areaGroups.entries()].map(([group, names]) =>
+    `<optgroup label="${{escapeHtml(group)}}">${{names.map(name => `<option value="${{escapeHtml(name)}}">${{escapeHtml(name)}}（${{areaCounts.get(name) || 0}}）</option>`).join('')}}</optgroup>`
+  ).join('');
   const chips = (flash.freshness || []).map(item => `<span class="fresh-chip ${{escapeHtml(item.state)}}"><b>${{escapeHtml(item.label)}}</b>${{escapeHtml(item.text)}}</span>`).join('');
   container.innerHTML = `
     <div class="section">
       <div class="flash-head"><h2>速報</h2><div class="day-tabs"></div></div>
       <div class="fresh-strip">${{chips}}</div>
+      <div class="flash-filters">
+        <label>地域名・キーワードで検索<input type="search" class="flash-search-input" placeholder="地域名・タイトル・会社名（例: 沖縄、北海道、熱海）"></label>
+        <label>エリア・地域<select class="flash-area-select" aria-label="エリア・地域"><option value="">すべてのエリア</option>${{areaOptionsHtml}}</select></label>
+        <button type="button" class="filter-btn flash-reset-btn">条件を戻す</button>
+        <span class="flash-filter-note" aria-live="polite"></span>
+      </div>
       <div class="flash-body"></div>
     </div>`;
   const dayTabs = container.querySelector('.day-tabs');
   const body = container.querySelector('.flash-body');
+  const searchInput = container.querySelector('.flash-search-input');
+  const areaSelect = container.querySelector('.flash-area-select');
+  const resetBtn = container.querySelector('.flash-reset-btn');
+  const filterNote = container.querySelector('.flash-filter-note');
+
+  function matchesFilter(item) {{
+    if (selectedArea && !(item.areas || []).includes(selectedArea)) return false;
+    const tokens = queryText.normalize('NFKC').trim().toLowerCase().split(/\\s+/).filter(Boolean);
+    if (!tokens.length) return true;
+    const hay = [
+      item.title,
+      item.provider,
+      item.discount,
+      item['割引額'],
+      item['カテゴリ'],
+      item['予約対象地域'],
+      item['表示地域'],
+      item.region,
+      (item.areas || []).join(' '),
+      (item.region_terms || []).join(' '),
+    ].join(' ').normalize('NFKC').toLowerCase();
+    return tokens.every(token => hay.includes(token));
+  }}
 
   function mainCount(label) {{
-    return flash.events.filter(event => event.day === label && ['new', 'gone'].includes(event.kind)).length;
+    return flash.events.filter(event => event.day === label && ['new', 'gone'].includes(event.kind) && matchesFilter(event)).length;
   }}
 
   function draw() {{
+    const isFiltering = Boolean(selectedArea || queryText.trim());
+    filterNote.textContent = isFiltering
+      ? `絞り込み中: ${{[selectedArea, queryText.trim()].filter(Boolean).join(' / ')}}`
+      : '';
     dayTabs.innerHTML = days.map(day => `
       <button type="button" class="day-tab${{day.label === current ? ' active' : ''}}" data-day="${{escapeHtml(day.label)}}">
         ${{escapeHtml(day.label)}}<span class="day-date">${{escapeHtml(shortDate(day.date))}}</span><span class="day-count">${{mainCount(day.label)}}</span>
@@ -2498,11 +2576,13 @@ function renderFlash(container) {{
       draw();
     }}));
     const day = days.find(item => item.label === current) || {{}};
-    const events = flash.events.filter(event => event.day === current);
+    const events = flash.events.filter(event => event.day === current && matchesFilter(event));
     const added = events.filter(event => event.kind === 'new');
     const removed = events.filter(event => event.kind === 'gone');
     const moves = events.filter(event => ['ended', 'reopened'].includes(event.kind));
-    const hints = (flash.hint_news || []).filter(hint => hint.date === day.date);
+    const hints = (flash.hint_news || []).filter(hint => hint.date === day.date && matchesFilter(hint));
+    const emptyNew = isFiltering ? '条件に合う新着クーポンはありません。' : 'この日に新しく出たクーポンはありません。';
+    const emptyGone = isFiltering ? '条件に合う終了クーポンはありません。' : 'この日に消えたクーポンはありません。';
     body.innerHTML = `
       <div class="flash-counts">
         <div class="flash-count new"><div class="num">${{added.length}}</div><div class="lbl">新しく出たクーポン</div></div>
@@ -2511,20 +2591,36 @@ function renderFlash(container) {{
         <div class="flash-count hint"><div class="num">${{hints.length}}</div><div class="lbl">Xなどで見つけた未確認の新着</div></div>
       </div>
       <div class="flash-grid">
-        ${{flashColumn(added, 'new', '新しく出たクーポン', 'この日に新しく出たクーポンはありません。')}}
-        ${{flashColumn(removed, 'gone', '消えたクーポン', 'この日に消えたクーポンはありません。')}}
+        ${{flashColumn(added, 'new', '新しく出たクーポン', emptyNew)}}
+        ${{flashColumn(removed, 'gone', '消えたクーポン', emptyGone)}}
       </div>
       <details class="flash-more">
         <summary>在庫の出入り（配布終了・再開） ${{moves.length}}件</summary>
         <div class="note">一覧には残ったまま、配布枚数が尽きて「終了」になった、または補充されて「再開」したものです。JTBは上限に達すると終了になり、予告なく追加配布されることがあります。JTB国内は公式の在庫データで残り枚数を確かめています。JTBは公式ページに載り続けている間の終了・再開を「新しく出た」「消えた」には数えず、この欄だけに出します。</div>
-        ${{moves.map(moveRow).join('') || '<div class="flash-empty">この日の在庫の出入りはありません。</div>'}}
+        ${{moves.map(moveRow).join('') || '<div class="flash-empty">該当する在庫の出入りはありません。</div>'}}
       </details>
       <details class="flash-more">
         <summary>Xなどで見つけた未確認の新着 ${{hints.length}}件</summary>
         <div class="note">Grokが見つけた候補で、公式ページでは確かめていません。記事に使う前に公式ページで確かめます。</div>
-        ${{hints.map(hint => `<div class="move-row"><span>${{escapeHtml(hint.provider)}}</span><span><span class="badge hint">${{escapeHtml(hint.kind || '候補')}}</span></span><span>${{titleLink(hint.title, hint.url)}}</span><span class="mv-meta">${{escapeHtml(hint.discount || '')}}</span></div>`).join('') || '<div class="flash-empty">この日の未確認の新着はありません。</div>'}}
+        ${{hints.map(hint => `<div class="move-row"><span>${{escapeHtml(hint.provider)}}</span><span><span class="badge hint">${{escapeHtml(hint.kind || '候補')}}</span></span><span>${{titleLink(hint.title, hint.url)}}</span><span class="mv-meta">${{escapeHtml(hint.discount || '')}}</span></div>`).join('') || '<div class="flash-empty">該当する未確認の新着はありません。</div>'}}
       </details>`;
   }}
+
+  searchInput.addEventListener('input', () => {{
+    queryText = searchInput.value;
+    draw();
+  }});
+  areaSelect.addEventListener('change', () => {{
+    selectedArea = areaSelect.value;
+    draw();
+  }});
+  resetBtn.addEventListener('click', () => {{
+    queryText = '';
+    selectedArea = '';
+    searchInput.value = '';
+    areaSelect.value = '';
+    draw();
+  }});
   draw();
 }}
 
