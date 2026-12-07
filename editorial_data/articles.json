@@ -3,7 +3,7 @@
   "site": "トリップブッキング",
   "provider": "agoda",
   "url": "https://tripbooking.jp/agoda-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [],
   "post_id": 1472
@@ -12,7 +12,7 @@
   "site": "トリップブッキング",
   "provider": "expedia",
   "url": "https://tripbooking.jp/expedia-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [],
   "post_id": 642
@@ -21,7 +21,7 @@
   "site": "トリップブッキング",
   "provider": "hotels",
   "url": "https://tripbooking.jp/hotels-com-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -55,7 +55,7 @@
   "site": "トリップブッキング",
   "provider": "tripcom",
   "url": "https://tripbooking.jp/tripcom-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [],
   "post_id": 241
@@ -64,7 +64,7 @@
   "site": "ウェルトリップ",
   "provider": "activityjapan",
   "url": "https://travel.hb-connect.co.jp/activityjapan-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -79,7 +79,7 @@
   "site": "ウェルトリップ",
   "provider": "asoview",
   "url": "https://travel.hb-connect.co.jp/asoview-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -144,15 +144,9 @@
   "site": "ウェルトリップ",
   "provider": "his",
   "url": "https://travel.hb-connect.co.jp/his-couponcode/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
-   {
-    "key": "his/51613be99557",
-    "title": "【BLACK FRIDAY】オンライン予約限定！1グループ2,000円引き",
-    "basis": "コード一致",
-    "code": "bf20upncrsullhys"
-   },
    {
     "key": "his/59479c04aee7",
     "title": "期間限定！歳末クーポン1グループ最大30,000円引き",
@@ -202,82 +196,16 @@
     "code": "gcp7ejgjptlfttps"
    },
    {
-    "key": "his/d31268ef4651",
-    "title": "【BLACK FRIDAY】500円引きクーポン",
+    "key": "his/ee6c43ff5adf",
+    "title": "早めの予約がお得！1グループ最大10,000円引き",
     "basis": "コード一致",
-    "code": "vk9x36lwt6udbv4qk62q"
-   },
-   {
-    "key": "his/0e1612a99e83",
-    "title": "【BLACK FRIDAY】早めの予約がお得！4月以降出発1グループ5,000円引き",
-    "basis": "コード一致",
-    "code": "cwrmubay9mfkejm8"
-   },
-   {
-    "key": "his/02e425af2b92",
-    "title": "【BLACK FRIDAY】1グループ最大10％引き",
-    "basis": "コード一致",
-    "code": "dc8qhzyqtug9z3dd"
-   },
-   {
-    "key": "his/fc57a093922d",
-    "title": "【BLACK FRIDAY】JAL利用がお得！1グループ10,000円引き",
-    "basis": "コード一致",
-    "code": "m9fbgb7w7c2a4fcc"
-   },
-   {
-    "key": "his/9c1e71353fa1",
-    "title": "【BLACK FRIDAY】間際の出発もお得！1グループ3,000円引き",
-    "basis": "コード一致",
-    "code": "gx5d3abqf38zuprc"
-   },
-   {
-    "key": "his/d11d2ec8eb32",
-    "title": "【BLACK FRIDAY】オリックスレンタカー同時予約で1グループ2,000円引き",
-    "basis": "コード一致",
-    "code": "26p7up9ks8t7h3k6"
-   },
-   {
-    "key": "his/2bb8664cba50",
-    "title": "【BLACK FRIDAY】早めの予約がお得！1グループ最大10,000円引き",
-    "basis": "コード一致",
-    "code": "9ha2m3r8rvr7u4ee"
-   },
-   {
-    "key": "his/20409b3c3251",
-    "title": "【BLACK FRIDAY】1グループ8％引き",
-    "basis": "コード一致",
-    "code": "rzwwjlazl6vtkuk6"
-   },
-   {
-    "key": "his/a65ab7c7a802",
-    "title": "【BLACK FRIDAY】2・3月出発のLCC・FDA利用で1グループ3,000円引き",
-    "basis": "コード一致",
-    "code": "7hel3xsy66sduwpa"
-   },
-   {
-    "key": "his/21cee2ee2f14",
-    "title": "【BLACK FRIDAY】年末年始出発1名様につき500円引き",
-    "basis": "コード一致",
-    "code": "2fna25zm3e65uudd"
-   },
-   {
-    "key": "his/73b9e6727c2b",
-    "title": "年末年始出発がお得！1名様につき3,000円引き",
-    "basis": "コード一致",
-    "code": "z9p7n3nhse7cnm44"
+    "code": "3eutd4ydm8k2pksd"
    },
    {
     "key": "his/6a0f41c74707",
     "title": "早めの予約がお得！1名様につき最大3,000円引き",
     "basis": "コード一致",
     "code": "54ezm2ny9zlpmt44"
-   },
-   {
-    "key": "his/2dc7e09acbda-1114d6",
-    "title": "＼思い立ったら旅に出よう／東北・新潟発着国内ツアーが最大5,000円引き",
-    "basis": "コード一致",
-    "code": "fjnf9y7jqzrq33g3"
    }
   ],
   "post_id": 4954
@@ -286,7 +214,7 @@
   "site": "ウェルトリップ",
   "provider": "ikkyu",
   "url": "https://travel.hb-connect.co.jp/ikyu-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [],
   "post_id": 2502
@@ -295,7 +223,7 @@
   "site": "ウェルトリップ",
   "provider": "jalpack",
   "url": "https://travel.hb-connect.co.jp/jal-pack-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -320,7 +248,7 @@
   "site": "ウェルトリップ",
   "provider": "jalan_activity",
   "url": "https://travel.hb-connect.co.jp/jalan-activity-coupons/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [],
   "post_id": 1806
@@ -329,7 +257,7 @@
   "site": "ウェルトリップ",
   "provider": "jalan",
   "url": "https://travel.hb-connect.co.jp/jalan-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -349,7 +277,7 @@
   "site": "ウェルトリップ",
   "provider": "jr_tokai_tours",
   "url": "https://travel.hb-connect.co.jp/jr-tokai-tours-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [],
   "post_id": 3680
@@ -358,7 +286,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -745,18 +673,6 @@
     "code": "2611b1"
    },
    {
-    "key": "jtb/2609yng",
-    "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜1月-3月出発＞（10代）",
-    "basis": "コード一致",
-    "code": "2609f1"
-   },
-   {
-    "key": "jtb/2609yng2",
-    "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜1月-3月出発＞（20代）",
-    "basis": "コード一致",
-    "code": "2609g1"
-   },
-   {
     "key": "jtb/2604jl",
     "title": "海外航空券+ホテルでどこでも使える割引クーポン【日本航空(JAL)対象】",
     "basis": "コード一致",
@@ -953,6 +869,18 @@
     "title": "【ブラックフライデー】海外ツアールックJTBMySTYLEどこでも使えるクーポン（おひとり様10,000円引）",
     "basis": "コード一致",
     "code": "2611s1"
+   },
+   {
+    "key": "jtb/2609yng2",
+    "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜1月-3月出発＞（20代）",
+    "basis": "コード一致",
+    "code": "2609g1"
+   },
+   {
+    "key": "jtb/2609yng",
+    "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜1月-3月出発＞（10代）",
+    "basis": "コード一致",
+    "code": "2609f1"
    }
   ],
   "post_id": 4959
@@ -961,7 +889,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-first-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "未取得",
   "matches": []
  },
@@ -969,7 +897,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-shinkansen-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -1087,7 +1015,7 @@
   "site": "ウェルトリップ",
   "provider": "klook",
   "url": "https://travel.hb-connect.co.jp/klook-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "未取得",
   "matches": []
  },
@@ -1095,7 +1023,7 @@
   "site": "ウェルトリップ",
   "provider": "knt",
   "url": "https://travel.hb-connect.co.jp/knt-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -1120,7 +1048,7 @@
   "site": "ウェルトリップ",
   "provider": "rakuten_travel",
   "url": "https://travel.hb-connect.co.jp/rakuten-travel-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -1145,7 +1073,7 @@
   "site": "ウェルトリップ",
   "provider": "skypack_tours",
   "url": "https://travel.hb-connect.co.jp/skypaktours-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -1167,7 +1095,7 @@
   "site": "ウェルトリップ",
   "provider": "toku",
   "url": "https://travel.hb-connect.co.jp/tocoo-travel-coupons/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "未取得",
   "matches": []
  },
@@ -1175,7 +1103,7 @@
   "site": "ウェルトリップ",
   "provider": "yumeyado",
   "url": "https://travel.hb-connect.co.jp/yumeyado-coupons/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -1190,15 +1118,9 @@
   "site": "屋久島ファン",
   "provider": "his",
   "url": "https://yakushima.fun/his-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
-   {
-    "key": "his/51613be99557",
-    "title": "【BLACK FRIDAY】オンライン予約限定！1グループ2,000円引き",
-    "basis": "コード一致",
-    "code": "bf20upncrsullhys"
-   },
    {
     "key": "his/59479c04aee7",
     "title": "期間限定！歳末クーポン1グループ最大30,000円引き",
@@ -1230,64 +1152,10 @@
     "code": "gcp4psglyjxgevcf"
    },
    {
-    "key": "his/0e1612a99e83",
-    "title": "【BLACK FRIDAY】早めの予約がお得！4月以降出発1グループ5,000円引き",
+    "key": "his/ee6c43ff5adf",
+    "title": "早めの予約がお得！1グループ最大10,000円引き",
     "basis": "コード一致",
-    "code": "cwrmubay9mfkejm8"
-   },
-   {
-    "key": "his/02e425af2b92",
-    "title": "【BLACK FRIDAY】1グループ最大10％引き",
-    "basis": "コード一致",
-    "code": "dc8qhzyqtug9z3dd"
-   },
-   {
-    "key": "his/fc57a093922d",
-    "title": "【BLACK FRIDAY】JAL利用がお得！1グループ10,000円引き",
-    "basis": "コード一致",
-    "code": "m9fbgb7w7c2a4fcc"
-   },
-   {
-    "key": "his/9c1e71353fa1",
-    "title": "【BLACK FRIDAY】間際の出発もお得！1グループ3,000円引き",
-    "basis": "コード一致",
-    "code": "gx5d3abqf38zuprc"
-   },
-   {
-    "key": "his/d11d2ec8eb32",
-    "title": "【BLACK FRIDAY】オリックスレンタカー同時予約で1グループ2,000円引き",
-    "basis": "コード一致",
-    "code": "26p7up9ks8t7h3k6"
-   },
-   {
-    "key": "his/2bb8664cba50",
-    "title": "【BLACK FRIDAY】早めの予約がお得！1グループ最大10,000円引き",
-    "basis": "コード一致",
-    "code": "9ha2m3r8rvr7u4ee"
-   },
-   {
-    "key": "his/20409b3c3251",
-    "title": "【BLACK FRIDAY】1グループ8％引き",
-    "basis": "コード一致",
-    "code": "rzwwjlazl6vtkuk6"
-   },
-   {
-    "key": "his/a65ab7c7a802",
-    "title": "【BLACK FRIDAY】2・3月出発のLCC・FDA利用で1グループ3,000円引き",
-    "basis": "コード一致",
-    "code": "7hel3xsy66sduwpa"
-   },
-   {
-    "key": "his/21cee2ee2f14",
-    "title": "【BLACK FRIDAY】年末年始出発1名様につき500円引き",
-    "basis": "コード一致",
-    "code": "2fna25zm3e65uudd"
-   },
-   {
-    "key": "his/73b9e6727c2b",
-    "title": "年末年始出発がお得！1名様につき3,000円引き",
-    "basis": "コード一致",
-    "code": "z9p7n3nhse7cnm44"
+    "code": "3eutd4ydm8k2pksd"
    },
    {
     "key": "his/6a0f41c74707",
@@ -1296,14 +1164,13 @@
     "code": "54ezm2ny9zlpmt44"
    },
    {
-    "key": "his/2dc7e09acbda-1114d6",
-    "title": "＼思い立ったら旅に出よう／東北・新潟発着国内ツアーが最大5,000円引き",
-    "basis": "コード一致",
-    "code": "fjnf9y7jqzrq33g3"
-   },
-   {
     "key": "his/lead-51d4cbe2bb89ad5a0256",
     "title": "ナイトタイムクーポン！海外航空券1グループ2,000円引き",
+    "basis": "名称一致"
+   },
+   {
+    "key": "his/lead-d5abf698a6a0a49e5305",
+    "title": "年末年始出発がお得！1名様につき3,000円引き",
     "basis": "名称一致"
    },
    {
@@ -1318,7 +1185,7 @@
   "site": "屋久島ファン",
   "provider": "hotels",
   "url": "https://yakushima.fun/hotels-com-couponcode/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -1346,7 +1213,7 @@
   "site": "屋久島ファン",
   "provider": "jamjam",
   "url": "https://yakushima.fun/jamjamtour-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [],
   "post_id": 56283
@@ -1355,7 +1222,7 @@
   "site": "屋久島ファン",
   "provider": "jtb",
   "url": "https://yakushima.fun/jtb-first/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -1785,18 +1652,6 @@
     "code": "2611b1"
    },
    {
-    "key": "jtb/2609yng",
-    "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜1月-3月出発＞（10代）",
-    "basis": "コード一致",
-    "code": "2609f1"
-   },
-   {
-    "key": "jtb/2609yng2",
-    "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜1月-3月出発＞（20代）",
-    "basis": "コード一致",
-    "code": "2609g1"
-   },
-   {
     "key": "jtb/2604jl",
     "title": "海外航空券+ホテルでどこでも使える割引クーポン【日本航空(JAL)対象】",
     "basis": "コード一致",
@@ -1981,7 +1836,7 @@
   "site": "屋久島ファン",
   "provider": "knt",
   "url": "https://yakushima.fun/knt-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -2016,7 +1871,7 @@
   "site": "屋久島ファン",
   "provider": "orion_tour",
   "url": "https://yakushima.fun/orion-tour/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -2031,7 +1886,7 @@
   "site": "屋久島ファン",
   "provider": "rurubu_travel",
   "url": "https://yakushima.fun/rurubu-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {
@@ -2533,16 +2388,22 @@
   "site": "屋久島ファン",
   "provider": "yahoo_travel",
   "url": "https://yakushima.fun/yahoo-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
-  "matches": [],
+  "matches": [
+   {
+    "key": "yahoo_travel/lead-d55cfd56fe4ef6e8b089",
+    "title": "超PayPay祭 人気宿スペシャル",
+    "basis": "名称一致"
+   }
+  ],
   "post_id": 53731
  },
  {
   "site": "屋久島ファン",
   "provider": "yukoyuko",
   "url": "https://yakushima.fun/yukoyuko-coupon/",
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "status": "照合済み",
   "matches": [
    {

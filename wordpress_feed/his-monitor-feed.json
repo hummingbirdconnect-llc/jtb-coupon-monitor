@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:04:32.757318+09:00",
+  "generatedAt": "2026-12-08T07:04:00.978893+09:00",
   "source": {
     "monitorSourceId": "his-official-monitor",
     "providerSlug": "his",
     "providerName": "HIS",
     "monitorRepository": "jtb-coupon-monitor",
-    "monitorFile": "his_coupon_data/coupons_2026-12-07.json",
-    "monitorFileSha256": "22bdf2d1501f623147e329b0547f170f108bf5f15a0f11ac11e56a3850e615a2",
+    "monitorFile": "his_coupon_data/coupons_2026-12-08.json",
+    "monitorFileSha256": "42c59ef6374e14e0fceb9cf9a68660bad9a7058cfe3943749325beafd6fc27ca",
     "monitorHtmlFile": "html_output/his_coupons.html",
-    "monitorHtmlSha256": "4501a74c48af49286bcf7470bfb860a37ff0ed346e12af43f49c8f2fd10acbcf",
+    "monitorHtmlSha256": "830bfe54f9505eb82db4cb0ca96a63336ddc67acc1022ad715f47effd89e7a88",
     "monitorStatusFile": "provider_check_data/his/latest.json",
-    "monitorFetchedAt": "2026-12-07T07:04:32.757318+09:00",
-    "verifiedAt": "2026-12-07T07:04:32.757318+09:00",
+    "monitorFetchedAt": "2026-12-08T07:04:00.978893+09:00",
+    "verifiedAt": "2026-12-08T07:04:00.978893+09:00",
     "freshnessSlaHours": 30,
-    "monitorRawCount": 72,
-    "monitorPrimaryRegionCount": 26,
+    "monitorRawCount": 60,
+    "monitorPrimaryRegionCount": 14,
     "regionalCoverage": {
       "primaryRegionCode": "kanto",
-      "uniqueVariantCount": 72,
-      "primaryRegionCount": 26,
+      "uniqueVariantCount": 60,
+      "primaryRegionCount": 14,
       "regionCount": 11,
       "successfulRegionCount": 11
     },
     "officialComparison": {
-      "liveCount": 26,
-      "sourceCount": 26,
-      "matchedCount": 26,
+      "liveCount": 14,
+      "sourceCount": 14,
+      "matchedCount": 14,
       "codeMismatchCount": 0,
       "periodMismatchCount": 0
     },
@@ -34,49 +34,16 @@
       "currentRunFresh": true,
       "allItemsOfficialVisible": true,
       "uniqueIds": true,
-      "previousCount": 26,
+      "previousCount": 15,
       "maximumAllowedDropRatio": 0.4
     }
   },
   "counts": {
-    "total": 26,
-    "selectable": 14,
-    "needsReview": 12
+    "total": 14,
+    "selectable": 8,
+    "needsReview": 6
   },
   "items": [
-    {
-      "id": "his:51613be99557",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "海外航空券・AirZ（海外航空券＋ホテル） 【BLACK FRIDAY】オンライン予約限定クーポン",
-      "discountLabel": "1組2,000円引き",
-      "bookingPeriod": "2026年11月27日(金)11:00～2026年12月7日(月)9:59",
-      "travelPeriod": "2026年11月28日(土)～2027年10月31日(日)",
-      "displayTitle": "海外航空券・AirZ（海外航空券＋ホテル） 1組2,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "BF20UPNCRSULLHYS",
-          "condition": "海外航空券",
-          "discount": "2千円割引"
-        },
-        {
-          "code": "BFAZYTBNGYHXFBDB",
-          "condition": "AirZ（海外航空券＋ホテル）",
-          "discount": "2千円割引"
-        }
-      ],
-      "note": "海外航空券、AirZ（海外航空券＋ホテル）が対象です。オンライン予約限定です。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "海外航空券・AirZ（海外航空券＋ホテル）",
-      "sourceTitle": "【BLACK FRIDAY】オンライン予約限定！1グループ2,000円引き",
-      "presentationVersion": 2,
-      "selectable": true,
-      "warnings": []
-    },
     {
       "id": "his:59479c04aee7",
       "monitorSourceId": "his-official-monitor",
@@ -108,7 +75,7 @@
       "note": "詳細条件はリンク先でご確認ください。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-d6731468_q&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "海外添乗員同行ツアー",
       "sourceTitle": "期間限定！歳末クーポン1グループ最大30,000円引き",
       "presentationVersion": 2,
@@ -163,7 +130,7 @@
       "note": "成田・羽田発添乗員同行impresso・Ciaoオーストラリア対象コースです。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-u6732260_a&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "オーストラリアツアー",
       "sourceTitle": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアーお1人様最大20,000円引き",
       "presentationVersion": 2,
@@ -201,7 +168,7 @@
       "note": "成田発添乗員同行impressoスイス対象コースです。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-d6731468_q&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "添乗員同行スイスツアー",
       "sourceTitle": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スイスツアーお1人様10,000円引き",
       "presentationVersion": 2,
@@ -239,7 +206,7 @@
       "note": "羽田発添乗員同行impresso北欧対象コースです。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-d6731468_q&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "添乗員同行北欧ツアー",
       "sourceTitle": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行北欧ツアーお1人様10,000円引き",
       "presentationVersion": 2,
@@ -302,7 +269,7 @@
       "note": "首都圏発の海外ツアー（Ciao）、海外添乗員同行ツアー（impresso）、海外航空券、AirZ(海外航空券+ホテル)が対象です。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-u6732260_a&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "海外旅行",
       "sourceTitle": "学生旅行応援！1名様につき最大5,000円引き",
       "presentationVersion": 2,
@@ -342,7 +309,7 @@
       "note": "海外ツアー（Ciao）、海外添乗員同行ツアー（impresso）、AirZ(海外航空券+ホテル)が対象です。金額条件は1名あたりです。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-u6732260_a&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "海外旅行",
       "sourceTitle": "学生旅行応援！早めの予約がお得！1グループ最大20,000円引き",
       "presentationVersion": 2,
@@ -382,7 +349,7 @@
       "note": "海外ツアー（Ciao）、海外添乗員同行ツアー（impresso）、AirZ(海外航空券+ホテル)が対象です。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-u6732260_a&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "海外旅行",
       "sourceTitle": "学生旅行応援！4名様以上のグループがお得！1グループ最大20,000円引き",
       "presentationVersion": 2,
@@ -412,7 +379,7 @@
       "note": "海外ツアー（Ciao）、海外添乗員同行ツアー（impresso）、AirZ(海外航空券+ホテル)が対象です。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-u6732260_a&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "海外旅行",
       "sourceTitle": "学生一人旅応援！1名様につき2,000円引き",
       "presentationVersion": 2,
@@ -422,372 +389,52 @@
       ]
     },
     {
-      "id": "his:d31268ef4651",
+      "id": "his:ee6c43ff5adf",
       "monitorSourceId": "his-official-monitor",
       "providerSlug": "his",
       "providerName": "HIS",
-      "status": "ended",
-      "couponName": "海外お土産 【BLACK FRIDAY】クーポン",
-      "discountLabel": "500円引き",
-      "bookingPeriod": "2026年11月11日(水)～2026年12月6日(日)",
-      "travelPeriod": "",
-      "displayTitle": "海外お土産 500円引きクーポンを確認する",
+      "status": "active",
+      "couponName": "国内航空券＋ホテル 早期割クーポン",
+      "discountLabel": "1組最大10,000円引き",
+      "bookingPeriod": "2026年12月7日(月)10:00～2026年12月17日(木)9:00",
+      "travelPeriod": "2027年2月5日(金)～2027年9月30日(木)",
+      "displayTitle": "国内航空券＋ホテル 1組最大10,000円引きクーポンを確認する",
       "codes": [
         {
-          "code": "vk9x36lwt6udbv4qk62q",
-          "condition": "",
-          "discount": "500円引き"
-        }
-      ],
-      "note": "詳細条件はリンク先でご確認ください。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "海外お土産",
-      "sourceTitle": "【BLACK FRIDAY】500円引きクーポン",
-      "presentationVersion": 2,
-      "selectable": false,
-      "warnings": [
-        "対象期間を監視元で確認できません。"
-      ]
-    },
-    {
-      "id": "his:0e1612a99e83",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内ツアー 【BLACK FRIDAY】早めの予約がお得 4月以降出発クーポン",
-      "discountLabel": "1組5,000円引き",
-      "bookingPeriod": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2027年4月1日(木)～2027年9月30日(木)",
-      "displayTitle": "国内ツアー 1組5,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "CWRMUBAY9MFKEJM8",
-          "condition": "2027年4月～2027年9月出発",
-          "discount": "5千円引き"
-        }
-      ],
-      "note": "詳細条件はリンク先でご確認ください。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内ツアー",
-      "sourceTitle": "【BLACK FRIDAY】早めの予約がお得！4月以降出発1グループ5,000円引き",
-      "presentationVersion": 2,
-      "selectable": false,
-      "warnings": [
-        "対象条件が監視処理の文字数上限に達しているため、全文の再確認が必要です。"
-      ]
-    },
-    {
-      "id": "his:02e425af2b92",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内航空券＋ホテル 【BLACK FRIDAY】クーポン",
-      "discountLabel": "1組最大10％引き",
-      "bookingPeriod": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2026年11月14日(土)～2027年9月30日(木)",
-      "displayTitle": "国内航空券＋ホテル 1組最大10％引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "NCW23SJ54M4BTEG3",
-          "condition": "2027年4月～2027年9月出発",
-          "discount": "10％引き（上限2万円まで）"
+          "code": "5SJVDAEST7YTP488",
+          "condition": "出発180日以上前",
+          "discount": "1グループ10,000引き※旅行代金総額10万円以上"
         },
         {
-          "code": "DC8QHZYQTUG9Z3DD",
-          "condition": "2026年11月～2027年3月出発",
-          "discount": "5％引き（上限2万円まで）"
+          "code": "3EUTD4YDM8K2PKSD",
+          "condition": "出発150～179日前",
+          "discount": "1グループ7,000引き※旅行代金総額10万円以上"
         },
         {
-          "code": "QMWF65EXW54VYVPA",
-          "condition": "2026年11月～2027年9月出発",
-          "discount": "5％引き（上限1万円まで）"
+          "code": "6H9CWUSBMLDRTL22",
+          "condition": "出発120～149日前",
+          "discount": "1グループ5,000引き※旅行代金総額10万円以上"
+        },
+        {
+          "code": "HNU7LZ9GS6EUWVV3",
+          "condition": "出発90～119日前",
+          "discount": "1グループ3,000引き※旅行代金総額7万円以上"
+        },
+        {
+          "code": "VE5WHG8GXNPRSA99",
+          "condition": "出発60～89日前",
+          "discount": "1グループ2,000引き※旅行代金総額7万円以上"
         }
       ],
       "note": "オンライン予約でも利用できます。",
-      "destinationUrl": "",
+      "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-86731473_Y&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "国内航空券＋ホテル",
-      "sourceTitle": "【BLACK FRIDAY】1グループ最大10％引き",
+      "sourceTitle": "早めの予約がお得！1グループ最大10,000円引き",
       "presentationVersion": 2,
       "selectable": true,
       "warnings": []
-    },
-    {
-      "id": "his:fc57a093922d",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内航空券＋ホテル 【BLACK FRIDAY】JAL利用クーポン",
-      "discountLabel": "1組10,000円引き",
-      "bookingPeriod": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2026年11月14日(土)～2027年3月31日(水)",
-      "displayTitle": "国内航空券＋ホテル 1組10,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "M9FBGB7W7C2A4FCC",
-          "condition": "JAL・JTA利用",
-          "discount": "1万円引き"
-        }
-      ],
-      "note": "JAL・JTA利用の国内航空券＋ホテル（ダイナミックパッケージ）が対象です。オンライン予約でも利用できます。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内航空券＋ホテル",
-      "sourceTitle": "【BLACK FRIDAY】JAL利用がお得！1グループ10,000円引き",
-      "presentationVersion": 2,
-      "selectable": false,
-      "warnings": [
-        "対象条件が監視処理の文字数上限に達しているため、全文の再確認が必要です。"
-      ]
-    },
-    {
-      "id": "his:9c1e71353fa1",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内航空券＋ホテル 【BLACK FRIDAY】間際の出発もお得クーポン",
-      "discountLabel": "1組3,000円引き",
-      "bookingPeriod": "2026年11月12日(木)10:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2026年11月15日(日)～2027年2月5日(金)",
-      "displayTitle": "国内航空券＋ホテル 1組3,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "GX5D3ABQF38ZUPRC",
-          "condition": "ご予約日から3～60日以内の出発",
-          "discount": "3千円引き"
-        }
-      ],
-      "note": "ジェットスター・ジャパン、Peach、SPRING JAPAN、フジドリームエアラインズ利用の国内航空券＋ホテル（ダイナミックパッケージ）で、ご予約日から60日以内に出発する旅行商品が対象です。オンライン予約でも利用できます。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内航空券＋ホテル",
-      "sourceTitle": "【BLACK FRIDAY】間際の出発もお得！1グループ3,000円引き",
-      "presentationVersion": 2,
-      "selectable": false,
-      "warnings": [
-        "対象条件が監視処理の文字数上限に達しているため、全文の再確認が必要です。"
-      ]
-    },
-    {
-      "id": "his:d11d2ec8eb32",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内航空券＋ホテル 【BLACK FRIDAY】オリックスレンタカー同時予約でクーポン",
-      "discountLabel": "1組2,000円引き",
-      "bookingPeriod": "2026年11月27日(金)10:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2026年12月6日(日)～2027年9月30日(金)",
-      "displayTitle": "国内航空券＋ホテル 1組2,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "26P7UP9KS8T7H3K6",
-          "condition": "先着500枚限定",
-          "discount": "2千円引き"
-        }
-      ],
-      "note": "国内航空券＋ホテル（ダイナミックパッケージ）で、北海道・福岡県・沖縄県の営業所で配車されるオリックスレンタカーを同時予約された方が対象です。オンライン予約でも利用できます。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内航空券＋ホテル",
-      "sourceTitle": "【BLACK FRIDAY】オリックスレンタカー同時予約で1グループ2,000円引き",
-      "presentationVersion": 2,
-      "selectable": false,
-      "warnings": [
-        "対象条件が監視処理の文字数上限に達しているため、全文の再確認が必要です。"
-      ]
-    },
-    {
-      "id": "his:2bb8664cba50",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内添乗員同行ツアー 【BLACK FRIDAY】早めの予約クーポン",
-      "discountLabel": "1組最大10,000円引き",
-      "bookingPeriod": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2027年2月9日(火)～2027年7月31日(土)",
-      "displayTitle": "国内添乗員同行ツアー 1組最大10,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "KBLA3G9HZF7RNJX5",
-          "condition": "150日前まで",
-          "discount": "1万円引き"
-        },
-        {
-          "code": "9HA2M3R8RVR7U4EE",
-          "condition": "120日前まで",
-          "discount": "5千円引き"
-        },
-        {
-          "code": "HKYFHQEL5URNCYDD",
-          "condition": "90日前まで",
-          "discount": "3千円引き"
-        }
-      ],
-      "note": "首都圏発の飛行機・鉄道利用国内添乗員同行ツアーが対象です。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内添乗員同行ツアー",
-      "sourceTitle": "【BLACK FRIDAY】早めの予約がお得！1グループ最大10,000円引き",
-      "presentationVersion": 2,
-      "selectable": true,
-      "warnings": []
-    },
-    {
-      "id": "his:20409b3c3251",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内ホテル 【BLACK FRIDAY】クーポン",
-      "discountLabel": "1組8％引き",
-      "bookingPeriod": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2026年11月12日(木)～2027年6月30日(水)",
-      "displayTitle": "国内ホテル 1組8％引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "RZWWJLAZL6VTKUK6",
-          "condition": "",
-          "discount": "8％引き"
-        }
-      ],
-      "note": "宿泊代金総額30,000円以上が条件です。オンライン予約限定です。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内ホテル",
-      "sourceTitle": "【BLACK FRIDAY】1グループ8％引き",
-      "presentationVersion": 2,
-      "selectable": true,
-      "warnings": []
-    },
-    {
-      "id": "his:3e6805c2d304",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "グランピング・コテージ・貸し別荘宿泊 【BLACK FRIDAY】クーポン",
-      "discountLabel": "1組8％引き",
-      "bookingPeriod": "2026年11月11日(水)9:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2026年11月12日(木)～2027年6月30日(水)",
-      "displayTitle": "グランピング・コテージ・貸し別荘宿泊 1組8％引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "WOWPLUSBF20268%OFF",
-          "condition": "",
-          "discount": "8％引き"
-        }
-      ],
-      "note": "WOW+公式サイトで取り扱いのグランピング、コテージ・貸別荘、ペットと泊まれる施設が対象です。宿泊代金総額30,000円以上が条件です。オンライン予約限定です。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "グランピング・コテージ・貸し別荘宿泊",
-      "sourceTitle": "【BLACK FRIDAY】1グループ8％引き",
-      "presentationVersion": 2,
-      "selectable": true,
-      "warnings": []
-    },
-    {
-      "id": "his:a65ab7c7a802",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内航空券 【BLACK FRIDAY】2・3月出発のLCC・FDA利用でクーポン",
-      "discountLabel": "1組3,000円引き",
-      "bookingPeriod": "2026年11月19日(木)11:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2027年2月1日(月)～2027年3月31日(水)",
-      "displayTitle": "国内航空券 1組3,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "7HEL3XSY66SDUWPA",
-          "condition": "",
-          "discount": "3千円引き"
-        }
-      ],
-      "note": "ジェットスター・ジャパン、Peach、SPRING JAPAN、フジドリームエアラインズ利用の往復国内航空券が対象です。オンライン予約限定です。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内航空券",
-      "sourceTitle": "【BLACK FRIDAY】2・3月出発のLCC・FDA利用で1グループ3,000円引き",
-      "presentationVersion": 2,
-      "selectable": true,
-      "warnings": []
-    },
-    {
-      "id": "his:21cee2ee2f14",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "高速バス・夜行バス 【BLACK FRIDAY】年末年始出発クーポン",
-      "discountLabel": "1名500円引き",
-      "bookingPeriod": "2026年11月19日(木)11:00～2026年12月7日(月)10:00",
-      "travelPeriod": "2026年12月26日(土)～2027年1月3日(日)",
-      "displayTitle": "高速バス・夜行バス 1名500円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "2FNA25ZM3E65UUDD",
-          "condition": "",
-          "discount": "500円引き"
-        }
-      ],
-      "note": "オンライン予約限定です。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "高速バス・夜行バス",
-      "sourceTitle": "【BLACK FRIDAY】年末年始出発1名様につき500円引き",
-      "presentationVersion": 2,
-      "selectable": true,
-      "warnings": []
-    },
-    {
-      "id": "his:73b9e6727c2b",
-      "monitorSourceId": "his-official-monitor",
-      "providerSlug": "his",
-      "providerName": "HIS",
-      "status": "ended",
-      "couponName": "国内ツアー 年末年始出発クーポン",
-      "discountLabel": "1名3,000円引き",
-      "bookingPeriod": "2026年7月17日(金)12:00～2026年12月7日(月)23:59",
-      "travelPeriod": "2026年12月25日(金)～2027年1月3日(日)",
-      "displayTitle": "国内ツアー 1名3,000円引きクーポンを確認する",
-      "codes": [
-        {
-          "code": "Z9P7N3NHSE7CNM44",
-          "condition": "年末年始出発",
-          "discount": "3千円引き"
-        }
-      ],
-      "note": "首都圏発の飛行機利用国内ツアー、鉄道ツアーが対象です。1名様の旅行代金50,000円以上が条件です。",
-      "destinationUrl": "",
-      "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
-      "sourceCategory": "国内ツアー",
-      "sourceTitle": "年末年始出発がお得！1名様につき3,000円引き",
-      "presentationVersion": 2,
-      "selectable": false,
-      "warnings": [
-        "対象条件が監視処理の文字数上限に達しているため、全文の再確認が必要です。"
-      ]
     },
     {
       "id": "his:2291e0cd6211",
@@ -815,7 +462,7 @@
       "note": "首都圏・関西・中部発の沖縄に行ったらヨロンへ行こう！キャンペーン対象のツアー商品（お問合せコード末尾が-YONA、-YOMO）です。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-g6731466_L&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "沖縄ツアー",
       "sourceTitle": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
       "presentationVersion": 2,
@@ -855,7 +502,7 @@
       "note": "首都圏および東北発バスツアーが対象です。金額条件は1名あたりです。オンライン予約限定です。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-F6191235_J&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "国内バスツアー",
       "sourceTitle": "早めの予約がお得！1名様につき最大3,000円引き",
       "presentationVersion": 2,
@@ -893,7 +540,7 @@
       "note": "飛行機利用の国内ツアー、国内航空券＋ホテル（ダイナミックパッケージ）、国内添乗員同行ツアー、クルーズツアーが対象です。金額条件は1名あたりです。オンライン予約でも利用できます。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-a6693724_h&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "国内旅行",
       "sourceTitle": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
       "presentationVersion": 2,
@@ -931,7 +578,7 @@
       "note": "飛行機利用の国内ツアー・国内航空券＋ホテル（ダイナミックパッケージ）、添乗員同行ツアー、クルーズツアーが対象です。オンライン予約でも利用できます。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-a6693724_h&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "国内旅行",
       "sourceTitle": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
       "presentationVersion": 2,
@@ -959,7 +606,7 @@
       "note": "飛行機利用の国内ツアー、国内航空券＋ホテル（ダイナミックパッケージ）、国内添乗員同行ツアー、クルーズツアーが対象です。オンライン予約でも利用できます。",
       "destinationUrl": "https://t.afi-b.com/visit.php?a=Q10113i-a6693724_h&p=X653459L",
       "buttonText": "クーポンを確認する",
-      "sourceUpdatedAt": "2026-12-07T07:04:32.757318+09:00",
+      "sourceUpdatedAt": "2026-12-08T07:04:00.978893+09:00",
       "sourceCategory": "国内旅行",
       "sourceTitle": "学生一人旅応援！1名様につき1,000円引き",
       "presentationVersion": 2,
