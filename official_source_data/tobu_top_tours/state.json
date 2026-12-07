@@ -1,7 +1,7 @@
 {
   "provider_id": "tobu_top_tours",
-  "observed_hash": "dc362f96a93d3c5837dd9e7e50ee620e2bf0388221b62726aacc16ac98c0e5db",
-  "last_checked_at": "2026-12-07T13:09:13.641246+09:00",
+  "observed_hash": "4957e415e46732911910f217aa7e0dca631f5a917f5ccdce2f58ecff7146770d",
+  "last_checked_at": "2026-12-07T14:17:17.372804+09:00",
   "sources": [
     {
       "url": "https://tobutoptours.jp/members_new/coupon/",
@@ -28,13 +28,13 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 2303,
-      "content_hash": "5e4c131177d06e0fd65407ff5e68cfa47979459f3db90a702ad7c0719c15ec7d"
+      "text_chars": 2247,
+      "content_hash": "446cb7075b9b86f2b742887a37c30b448af0893fc445d4d16962089cff49e1b6"
     }
   ],
-  "queued_hash": "dc362f96a93d3c5837dd9e7e50ee620e2bf0388221b62726aacc16ac98c0e5db",
-  "queued_candidate_id": "tobu_top_tours-dc362f96a93d3c58",
-  "queued_at": "2026-12-07T13:09:13.641802+09:00",
+  "queued_hash": "4957e415e46732911910f217aa7e0dca631f5a917f5ccdce2f58ecff7146770d",
+  "queued_candidate_id": "tobu_top_tours-4957e415e4673291",
+  "queued_at": "2026-12-07T14:17:17.373351+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-05T09:10:15.994123+09:00",
   "last_audit_candidate_id": "tobu_top_tours-6327ee896889d652",
