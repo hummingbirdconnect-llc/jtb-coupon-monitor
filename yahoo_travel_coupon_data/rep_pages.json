@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-08",
-  "note": "本人が開いた代表ページの行（rep_to_rows.py）と、無人で読んだ行（auto_to_rows.py）。根拠の頭に読んだ日がある",
+  "as_of": "2026-12-09",
+  "note": "本人が開いた代表ページから読んだ行。rep_to_rows.py が作る",
   "items": [
     {
       "kind": "セール",
@@ -29,7 +29,7 @@
     {
       "kind": "パックの券",
       "title": "ヤフーパック JAL限定クーポン",
-      "discount": "1,500円〜20,000円引き・5種（配布中4種・完売1種）",
+      "discount": "1,500円〜20,000円引き・5種（配布中3種・完売2種）",
       "period": "予約 2026/12/19 24時まで",
       "url": "https://travel.yahoo.co.jp/promo/coupon/list",
       "evidence": "クーポン一覧のページに並ぶ券を、企画ごとにまとめた行。額と人数の条件は公式ページで見る"
@@ -73,126 +73,6 @@
       "period": "2026年12月1日（火）12:00～2026年12月9日（水）11:59",
       "url": "https://travel.yahoo.co.jp/promo/dp/timesale_chotoku",
       "evidence": "本人が開いたページから読んだ開催期間"
-    },
-    {
-      "kind": "セール",
-      "title": "超PayPay祭 人気宿スペシャル",
-      "discount": "オンラインカード決済でPayPayポイント15％以上",
-      "period": "2026年12月1日12:00〜2026年12月9日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "ラグジュアリールームセール",
-      "discount": "オンラインカード決済でPayPayポイント30％以上",
-      "period": "2026年12月1日12:00〜2026年12月19日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "超PayPay祭 48時間セール",
-      "discount": "オンラインカード決済でPayPayポイント20％以上",
-      "period": "2026年12月5日、10日、15日、20日、25日の12:00〜48時間",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "超PayPay祭 ホテル・リゾートスペシャル",
-      "discount": "オンラインカード決済でPayPayポイント15％以上",
-      "period": "2026年12月9日12:00〜2026年12月19日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "超PayPay祭 旅館・リゾートスペシャル",
-      "discount": "オンラインカード決済でPayPayポイント15％以上",
-      "period": "2026年12月19日12:00〜2027年1月1日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "超得セール！ 新春スペシャル",
-      "discount": "オンラインカード決済でPayPayポイント15％以上",
-      "period": "2027年1月1日12:00〜2027年1月9日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "スイート&クラブ",
-      "discount": "オンラインカード決済でPayPayポイント30％以上",
-      "period": "2027年1月1日12:00〜2027年1月9日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "テーマパークセール",
-      "discount": "オンラインカード決済でPayPayポイント20％以上",
-      "period": "2027年1〜2月の5日、15日、25日の12:00〜24時間",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "ファミリーに人気のホテルがお得",
-      "discount": "オンラインカード決済でPayPayポイント20％以上",
-      "period": "2027年1〜2月の5日、15日、25日の12:00〜24時間",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "超得セール！ ホテル・リゾートスペシャル",
-      "discount": "オンラインカード決済でPayPayポイント15％以上",
-      "period": "2027年1月9日12:00〜2027年1月19日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "超得セール！ 旅館・リゾートスペシャル",
-      "discount": "オンラインカード決済でPayPayポイント15％以上",
-      "period": "2027年1月19日12:00〜2027年2月1日11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "5％増量キャンペーン",
-      "discount": "期間中に商品券を購入完了",
-      "period": "2026年12月7日 10:00〜2026年12月31日 23:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "ヤフーパック 対象者限定プレゼントクーポン",
-      "discount": "割引クーポン（最大割引率5％）",
-      "period": "2026年12月2日 12:00〜2026年12月31日 23:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "ヤフーパック 対象者限定プレゼントクーポン",
-      "discount": "割引クーポン（最大割引率10％）",
-      "period": "2027年1月21日 12:00〜2027年2月28日 23:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
-    },
-    {
-      "kind": "セール",
-      "title": "ヤフーパック 新春ウルトラセール",
-      "discount": "ヤフーパック限定の最安値やその他お得なプラン。",
-      "period": "2027年1月6日 12:00〜2027年1月20日 11:59",
-      "url": "https://travel.yahoo.co.jp/notice/special/post_7/",
-      "evidence": "無人の取得 2026-12-08｜公式の「キャンペーンのお知らせ」の予定表から。中止・延期・変更がありうる"
     }
   ],
   "skipped": [
