@@ -1,53 +1,35 @@
 {
-  "completed_at": "2026-12-06T09:08:28.154634+09:00",
+  "completed_at": "2026-12-08T09:08:37.380765+09:00",
   "dry_run": false,
   "selection_mode": "latest_per_provider",
   "audit_count": 1,
   "waiting_count": 0,
   "validation_error_count": 0,
-  "wp_review_eligible_provider_ids": [
-    "jalan_activity"
-  ],
-  "eligible_candidates": [
-    {
-      "candidate_id": "jalan_activity-6505f40c1330125c",
-      "provider_id": "jalan_activity",
-      "provider_label": "じゃらん遊び体験",
-      "change_kind": "update",
-      "recommendation": "draft",
-      "priority": 70,
-      "change_summary": "前回の掲載データなし。特集2件の掲載期間を新規に確認。",
-      "validation_errors": [],
-      "high_confidence": true,
-      "wp_review_eligible": true,
-      "status": "processed",
-      "semantic_changed": true,
-      "data_date": "2026-12-06",
-      "latest_file": "coupons_2026-12-06.json",
-      "coupon_count": 2,
-      "retained_missing_ids": [],
-      "wp_block_reason": ""
-    }
-  ],
+  "wp_review_eligible_provider_ids": [],
+  "eligible_candidates": [],
   "audits": [
     {
-      "candidate_id": "jalan_activity-6505f40c1330125c",
-      "provider_id": "jalan_activity",
-      "provider_label": "じゃらん遊び体験",
+      "candidate_id": "tobu_top_tours-4957e415e4673291",
+      "provider_id": "tobu_top_tours",
+      "provider_label": "東武トップツアーズ",
       "change_kind": "update",
       "recommendation": "draft",
-      "priority": 70,
-      "change_summary": "前回の掲載データなし。特集2件の掲載期間を新規に確認。",
+      "priority": 60,
+      "change_summary": "前回掲載のブラックフライデーセール・鬼怒川温泉NIKKO MaaS付クーポン・5,000円引きクーポンは本文から消えた（終了と断定せず要確認扱い）。他は継続。",
       "validation_errors": [],
       "high_confidence": true,
-      "wp_review_eligible": true,
+      "wp_review_eligible": false,
       "status": "processed",
       "semantic_changed": true,
-      "data_date": "2026-12-06",
-      "latest_file": "coupons_2026-12-06.json",
-      "coupon_count": 2,
-      "retained_missing_ids": [],
-      "wp_block_reason": ""
+      "data_date": "2026-12-08",
+      "latest_file": "coupons_2026-12-08.json",
+      "coupon_count": 9,
+      "retained_missing_ids": [
+        "tobu_top_tours-e9ce4bf80d64c456",
+        "tobu_top_tours-4fbd245b4a22ae9a",
+        "tobu_top_tours-acff3f8afb0846f6"
+      ],
+      "wp_block_reason": "前回データから消えた項目を要確認で保持"
     }
   ],
   "waiting_candidates": []
