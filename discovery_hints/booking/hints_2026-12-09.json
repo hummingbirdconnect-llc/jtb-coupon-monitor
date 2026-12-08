@@ -1,0 +1,17 @@
+{
+  "provider_id": "booking",
+  "provider_label": "Booking.com",
+  "generated_at": "2026-12-09T07:41:07.340209+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "検索で発見した公式ホテルページはHTTP 202のロボット確認画面。再取得せず停止。セール一覧はHTTP 404。",
+  "known_title_count": 3,
+  "registered_url_count": 1,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/booking/hints_2026-12-09.json"
+}

@@ -1,28 +1,28 @@
 {
-  "completed_at": "2026-12-08T07:42:47.152964+09:00",
+  "completed_at": "2026-12-09T07:41:07.340209+09:00",
   "scope": "codex-auto",
   "provider_count": 13,
-  "error_count": 5,
-  "candidate_count": 23,
-  "new_count": 4,
+  "error_count": 4,
+  "candidate_count": 22,
+  "new_count": 2,
   "results": [
     {
       "provider_id": "his",
       "provider_label": "HIS",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "検索で発見した新施策の公式ページはHTTP 403。監視データによる既知施策の照合は完了。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/his/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/his/hints_2026-12-09.json"
     },
     {
       "provider_id": "jtb",
       "provider_label": "JTB",
       "status": "ok",
       "error": "",
-      "candidate_count": 4,
+      "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/jtb/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/jtb/hints_2026-12-09.json"
     },
     {
       "provider_id": "knt",
@@ -31,61 +31,61 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/knt/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/knt/hints_2026-12-09.json"
     },
     {
       "provider_id": "jalpack",
       "provider_label": "JALパック",
       "status": "error",
-      "error": "Web発見分の一部は監視データ・保存ページで裏付けできず未確認。",
+      "error": "検索で発見した新施策の公式ページはHTTP 403。監視データによる既知施策の照合は完了。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalpack/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/jalpack/hints_2026-12-09.json"
     },
     {
       "provider_id": "jalan",
       "provider_label": "じゃらん",
-      "status": "error",
-      "error": "Web発見分の一部は監視データ・保存ページで裏付けできず未確認。",
+      "status": "ok",
+      "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalan/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/jalan/hints_2026-12-09.json"
     },
     {
       "provider_id": "rakuten_travel",
       "provider_label": "楽天トラベル",
       "status": "ok",
       "error": "",
-      "candidate_count": 4,
-      "new_count": 4,
-      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-08.json"
+      "candidate_count": 2,
+      "new_count": 2,
+      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-09.json"
     },
     {
       "provider_id": "ikkyu",
       "provider_label": "一休",
       "status": "ok",
-      "error": "Web発見分の一部は監視データ・保存ページで裏付けできず未確認。",
+      "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/ikkyu/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/ikkyu/hints_2026-12-09.json"
     },
     {
       "provider_id": "yahoo_travel",
       "provider_label": "Yahoo!トラベル",
       "status": "ok",
-      "error": "Web発見分の一部は監視データ・保存ページで裏付けできず未確認。",
+      "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-09.json"
     },
     {
       "provider_id": "asoview",
       "provider_label": "アソビュー",
-      "status": "error",
-      "error": "Web発見分の一部は監視データ・保存ページで裏付けできず未確認。",
+      "status": "ok",
+      "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/asoview/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/asoview/hints_2026-12-09.json"
     },
     {
       "provider_id": "tobu_top_tours",
@@ -94,16 +94,16 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-09.json"
     },
     {
       "provider_id": "booking",
       "provider_label": "Booking.com",
       "status": "error",
-      "error": "セール詳細HTTP 202・本文なし。Genius公開ページは確認済み（既知）。探索URLは404。",
+      "error": "検索で発見した公式ホテルページはHTTP 202のロボット確認画面。再取得せず停止。セール一覧はHTTP 404。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/booking/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/booking/hints_2026-12-09.json"
     },
     {
       "provider_id": "rurubu_travel",
@@ -112,16 +112,16 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-09.json"
     },
     {
       "provider_id": "klook",
       "provider_label": "Klook",
       "status": "error",
-      "error": "追加候補の公式ブログは403で停止。公開一覧では国内向けの期間を確認できない。探索URLは404。",
+      "error": "公式ページがHTTP 403。再取得せず停止。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/klook/hints_2026-12-08.json"
+      "hints_file": "discovery_hints/klook/hints_2026-12-09.json"
     }
   ]
 }
