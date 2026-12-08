@@ -1,7 +1,7 @@
 {
   "provider_id": "ana",
-  "observed_hash": "a1bbaff19b7c8d0a08b098ff9e7813bf8b06b4165f55e2cc0443d66415edf075",
-  "last_checked_at": "2026-12-08T15:30:14.185874+09:00",
+  "observed_hash": "080998a00cb8e4420222969feb268065542a79a9911c7ae7a4a035d5337b4b26",
+  "last_checked_at": "2026-12-09T06:45:13.139040+09:00",
   "sources": [
     {
       "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
@@ -14,8 +14,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 7457,
-      "content_hash": "fb4767c2c183f62d5105ca633927f16b5e7cadd434429c096ecb02f9b8b1a74f"
+      "text_chars": 7650,
+      "content_hash": "ed1f0e64cbfa63b061bca4c303aaac3cbd1ddf55612b1183bf4fd24a59da11b5"
     },
     {
       "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
@@ -32,10 +32,10 @@
       "content_hash": "70d56b32e69554f5dbfb229adb8bad8f6d6e4ff52cf4339ce5f4769039d2752c"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-12-02T15:25:26.622474+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "080998a00cb8e4420222969feb268065542a79a9911c7ae7a4a035d5337b4b26",
+  "queued_candidate_id": "ana-080998a00cb8e442",
+  "queued_at": "2026-12-09T06:45:13.139614+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-02T15:26:01.053281+09:00",
   "last_audit_candidate_id": "ana-a1bbaff19b7c8d0a",
   "processed_hash": "a1bbaff19b7c8d0a08b098ff9e7813bf8b06b4165f55e2cc0443d66415edf075",

@@ -2,9 +2,9 @@
   "provider_id": "ana",
   "provider_label": "ANA（航空券のセール）",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-08T15:30:12.910516+09:00",
-  "completed_at": "2026-12-08T15:30:14.184981+09:00",
-  "official_fetched_at": "2026-12-08T15:30:14.184985+09:00",
+  "started_at": "2026-12-09T06:45:11.911954+09:00",
+  "completed_at": "2026-12-09T06:45:13.137468+09:00",
+  "official_fetched_at": "2026-12-09T06:45:13.137471+09:00",
   "source_results": [
     {
       "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
@@ -17,8 +17,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 7457,
-      "content_hash": "fb4767c2c183f62d5105ca633927f16b5e7cadd434429c096ecb02f9b8b1a74f"
+      "text_chars": 7650,
+      "content_hash": "ed1f0e64cbfa63b061bca4c303aaac3cbd1ddf55612b1183bf4fd24a59da11b5"
     },
     {
       "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/domtour/",
@@ -45,16 +45,18 @@
   "count_scope_label": "セール",
   "count_scope_detail": "",
   "ai_used": false,
-  "codex_audit_required": false,
+  "codex_audit_required": true,
   "wp_review_eligible": false,
-  "status": "unchanged",
-  "change_kind": "unchanged",
+  "status": "audit_pending",
+  "change_kind": "update",
+  "content_hash": "080998a00cb8e4420222969feb268065542a79a9911c7ae7a4a035d5337b4b26",
   "data_date": "2026-12-02",
   "latest_file": "coupons_2026-12-02.json",
   "coupon_count": 5,
-  "content_hash": "a1bbaff19b7c8d0a08b098ff9e7813bf8b06b4165f55e2cc0443d66415edf075",
+  "audit_candidate_id": "ana-080998a00cb8e442",
+  "audit_candidate_path": "codex_audit_queue/ana/ana-080998a00cb8e442.json",
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-08T15:30:14.184981+09:00"
+  "deep_dive_at": "2026-12-09T06:45:13.137468+09:00"
 }
