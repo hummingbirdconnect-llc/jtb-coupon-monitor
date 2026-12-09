@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T07:24:30.937338+09:00",
+  "last_updated": "2026-12-09T16:05:22.442907+09:00",
   "ids": {
     "2612thkcp": {
       "category": "国内",
@@ -27,7 +27,7 @@
       "title": "【早期100日前までの予約限定】＜1～3月出発＞先どり！航空機（往復JALまたはANA限定）利用の国内ツアーで使える割引クーポン",
       "discount": "5,000円引",
       "area": "全国",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "2611airhayawari": {
       "category": "国内",
@@ -428,12 +428,19 @@
       "area": "宮崎県",
       "stock_status": "配布中"
     },
+    "2612miyazaki": {
+      "category": "国内",
+      "title": "ひなタビみやざき宿泊キャンペーン【第2期】",
+      "discount": "最大30％引",
+      "area": "宮崎県",
+      "stock_status": "配布中"
+    },
     "2609kyushukagoshima": {
       "category": "国内",
       "title": "鹿児島ふっこう応援割",
       "discount": "最大60％引",
       "area": "鹿児島県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2607jalka": {
       "category": "国内",
@@ -708,13 +715,6 @@
       "area": "グアム・サイパン・パラオ",
       "stock_status": "配布中"
     },
-    "2609oz": {
-      "category": "海外",
-      "title": "【韓国観光公社協賛！】韓国で使える！海外ツアールックJTBMySTYLE割引クーポン【アシアナ航空(OZ)対象】",
-      "discount": "最大12,000円引",
-      "area": "韓国",
-      "stock_status": "配布終了"
-    },
     "2607ke2": {
       "category": "海外",
       "title": "海外航空券で使えるソウル行き割引クーポン【大韓航空対象】",
@@ -846,6 +846,13 @@
       "title": "海外航空券+ホテルで使えるどこでも割引クーポン【ニュージーランド航空対象】",
       "discount": "最大40,000円引",
       "area": "全方面",
+      "stock_status": "配布中"
+    },
+    "2609oz": {
+      "category": "海外",
+      "title": "【韓国観光公社協賛！】韓国で使える！海外ツアールックJTBMySTYLE割引クーポン【アシアナ航空(OZ)対象】",
+      "discount": "最大12,000円引",
+      "area": "韓国",
       "stock_status": "配布中"
     },
     "2607yng2": {
