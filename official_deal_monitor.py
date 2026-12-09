@@ -112,6 +112,11 @@ def _discover_official_urls(html: str, source: dict[str, Any]) -> list[str]:
     if not base_host or not patterns:
         return []
 
+    allowed_hosts = {
+        str(host).strip().lower()
+        for host in (source.get("discovery_allowed_hosts") or [])
+        if str(host).strip()
+    } or {base_host}
     keep_query_params = {
         str(value) for value in source.get("discovery_keep_query_params") or []
     }
@@ -125,7 +130,7 @@ def _discover_official_urls(html: str, source: dict[str, Any]) -> list[str]:
         resolved = urljoin(base_url, str(anchor.get("href") or ""))
         parsed = urlsplit(resolved)
         host = (parsed.hostname or "").lower()
-        if parsed.scheme not in {"http", "https"} or host != base_host:
+        if parsed.scheme not in {"http", "https"} or host not in allowed_hosts:
             continue
         if not any(pattern.search(parsed.path) for pattern in patterns):
             continue

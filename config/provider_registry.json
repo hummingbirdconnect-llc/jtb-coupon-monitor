@@ -109,11 +109,13 @@
           "discovery_path_patterns": [
             "^/theme/jalancouponfes/?$",
             "^/theme/coupon/yadonohitokushu/?$",
-            "^/theme/furusato_coupon/?$",
+            "^/theme/furusato_coupon[0-9]*/?$",
+            "^/theme/specialweek/?$",
+            "^/theme/otoku_10days/?$",
             "^/discountCoupon/CAM[0-9]+/?$",
             "^/dp/theme/jp_coupon/?$"
           ],
-          "max_discovered_links": 8
+          "max_discovered_links": 10
         },
         {
           "url": "https://www.jalan.net/theme/jalancouponfes/",
@@ -141,6 +143,30 @@
           "fetch_method": "auto",
           "purpose": "じゃらんパッククーポン",
           "source_role": "representative_campaign"
+        },
+        {
+          "url": "https://www.jalan.net/theme/specialweek/",
+          "fetch_method": "auto",
+          "purpose": "じゃらんスペシャルウィーク",
+          "source_role": "representative_campaign",
+          "discover_links": true,
+          "discovery_path_patterns": [
+            "^/theme/coupon/kikaku[A-Za-z0-9_-]*/?$",
+            "^/discountCoupon/CAM[0-9]+/?$"
+          ],
+          "max_discovered_links": 5
+        },
+        {
+          "url": "https://www.jalan.net/theme/otoku_10days/",
+          "fetch_method": "auto",
+          "purpose": "じゃらんのお得な10日間",
+          "source_role": "representative_campaign",
+          "discover_links": true,
+          "discovery_path_patterns": [
+            "^/theme/coupon/kikaku[A-Za-z0-9_-]*/?$",
+            "^/discountCoupon/CAM[0-9]+/?$"
+          ],
+          "max_discovered_links": 5
         }
       ],
       "manual_sources": [
@@ -340,7 +366,36 @@
         {
           "url": "https://travel.rakuten.co.jp/coupon/",
           "fetch_method": "auto",
-          "purpose": "RaCoupon公式一覧"
+          "purpose": "RaCoupon公式一覧",
+          "discover_links": true,
+          "discovery_allowed_hosts": [
+            "travel.rakuten.co.jp",
+            "event.travel.rakuten.co.jp"
+          ],
+          "discovery_path_patterns": [
+            "^/camp/[A-Za-z0-9_-]+/?$",
+            "^/coupon/special/[A-Za-z0-9_-]+/?$",
+            "^/special/(supersale|blackfriday|sale|campaign|membership/[A-Za-z0-9_-]+)/?$"
+          ],
+          "max_discovered_links": 6
+        },
+        {
+          "url": "https://travel.rakuten.co.jp/",
+          "fetch_method": "auto",
+          "purpose": "楽天トラベル公式トップ・大型セール発見ハブ",
+          "source_role": "discovery_hub",
+          "include_in_audit": false,
+          "discover_links": true,
+          "discovery_allowed_hosts": [
+            "travel.rakuten.co.jp",
+            "event.travel.rakuten.co.jp"
+          ],
+          "discovery_path_patterns": [
+            "^/special/(supersale|blackfriday|sale|campaign|seasonal|gw|summer|autumn|winter|newyear|spring)[A-Za-z0-9_-]*/?$",
+            "^/camp/[A-Za-z0-9_-]+/?$",
+            "^/coupon/special/[A-Za-z0-9_-]+/?$"
+          ],
+          "max_discovered_links": 6
         }
       ],
       "article_paths": ["../vault_blog/ウェルトリップ/会社別/楽天トラベル/note/楽天トラベル_P_クーポン完全ガイド_SWELL_HTML.html"],
@@ -436,7 +491,14 @@
         {
           "url": "https://www.asoview.com/coupon/",
           "fetch_method": "playwright",
-          "purpose": "公式クーポン一覧"
+          "purpose": "公式クーポン一覧",
+          "discover_links": true,
+          "discovery_path_patterns": [
+            "^/coupon/[A-Za-z0-9_-]+/?$",
+            "^/special/[A-Za-z0-9_-]+/?$"
+          ],
+          "discovered_fetch_method": "playwright",
+          "max_discovered_links": 4
         }
       ],
       "official_domains": ["asoview.com"]
