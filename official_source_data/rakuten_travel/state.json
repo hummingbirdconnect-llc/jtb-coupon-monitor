@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "3732dca5c127c8fb213e24fd7ef1449bddb71bdcfb425dca325283f627aca230",
-  "last_checked_at": "2026-12-09T16:49:35.059734+09:00",
+  "observed_hash": "31a3986a5daefd68a6fc05a81bd6587b1b9879fe4c2b51470a10c5feaba3ad1f",
+  "last_checked_at": "2026-12-10T07:24:48.645723+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -13,9 +13,31 @@
       "source_role": "official_source",
       "include_in_audit": true,
       "discovered_from": "",
-      "discovered_urls": [],
+      "discovered_urls": [
+        "https://travel.rakuten.co.jp/camp/50luxday/",
+        "https://travel.rakuten.co.jp/coupon/special/matsuri/",
+        "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
+        "https://travel.rakuten.co.jp/camp/service_debut/",
+        "https://travel.rakuten.co.jp/camp/mobile/"
+      ],
       "text_chars": 3893,
       "content_hash": "a3556c1076e0deee26931b2f4cdf5dd849e21f7a659eab81e30a86e3a8ce576d"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "楽天トラベル公式トップ・大型セール発見ハブ",
+      "source_role": "discovery_hub",
+      "include_in_audit": false,
+      "discovered_from": "",
+      "discovered_urls": [
+        "https://event.travel.rakuten.co.jp/special/supersale/"
+      ],
+      "text_chars": 8463,
+      "content_hash": "9cb2c284f64780188adac36a28961ecabd98c34ebf0b4fe9600e01507de57bd7"
     },
     {
       "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
@@ -100,11 +122,53 @@
       "discovered_urls": [],
       "text_chars": 21451,
       "content_hash": "f2683bec1fc79ed3cf532c83859ee36030f48a2d0595d43ae37e684bf3c0d778"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "RaCoupon公式一覧から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://travel.rakuten.co.jp/coupon/",
+      "discovered_urls": [],
+      "text_chars": 1651,
+      "content_hash": "ddc3902396be0442eeee22a39cb1ad965be2535ecd218d82b3b3c0de75a86bc5"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/camp/service_debut/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "RaCoupon公式一覧から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://travel.rakuten.co.jp/coupon/",
+      "discovered_urls": [],
+      "text_chars": 19236,
+      "content_hash": "9ef9103a66ca5c0f7d158537517deb9083bc4c2405eb6f5257780eb1a90f80ed"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/camp/mobile/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "RaCoupon公式一覧から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://travel.rakuten.co.jp/coupon/",
+      "discovered_urls": [],
+      "text_chars": 5515,
+      "content_hash": "1babcf5904c72c9f2d558a834224686bc4f4ad93ef224240fb6b1fa38f8e3836"
     }
   ],
-  "queued_hash": "3732dca5c127c8fb213e24fd7ef1449bddb71bdcfb425dca325283f627aca230",
-  "queued_candidate_id": "rakuten_travel-3732dca5c127c8fb",
-  "queued_at": "2026-12-09T16:49:35.063827+09:00",
+  "queued_hash": "31a3986a5daefd68a6fc05a81bd6587b1b9879fe4c2b51470a10c5feaba3ad1f",
+  "queued_candidate_id": "rakuten_travel-31a3986a5daefd68",
+  "queued_at": "2026-12-10T07:24:48.649461+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-05T09:10:15.991851+09:00",
   "last_audit_candidate_id": "rakuten_travel-e686a67d16a29362",
