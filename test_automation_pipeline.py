@@ -238,6 +238,52 @@ def test_jalan_discovery_keeps_only_allowlisted_representative_pages() -> None:
     ]
 
 
+def test_discovery_allowed_hosts_allows_official_subdomain_only() -> None:
+    source = {
+        "url": "https://travel.rakuten.co.jp/",
+        "discover_links": True,
+        "discovery_allowed_hosts": [
+            "travel.rakuten.co.jp",
+            "event.travel.rakuten.co.jp",
+        ],
+        "discovery_path_patterns": [
+            r"^/special/(supersale|blackfriday)[A-Za-z0-9_-]*/?$",
+            r"^/camp/[A-Za-z0-9_-]+/?$",
+        ],
+        "max_discovered_links": 6,
+    }
+    html = """
+    <a href="https://event.travel.rakuten.co.jp/special/supersale/?l-id=top">スーパーSALE</a>
+    <a href="/camp/50luxday/?utm_source=top">5と0のつく日</a>
+    <a href="https://travel.rakuten.co.jp/special/sustainability/">サステナビリティ</a>
+    <a href="https://example.com/special/supersale/">外部サイト</a>
+    """
+
+    assert monitor._discover_official_urls(html, source) == [
+        "https://event.travel.rakuten.co.jp/special/supersale/",
+        "https://travel.rakuten.co.jp/camp/50luxday/",
+    ]
+
+
+def test_expanded_discovery_hubs_in_registry() -> None:
+    providers = {provider["id"]: provider for provider in runner.load_registry()}
+
+    jalan_sources = {s["url"]: s for s in providers["jalan"]["official_sources"]}
+    assert jalan_sources["https://www.jalan.net/theme/specialweek/"]["discover_links"] is True
+    assert jalan_sources["https://www.jalan.net/theme/otoku_10days/"]["discover_links"] is True
+
+    rakuten_sources = {s["url"]: s for s in providers["rakuten_travel"]["official_sources"]}
+    top_hub = rakuten_sources["https://travel.rakuten.co.jp/"]
+    assert top_hub["source_role"] == "discovery_hub"
+    assert top_hub["include_in_audit"] is False
+    assert "event.travel.rakuten.co.jp" in top_hub["discovery_allowed_hosts"]
+    assert rakuten_sources["https://travel.rakuten.co.jp/coupon/"]["discover_links"] is True
+
+    asoview_sources = {s["url"]: s for s in providers["asoview"]["official_sources"]}
+    assert asoview_sources["https://www.asoview.com/coupon/"]["discover_links"] is True
+    assert asoview_sources["https://www.asoview.com/coupon/"]["discovered_fetch_method"] == "playwright"
+
+
 def test_jalan_registry_uses_representative_scope_and_manual_queue() -> None:
     jalan = next(provider for provider in runner.load_registry() if provider["id"] == "jalan")
     official_urls = {source["url"] for source in jalan["official_sources"]}
