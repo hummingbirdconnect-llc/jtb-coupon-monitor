@@ -2,9 +2,9 @@
   "provider_id": "ana",
   "provider_label": "ANA（航空券のセール）",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-09T06:45:11.911954+09:00",
-  "completed_at": "2026-12-09T06:45:13.137468+09:00",
-  "official_fetched_at": "2026-12-09T06:45:13.137471+09:00",
+  "started_at": "2026-12-09T15:30:12.849770+09:00",
+  "completed_at": "2026-12-09T15:30:13.907328+09:00",
+  "official_fetched_at": "2026-12-09T15:30:13.907331+09:00",
   "source_results": [
     {
       "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
@@ -45,18 +45,16 @@
   "count_scope_label": "セール",
   "count_scope_detail": "",
   "ai_used": false,
-  "codex_audit_required": true,
+  "codex_audit_required": false,
   "wp_review_eligible": false,
-  "status": "audit_pending",
-  "change_kind": "update",
+  "status": "unchanged",
+  "change_kind": "unchanged",
+  "data_date": "2026-12-09",
+  "latest_file": "coupons_2026-12-09.json",
+  "coupon_count": 6,
   "content_hash": "080998a00cb8e4420222969feb268065542a79a9911c7ae7a4a035d5337b4b26",
-  "data_date": "2026-12-02",
-  "latest_file": "coupons_2026-12-02.json",
-  "coupon_count": 5,
-  "audit_candidate_id": "ana-080998a00cb8e442",
-  "audit_candidate_path": "codex_audit_queue/ana/ana-080998a00cb8e442.json",
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-09T06:45:13.137468+09:00"
+  "deep_dive_at": "2026-12-09T15:30:13.907328+09:00"
 }
