@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "e686a67d16a29362944c73282ed9ae8af08b13bb53742bec2e08363641f12a57",
-  "last_checked_at": "2026-12-09T16:06:43.745364+09:00",
+  "observed_hash": "3732dca5c127c8fb213e24fd7ef1449bddb71bdcfb425dca325283f627aca230",
+  "last_checked_at": "2026-12-09T16:49:35.059734+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -86,12 +86,26 @@
       "discovered_urls": [],
       "text_chars": 1922,
       "content_hash": "97289e329416c256dd606ea5032dce9b5f288709bbf72b67e3d41b7e6c034141"
+    },
+    {
+      "url": "https://event.travel.rakuten.co.jp/special/supersale/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 楽天トラベル スーパーSALE",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 21451,
+      "content_hash": "f2683bec1fc79ed3cf532c83859ee36030f48a2d0595d43ae37e684bf3c0d778"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-12-05T07:23:47.800905+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "3732dca5c127c8fb213e24fd7ef1449bddb71bdcfb425dca325283f627aca230",
+  "queued_candidate_id": "rakuten_travel-3732dca5c127c8fb",
+  "queued_at": "2026-12-09T16:49:35.063827+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-05T09:10:15.991851+09:00",
   "last_audit_candidate_id": "rakuten_travel-e686a67d16a29362",
   "processed_hash": "e686a67d16a29362944c73282ed9ae8af08b13bb53742bec2e08363641f12a57",
