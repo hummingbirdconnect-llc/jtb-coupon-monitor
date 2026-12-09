@@ -3,7 +3,7 @@
   "site": "トリップブッキング",
   "provider": "agoda",
   "url": "https://tripbooking.jp/agoda-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [],
   "post_id": 1472
@@ -12,7 +12,7 @@
   "site": "トリップブッキング",
   "provider": "expedia",
   "url": "https://tripbooking.jp/expedia-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [],
   "post_id": 642
@@ -21,7 +21,7 @@
   "site": "トリップブッキング",
   "provider": "hotels",
   "url": "https://tripbooking.jp/hotels-com-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -55,7 +55,7 @@
   "site": "トリップブッキング",
   "provider": "tripcom",
   "url": "https://tripbooking.jp/tripcom-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [],
   "post_id": 241
@@ -64,7 +64,7 @@
   "site": "ウェルトリップ",
   "provider": "activityjapan",
   "url": "https://travel.hb-connect.co.jp/activityjapan-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -79,7 +79,7 @@
   "site": "ウェルトリップ",
   "provider": "asoview",
   "url": "https://travel.hb-connect.co.jp/asoview-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -144,7 +144,7 @@
   "site": "ウェルトリップ",
   "provider": "his",
   "url": "https://travel.hb-connect.co.jp/his-couponcode/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -212,6 +212,12 @@
     "title": "【オンライン予約限定】東北・新潟発 海外ツアーをご予約で1グループあたり1,000円引き",
     "basis": "コード一致",
     "code": "th76kruugwmelntg"
+   },
+   {
+    "key": "his/ef419153a177-b6265b",
+    "title": "2・3月出発限定 3名以上の予約がお得！1グループ5,000円引き",
+    "basis": "コード一致",
+    "code": "kyu1vbzjjvkvpvhw"
    }
   ],
   "post_id": 4954
@@ -220,7 +226,7 @@
   "site": "ウェルトリップ",
   "provider": "ikkyu",
   "url": "https://travel.hb-connect.co.jp/ikyu-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [],
   "post_id": 2502
@@ -229,7 +235,7 @@
   "site": "ウェルトリップ",
   "provider": "jalpack",
   "url": "https://travel.hb-connect.co.jp/jal-pack-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -254,7 +260,7 @@
   "site": "ウェルトリップ",
   "provider": "jalan_activity",
   "url": "https://travel.hb-connect.co.jp/jalan-activity-coupons/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [],
   "post_id": 1806
@@ -263,7 +269,7 @@
   "site": "ウェルトリップ",
   "provider": "jalan",
   "url": "https://travel.hb-connect.co.jp/jalan-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -283,7 +289,7 @@
   "site": "ウェルトリップ",
   "provider": "jr_tokai_tours",
   "url": "https://travel.hb-connect.co.jp/jr-tokai-tours-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [],
   "post_id": 3680
@@ -292,7 +298,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -577,6 +583,11 @@
     "code": "nagam"
    },
    {
+    "key": "jtb/2612kyushukumamoto",
+    "title": "熊本ふっこう応援割＜第2弾＞",
+    "basis": "名称一致"
+   },
+   {
     "key": "jtb/2607jalka",
     "title": "＜9～3月出発＞【往復JAL/JAC便利用限定】鹿児島県離島のツアーで使える割引クーポン",
     "basis": "コード一致",
@@ -725,12 +736,6 @@
     "title": "海外航空券+ホテルで使えるグアム・サイパン・パラオ行き割引クーポン【ユナイテッド航空対象】",
     "basis": "コード一致",
     "code": "2610c1"
-   },
-   {
-    "key": "jtb/2609oz",
-    "title": "【韓国観光公社協賛！】韓国で使える！海外ツアールックJTBMySTYLE割引クーポン【アシアナ航空(OZ)対象】",
-    "basis": "コード一致",
-    "code": "2609b1"
    },
    {
     "key": "jtb/2607ke2",
@@ -895,7 +900,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-first-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "未取得",
   "matches": []
  },
@@ -903,7 +908,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-shinkansen-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1009,6 +1014,11 @@
     "code": "zskmm"
    },
    {
+    "key": "jtb/2612kyushukumamoto",
+    "title": "熊本ふっこう応援割＜第2弾＞",
+    "basis": "名称一致"
+   },
+   {
     "key": "jtb/2609kyushumiyazaki",
     "title": "九州ふっこう応援割 みやざきキャンペーン",
     "basis": "コード一致",
@@ -1021,7 +1031,7 @@
   "site": "ウェルトリップ",
   "provider": "klook",
   "url": "https://travel.hb-connect.co.jp/klook-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "未取得",
   "matches": []
  },
@@ -1029,7 +1039,7 @@
   "site": "ウェルトリップ",
   "provider": "knt",
   "url": "https://travel.hb-connect.co.jp/knt-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1054,7 +1064,7 @@
   "site": "ウェルトリップ",
   "provider": "rakuten_travel",
   "url": "https://travel.hb-connect.co.jp/rakuten-travel-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1079,7 +1089,7 @@
   "site": "ウェルトリップ",
   "provider": "skypack_tours",
   "url": "https://travel.hb-connect.co.jp/skypaktours-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1101,7 +1111,7 @@
   "site": "ウェルトリップ",
   "provider": "toku",
   "url": "https://travel.hb-connect.co.jp/tocoo-travel-coupons/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "未取得",
   "matches": []
  },
@@ -1109,7 +1119,7 @@
   "site": "ウェルトリップ",
   "provider": "yumeyado",
   "url": "https://travel.hb-connect.co.jp/yumeyado-coupons/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1124,7 +1134,7 @@
   "site": "屋久島ファン",
   "provider": "his",
   "url": "https://yakushima.fun/his-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1186,7 +1196,7 @@
   "site": "屋久島ファン",
   "provider": "hotels",
   "url": "https://yakushima.fun/hotels-com-couponcode/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1214,7 +1224,7 @@
   "site": "屋久島ファン",
   "provider": "jamjam",
   "url": "https://yakushima.fun/jamjamtour-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [],
   "post_id": 56283
@@ -1223,7 +1233,7 @@
   "site": "屋久島ファン",
   "provider": "jtb",
   "url": "https://yakushima.fun/jtb-first/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1831,7 +1841,7 @@
   "site": "屋久島ファン",
   "provider": "knt",
   "url": "https://yakushima.fun/knt-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1866,7 +1876,7 @@
   "site": "屋久島ファン",
   "provider": "orion_tour",
   "url": "https://yakushima.fun/orion-tour/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -1881,7 +1891,7 @@
   "site": "屋久島ファン",
   "provider": "rurubu_travel",
   "url": "https://yakushima.fun/rurubu-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -2383,7 +2393,7 @@
   "site": "屋久島ファン",
   "provider": "yahoo_travel",
   "url": "https://yakushima.fun/yahoo-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
@@ -2398,7 +2408,7 @@
   "site": "屋久島ファン",
   "provider": "yukoyuko",
   "url": "https://yakushima.fun/yukoyuko-coupon/",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "照合済み",
   "matches": [
    {
