@@ -1,0 +1,98 @@
+{
+  "completed_at": "2026-12-10T07:42:13.140240+09:00",
+  "scope": "all",
+  "provider_count": 1,
+  "error_count": 0,
+  "error_provider_ids": [],
+  "needs_review_count": 0,
+  "needs_review_provider_ids": [],
+  "codex_audit_candidate_count": 1,
+  "codex_audit_candidates": [
+    {
+      "candidate_id": "asoview-4d78a3f50223782a",
+      "provider_id": "asoview",
+      "candidate_path": "codex_audit_queue/asoview/asoview-4d78a3f50223782a.json",
+      "change_kind": "update",
+      "status": "audit_pending"
+    }
+  ],
+  "wp_review_eligible_provider_ids": [],
+  "summaries": [
+    {
+      "provider_id": "asoview",
+      "provider_label": "アソビュー",
+      "check_type": "official_page_candidate",
+      "started_at": "2026-12-10T07:42:06.880730+09:00",
+      "completed_at": "2026-12-10T07:42:13.099649+09:00",
+      "official_fetched_at": "2026-12-10T07:42:13.099655+09:00",
+      "source_results": [
+        {
+          "url": "https://www.asoview.com/coupon/",
+          "ok": true,
+          "status_code": 200,
+          "fetch_method": "playwright",
+          "error": "",
+          "purpose": "公式クーポン一覧",
+          "source_role": "official_source",
+          "include_in_audit": true,
+          "discovered_from": "",
+          "discovered_urls": [
+            "https://www.asoview.com/coupon/login"
+          ],
+          "text_chars": 796,
+          "content_hash": "64df29eafcd542edc29fde8e3e5c0095c0940f3375cae927920755da0869afe6"
+        },
+        {
+          "url": "https://www.asoview.com/brand/202612_flashsale/",
+          "ok": true,
+          "status_code": 200,
+          "fetch_method": "html",
+          "error": "",
+          "purpose": "候補から追加: アソビュー！フラッシュセール",
+          "source_role": "hint_added",
+          "include_in_audit": true,
+          "discovered_from": "",
+          "discovered_urls": [],
+          "text_chars": 1182,
+          "content_hash": "2c4fcc4ab2fcd9aa30ddaeb241fe98a0d4fc2629403f62da5c7e66df8ac1fe3c"
+        },
+        {
+          "url": "https://www.asoview.com/coupon/login",
+          "ok": true,
+          "status_code": 200,
+          "fetch_method": "playwright",
+          "error": "",
+          "purpose": "公式クーポン一覧から発見",
+          "source_role": "representative_discovered",
+          "include_in_audit": true,
+          "discovered_from": "https://www.asoview.com/coupon/",
+          "discovered_urls": [],
+          "text_chars": 290,
+          "content_hash": "6bb02621d63904ae7c43f6644803c22b1ee728d4280df02637ff8ffaa9d10624"
+        }
+      ],
+      "failed_source_count": 0,
+      "configured_source_count": 2,
+      "hint_source_count": 1,
+      "discovered_source_count": 1,
+      "audit_source_count": 3,
+      "manual_source_count": 0,
+      "coverage_scope": "all_confirmed_deals",
+      "count_scope_label": "クーポン",
+      "count_scope_detail": "",
+      "ai_used": false,
+      "codex_audit_required": true,
+      "wp_review_eligible": false,
+      "status": "audit_pending",
+      "change_kind": "update",
+      "content_hash": "4d78a3f50223782a6fd9ad3b81fd74345299f5d996ef8040e242d70164a8cba3",
+      "data_date": "2026-12-04",
+      "latest_file": "coupons_2026-12-04.json",
+      "coupon_count": 22,
+      "audit_candidate_id": "asoview-4d78a3f50223782a",
+      "audit_candidate_path": "codex_audit_queue/asoview/asoview-4d78a3f50223782a.json",
+      "error": "",
+      "freshness_status": "stale"
+    }
+  ]
+}

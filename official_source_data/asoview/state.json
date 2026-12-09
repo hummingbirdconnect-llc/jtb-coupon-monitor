@@ -1,7 +1,7 @@
 {
   "provider_id": "asoview",
-  "observed_hash": "4c153e4ea730501acb7237ba5f688db2c6c03a5879c0e88a7b67719a4ccd08b4",
-  "last_checked_at": "2026-12-10T07:24:54.198281+09:00",
+  "observed_hash": "4d78a3f50223782a6fd9ad3b81fd74345299f5d996ef8040e242d70164a8cba3",
+  "last_checked_at": "2026-12-10T07:42:13.100224+09:00",
   "sources": [
     {
       "url": "https://www.asoview.com/coupon/",
@@ -20,6 +20,20 @@
       "content_hash": "64df29eafcd542edc29fde8e3e5c0095c0940f3375cae927920755da0869afe6"
     },
     {
+      "url": "https://www.asoview.com/brand/202612_flashsale/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: アソビュー！フラッシュセール",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 1182,
+      "content_hash": "2c4fcc4ab2fcd9aa30ddaeb241fe98a0d4fc2629403f62da5c7e66df8ac1fe3c"
+    },
+    {
       "url": "https://www.asoview.com/coupon/login",
       "ok": true,
       "status_code": 200,
@@ -34,9 +48,9 @@
       "content_hash": "6bb02621d63904ae7c43f6644803c22b1ee728d4280df02637ff8ffaa9d10624"
     }
   ],
-  "queued_hash": "4c153e4ea730501acb7237ba5f688db2c6c03a5879c0e88a7b67719a4ccd08b4",
-  "queued_candidate_id": "asoview-4c153e4ea730501a",
-  "queued_at": "2026-12-10T07:24:54.198929+09:00",
+  "queued_hash": "4d78a3f50223782a6fd9ad3b81fd74345299f5d996ef8040e242d70164a8cba3",
+  "queued_candidate_id": "asoview-4d78a3f50223782a",
+  "queued_at": "2026-12-10T07:42:13.101002+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-04T09:12:46.128578+09:00",
   "last_audit_candidate_id": "asoview-5f71f2f9f4243ee0",
