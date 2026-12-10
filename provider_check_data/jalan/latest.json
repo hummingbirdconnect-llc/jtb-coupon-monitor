@@ -2,9 +2,9 @@
   "provider_id": "jalan",
   "provider_label": "じゃらん",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-10T07:24:28.344239+09:00",
-  "completed_at": "2026-12-10T07:24:40.762249+09:00",
-  "official_fetched_at": "2026-12-10T07:24:40.762256+09:00",
+  "started_at": "2026-12-10T16:05:34.660880+09:00",
+  "completed_at": "2026-12-10T16:05:50.334556+09:00",
+  "official_fetched_at": "2026-12-10T16:05:50.334563+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -238,16 +238,14 @@
   "count_scope_label": "代表クーポン",
   "count_scope_detail": "代表的な公式クーポンページのみ。個別宿クーポン約1,000件は集計対象外。",
   "ai_used": false,
-  "codex_audit_required": true,
+  "codex_audit_required": false,
   "wp_review_eligible": false,
-  "status": "audit_pending",
-  "change_kind": "update",
+  "status": "unchanged",
+  "change_kind": "unchanged",
+  "data_date": "2026-12-10",
+  "latest_file": "coupons_2026-12-10.json",
+  "coupon_count": 23,
   "content_hash": "e297c59b7df3124a441fc4afa72ed34c5b2b5b7289116a8d68ba8f8d8154af6f",
-  "data_date": "2026-12-05",
-  "latest_file": "coupons_2026-12-05.json",
-  "coupon_count": 12,
-  "audit_candidate_id": "jalan-e297c59b7df3124a",
-  "audit_candidate_path": "codex_audit_queue/jalan/jalan-e297c59b7df3124a.json",
   "error": "",
-  "freshness_status": "stale"
+  "freshness_status": "fresh"
 }
