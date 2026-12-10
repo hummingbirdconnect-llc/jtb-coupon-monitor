@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T16:06+09:00",
- "source_generated_at": "2026-12-10 16:06 JST",
+ "generated_at": "2026-12-11T07:23+09:00",
+ "source_generated_at": "2026-12-11 07:23 JST",
  "id": "jalan",
  "会社": "じゃらん",
  "段": "主力",
@@ -12,9 +12,14 @@
  ],
  "状態": "点検漏れ",
  "最後に確かめた時刻": "2026-12-10T23:59+09:00",
- "公式を取得した時刻": "2026-12-10T16:05:50.334563+09:00",
+ "公式を取得した時刻": "",
  "データの日付": "2026-12-10",
  "点検漏れ": [
+  {
+   "種類": "取得の失敗",
+   "いつから": "",
+   "内容": "HTTP 503; Playwright HTTP 503; HTTP 503; Playwright HTTP 503; HTTP 503; Playwright HTTP 503; HTTP 503; Playwright HTTP 503; HTTP 503; Playwright HTTP 503; HTTP 503; Playwright HTTP 503; HTTP 503; Playwright HTTP 503; HTTP 503; Playwright HTTP 503"
+  },
   {
    "種類": "判定待ちの券",
    "いつから": "",

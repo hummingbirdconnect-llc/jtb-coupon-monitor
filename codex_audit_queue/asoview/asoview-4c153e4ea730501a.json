@@ -4,7 +4,7 @@
   "provider_id": "asoview",
   "provider_label": "アソビュー",
   "change_kind": "update",
-  "fetched_at": "2026-12-10T07:24:54.198294+09:00",
+  "fetched_at": "2026-12-11T07:23:27.697485+09:00",
   "content_hash": "4c153e4ea730501acb7237ba5f688db2c6c03a5879c0e88a7b67719a4ccd08b4",
   "data_dir": "official_coupon_data/asoview",
   "official_domains": [
@@ -51,7 +51,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から10%OFF。12/15 (JST)まで有効。値引き上限1,000円",
+      "conditions": "12/15 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -59,8 +59,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "名古屋おでかけ特集クーポン 第3弾 表示価格から10%OFF 12/15 (JST)まで有効 値引き上限1,000円",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "名古屋おでかけ特集クーポン 第3弾 表示価格から10%OFF 12/15 (JST)まで有効 値引き上限1,000円 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-f6e70cb0f9362237",
@@ -72,7 +72,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "1人あたり100円OFF。12/25 (JST)まで有効",
+      "conditions": "12/25 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -80,8 +80,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "ナイトペアチケットで使える100円OFFクーポン 1人あたり、100円OFF 12/25 (JST)まで有効",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "ナイトペアチケットで使える100円OFFクーポン 1人あたり、100円OFF 12/25 (JST)まで有効 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-d38367ec80fe7777",
@@ -93,7 +93,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から30%OFF。12/31 (JST)まで有効",
+      "conditions": "12/31 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -101,8 +101,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "【第2弾】やまぐちのアソビ新発見割2026 30%OFFクーポン 表示価格から30%OFF 12/31 (JST)まで有効",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "【第2弾】やまぐちのアソビ新発見割2026 30%OFFクーポン 表示価格から30%OFF 12/31 (JST)まで有効 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-9241ba7390e436bf",
@@ -114,7 +114,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から最大30%OFF。12/31 (JST)まで有効。値引き上限10,000円",
+      "conditions": "12/31 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -122,8 +122,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "【12月】「千葉遊び尽くし！応援割 26」平日30%OFF/休日10%OFFクーポン 表示価格から最大30%OFF 12/31 (JST)まで有効 値引き上限10,000円",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "【12月】「千葉遊び尽くし！応援割 26」平日30%OFF/休日10%OFFクーポン 表示価格から最大30%OFF 12/31 (JST)まで有効 値引き上限10,000円 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-b0a39fcbd33b4558",
@@ -135,7 +135,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から3%OFF。12/31 (JST)まで有効",
+      "conditions": "12/31 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -143,8 +143,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "神戸須磨シーワールド 3%OFFクーポン 表示価格から3%OFF 12/31 (JST)まで有効",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "神戸須磨シーワールド 3%OFFクーポン 表示価格から3%OFF 12/31 (JST)まで有効 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-cef5f41e38340f6c",
@@ -156,7 +156,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から8%OFF。3/31 (JST)まで有効",
+      "conditions": "3/31 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -164,8 +164,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "【アソビュー限定】OKINAWAフルーツランドクーポン 表示価格から8%OFF 3/31 (JST)まで有効",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "【アソビュー限定】OKINAWAフルーツランドクーポン 表示価格から8%OFF 3/31 (JST)まで有効 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-3fc0667552369bcd",
@@ -177,7 +177,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から2,000円OFF。3/31 (JST)まで有効",
+      "conditions": "3/31 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -185,8 +185,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "AANC_エクストリームふくしま2026 表示価格から2,000円OFF 3/31 (JST)まで有効",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "AANC_エクストリームふくしま2026 表示価格から2,000円OFF 3/31 (JST)まで有効 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-f20f649a53555818",
@@ -198,7 +198,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から5%OFF。6/30 (JST)まで有効",
+      "conditions": "6/30 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -206,8 +206,8 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "【超得割！チケット限定】新江ノ島水族館 5％OFFクーポン 表示価格から5%OFF 6/30 (JST)まで有効",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "【超得割！チケット限定】新江ノ島水族館 5％OFFクーポン 表示価格から5%OFF 6/30 (JST)まで有効 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-1ea6f776da88f682",
@@ -219,7 +219,7 @@
       "stock_status": "配布中",
       "booking_period": "",
       "travel_period": "",
-      "conditions": "表示価格から500円OFF。12/31 (JST)まで有効",
+      "conditions": "12/31 (JST)まで有効（年の記載なし）。ログインして獲得",
       "coupon_codes": [],
       "detail_url": "https://www.asoview.com/coupon/",
       "source_url": "https://www.asoview.com/coupon/",
@@ -227,8 +227,29 @@
       "fetch_method": "codex-scheduled-audit",
       "confidence": "high",
       "classification": "conditional",
-      "evidence_quote": "【対象チケット限定】ニンジャ☆パーク1日フリーパス 500円引き 表示価格から500円OFF 12/31 (JST)まで有効",
-      "official_fetched_at": "2026-12-04T09:12:46.127727+09:00"
+      "evidence_quote": "【対象チケット限定】ニンジャ☆パーク1日フリーパス 500円引き 表示価格から500円OFF 12/31 (JST)まで有効 クーポンを獲得する",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
+    },
+    {
+      "id": "asoview-0ebf75a85f1a784a",
+      "title": "アソビュー！フラッシュセール",
+      "category": "points",
+      "type": "points",
+      "display_type": "campaign",
+      "discount": "お支払い金額の10%分",
+      "stock_status": "配布中",
+      "booking_period": "",
+      "travel_period": "",
+      "conditions": "期間 2026年12月10日（木）0:00 〜 12月15日（火）23:59 のご購入。アソビュー！会員（要ログイン）が対象。エントリー不要。通常のポイントに加えて上乗せ分（お支払い金額の10%分）を付与",
+      "coupon_codes": [],
+      "detail_url": "https://www.asoview.com/brand/202612_flashsale/",
+      "source_url": "https://www.asoview.com/brand/202612_flashsale/",
+      "source_type": "official_codex_audit",
+      "fetch_method": "codex-scheduled-audit",
+      "confidence": "high",
+      "classification": "conditional",
+      "evidence_quote": "キャンペーン名 アソビュー！フラッシュセール 期間 2026年12月10日（木）0:00 〜 12月15日（火）23:59 のご購入 対象 アソビュー！会員（要ログイン）が対象です。 本ページに掲載している対象施設のチケット・プランは、すべて対象です。 アソビュー！のサイト・アプリでご購入いただいたチケットが対象です。施設窓口・施設公式サイト等でのご購入は対象外です。 ポイント還元 エントリー不要。通常のポイントに加えて、上乗せ分（お支払い金額の10%分）を付与します。",
+      "official_fetched_at": "2026-12-10T09:11:40.499317+09:00"
     },
     {
       "id": "asoview-5954b3703a0c499b",
