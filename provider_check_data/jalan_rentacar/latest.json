@@ -2,9 +2,9 @@
   "provider_id": "jalan_rentacar",
   "provider_label": "じゃらんレンタカー",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-10T06:45:15.473303+09:00",
-  "completed_at": "2026-12-10T06:45:16.036922+09:00",
-  "official_fetched_at": "2026-12-10T06:45:16.036928+09:00",
+  "started_at": "2026-12-10T15:30:16.097162+09:00",
+  "completed_at": "2026-12-10T15:30:16.530617+09:00",
+  "official_fetched_at": "2026-12-10T15:30:16.530622+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/rentacar/coupons/",
@@ -42,5 +42,5 @@
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-10T06:45:16.036922+09:00"
+  "deep_dive_at": "2026-12-10T15:30:16.530617+09:00"
 }
