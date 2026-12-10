@@ -583,9 +583,16 @@
     "code": "nagam"
    },
    {
-    "key": "jtb/2612kyushukumamoto",
-    "title": "熊本ふっこう応援割＜第2弾＞",
-    "basis": "名称一致"
+    "key": "jtb/2612miyazaki",
+    "title": "ひなタビみやざき宿泊キャンペーン【第2期】",
+    "basis": "コード一致",
+    "code": "zsmiy"
+   },
+   {
+    "key": "jtb/2609kyushukagoshima",
+    "title": "鹿児島ふっこう応援割",
+    "basis": "コード一致",
+    "code": "zskgo"
    },
    {
     "key": "jtb/2607jalka",
@@ -1014,15 +1021,16 @@
     "code": "zskmm"
    },
    {
-    "key": "jtb/2612kyushukumamoto",
-    "title": "熊本ふっこう応援割＜第2弾＞",
-    "basis": "名称一致"
-   },
-   {
     "key": "jtb/2609kyushumiyazaki",
     "title": "九州ふっこう応援割 みやざきキャンペーン",
     "basis": "コード一致",
     "code": "ztmyz"
+   },
+   {
+    "key": "jtb/2612miyazaki",
+    "title": "ひなタビみやざき宿泊キャンペーン【第2期】",
+    "basis": "コード一致",
+    "code": "zsmiy"
    }
   ],
   "post_id": 5777
@@ -1068,7 +1076,7 @@
   "status": "照合済み",
   "matches": [
    {
-    "key": "rakuten_travel/lead-a1e489f819933edb77be",
+    "key": "rakuten_travel/rakuten_travel-4f59ad53dfdc5969",
     "title": "楽天トラベル スーパーSALE",
     "basis": "名称一致"
    },
