@@ -4,7 +4,7 @@
   {
    "site": "welltrip",
    "name": "ウェルトリップ",
-   "checked_at": "2026-12-10T15:49:05+09:00",
+   "checked_at": "2026-12-11T07:05:51+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -38,12 +38,14 @@
      "post_id": 700,
      "title": "楽天トラベル クーポン一覧｜配布中の10,000円割引の条件も解説！",
      "url": "https://travel.hb-connect.co.jp/rakuten-travel-coupon/",
-     "modified": "2026-12-10T11:48:34+09:00",
+     "modified": "2026-12-10T20:21:21+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-08T22:16:13+09:00",
+      "changed_at": "2026-12-10T20:19:13+09:00",
       "fields": [
-       "予約・利用期間"
+       "予約・利用期間",
+       "割引・利用金額",
+       "配布枚数"
       ]
      },
      "job": {
@@ -1031,7 +1033,7 @@
   {
    "site": "yakushimafan",
    "name": "屋久島ファン",
-   "checked_at": "2026-12-10T15:49:05+09:00",
+   "checked_at": "2026-12-11T07:05:51+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
