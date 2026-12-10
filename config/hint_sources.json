@@ -23,7 +23,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-17_web080620.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-10T07:24:48.645723+09:00"
+      "last_check_seen": "2026-12-11T07:23:21.951560+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -47,7 +47,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/jalan/hints_2026-11-18_web080624.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-10T07:24:40.763438+09:00"
+      "last_check_seen": "2026-12-10T16:05:50.336343+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -58,7 +58,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-10T07:24:48.645723+09:00"
+      "last_check_seen": "2026-12-11T07:23:21.951560+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -69,7 +69,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20_web080631.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-10T07:24:48.645723+09:00"
+      "last_check_seen": "2026-12-11T07:23:21.951560+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -80,7 +80,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-10T07:24:48.645723+09:00"
+      "last_check_seen": "2026-12-11T07:23:21.951560+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -91,7 +91,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22_web080626.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-10T07:24:48.645723+09:00"
+      "last_check_seen": "2026-12-11T07:23:21.951560+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -102,7 +102,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-09.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-10T07:24:48.645723+09:00"
+      "last_check_seen": "2026-12-11T07:23:21.951560+09:00"
     },
     {
       "provider_id": "asoview",
@@ -110,9 +110,11 @@
       "title": "アソビュー！フラッシュセール",
       "added_on": "2026-12-10",
       "expires_on": "2026-12-10",
-      "active": true,
+      "active": false,
       "from_hint_file": "discovery_hints/asoview/hints_2026-12-10.json",
-      "fail_streak": 0
+      "fail_streak": 0,
+      "deactivated_on": "2026-12-11",
+      "deactivated_reason": "期限切れ"
     }
   ]
 }
