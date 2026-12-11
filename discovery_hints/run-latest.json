@@ -1,10 +1,10 @@
 {
-  "completed_at": "2026-12-11T07:38:38.086636+09:00",
+  "completed_at": "2026-12-12T07:39:51.616115+09:00",
   "scope": "codex-auto",
   "provider_count": 13,
-  "error_count": 2,
-  "candidate_count": 21,
-  "new_count": 1,
+  "error_count": 3,
+  "candidate_count": 26,
+  "new_count": 6,
   "results": [
     {
       "provider_id": "his",
@@ -13,7 +13,7 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/his/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/his/hints_2026-12-12.json"
     },
     {
       "provider_id": "jtb",
@@ -22,7 +22,7 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/jtb/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/jtb/hints_2026-12-12.json"
     },
     {
       "provider_id": "knt",
@@ -31,34 +31,34 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/knt/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/knt/hints_2026-12-12.json"
     },
     {
       "provider_id": "jalpack",
       "provider_label": "JALパック",
-      "status": "ok",
-      "error": "",
+      "status": "error",
+      "error": "新規候補の公式PDFが403。既知施策は監視データで照合。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalpack/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/jalpack/hints_2026-12-12.json"
     },
     {
       "provider_id": "jalan",
       "provider_label": "じゃらん",
       "status": "error",
-      "error": "保存ページ取得省略（robots.txt HTTP 503）。監視データは2026-12-10。新施策を確認できず。",
+      "error": "検索で発見した宿クーポンの保存証拠なし。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalan/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/jalan/hints_2026-12-12.json"
     },
     {
       "provider_id": "rakuten_travel",
       "provider_label": "楽天トラベル",
       "status": "ok",
       "error": "",
-      "candidate_count": 0,
-      "new_count": 0,
-      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-11.json"
+      "candidate_count": 5,
+      "new_count": 5,
+      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-12.json"
     },
     {
       "provider_id": "ikkyu",
@@ -67,7 +67,7 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/ikkyu/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/ikkyu/hints_2026-12-12.json"
     },
     {
       "provider_id": "yahoo_travel",
@@ -76,7 +76,7 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-12.json"
     },
     {
       "provider_id": "asoview",
@@ -85,7 +85,7 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/asoview/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/asoview/hints_2026-12-12.json"
     },
     {
       "provider_id": "tobu_top_tours",
@@ -94,7 +94,7 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-12.json"
     },
     {
       "provider_id": "booking",
@@ -103,7 +103,7 @@
       "error": "",
       "candidate_count": 1,
       "new_count": 1,
-      "hints_file": "discovery_hints/booking/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/booking/hints_2026-12-12.json"
     },
     {
       "provider_id": "rurubu_travel",
@@ -112,16 +112,16 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-12.json"
     },
     {
       "provider_id": "klook",
       "provider_label": "Klook",
       "status": "error",
-      "error": "公開SALEページは台湾対象の表示。日本向け新施策の期間・金額を確認できず。",
+      "error": "新規候補の公式ページが403。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/klook/hints_2026-12-11.json"
+      "hints_file": "discovery_hints/klook/hints_2026-12-12.json"
     }
   ]
 }
