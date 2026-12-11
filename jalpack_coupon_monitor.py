@@ -23,7 +23,7 @@ import time
 from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -148,6 +148,17 @@ OFFICIAL_SOURCES = [
         fallback_conditions=("JALカード会員", "専用ページからのWEB予約"),
     ),
 ]
+
+# ふるさと応援特集（地域ごとの5ページ。1ページに複数の券が並ぶので、券ごとに1行にする）
+FURUSATO_BASE = "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/"
+FURUSATO_PAGES = [
+    ("北海道", FURUSATO_BASE),
+    ("東北・北陸・関東", FURUSATO_BASE + "thu.html"),
+    ("関西・南紀・中部・甲信越", FURUSATO_BASE + "kas.html"),
+    ("四国・中国", FURUSATO_BASE + "ssy.html"),
+    ("九州・沖縄", FURUSATO_BASE + "kyu.html"),
+]
+FURUSATO_CATEGORY = "ふるさと応援"
 
 END_PATTERNS = [
     "終了いたしました",
@@ -435,6 +446,79 @@ def parse_official_source(rule, html, fetch_method):
     )
 
 
+def parse_furusato_page(area, page_url, html, fetch_method):
+    """見出し「JALふるさと応援割 …」と「詳細はこちら」を持つ枠を、1件の券として読む。"""
+    soup = BeautifulSoup(html, "html.parser")
+    for tag in soup(["script", "style", "noscript"]):
+        tag.decompose()
+
+    coupons = []
+    seen = set()
+    for heading in soup.find_all(["h3", "h4", "h5", "h6"]):
+        title = normalize_space(heading.get_text(" ", strip=True))
+        if not title.startswith("JALふるさと応援割"):
+            continue
+        card, link = heading.parent, None
+        while card is not None and link is None:
+            headings = [
+                h for h in card.find_all(["h3", "h4", "h5", "h6"])
+                if normalize_space(h.get_text(" ", strip=True)).startswith("JALふるさと応援割")
+            ]
+            if len(headings) > 1:  # 隣の券まで広がったら、この券にはリンクが無い
+                break
+            link = next((a for a in card.find_all("a", href=True) if "詳細" in a.get_text()), None)
+            if link is None:
+                card = card.parent
+        if link is None or card is None:
+            continue
+        text = normalize_space(card.get_text(" ", strip=True))
+        detail_url = urljoin(page_url, link["href"])
+        key = hashlib.sha1(f"{detail_url}|{title}".encode("utf-8")).hexdigest()[:12]
+        if key in seen:
+            continue
+        seen.add(key)
+
+        before_period = text.split("対象期間", 1)[0]
+        amount = re.search(
+            r"(?:最大\s*)?[0-9,]+円(?:分)?\s*(?:助成|割引|OFF|引き)[^対]{0,12}?(?:（[^）]*）)?"
+            r"|限定[^対]{0,40}?(?:購入可能|プレゼント)(?:（[^）]*）)?",
+            before_period,
+        )
+        period = re.search(r"対象期間\s*[：:]\s*(.+?)(?=\s*利用条件|\s*詳細はこちら|$)", text)
+        condition = re.search(r"利用条件\s*[：:]\s*(.+?)(?=\s*詳細はこちら|$)", text)
+        coupon = base_coupon(
+            coupon_id=f"jalpack-furusato-{key}",
+            category=FURUSATO_CATEGORY,
+            title=title,
+            discount=normalize_space(amount.group(0)) if amount else "",
+            product_type="JALダイナミックパッケージ",
+            booking_period="",
+            travel_period=normalize_space(period.group(1)) if period else "",
+            coupon_codes=extract_codes(text),
+            conditions=[f"掲載地域: {area}"] + ([normalize_space(condition.group(1))] if condition else []),
+            source_url=detail_url,
+            source_type="official_html",
+            fetch_method=fetch_method,
+            stock_status=status_from_text(text),
+            confidence="high" if amount and period else "medium",
+            placement_hint="ふるさと応援割の一覧",
+            notes=[] if amount else ["割引額を公式HTMLから自動抽出できませんでした"],
+        )
+        coupon["area"] = area
+        coupon["source_page"] = page_url
+        coupons.append(coupon)
+    return coupons
+
+
+def previous_furusato(page_url):
+    """読めなかったページの券は前回の分を残す（取得の失敗を「消失」にしない）。"""
+    files = sorted(DATA_DIR.glob("coupons_*.json"))
+    if not files:
+        return []
+    with open(files[-1], "r", encoding="utf-8") as f:
+        return [c for c in json.load(f) if c.get("source_page") == page_url]
+
+
 def scrape_official_sources(timeout, fetch_method):
     coupons = []
     failures = []
@@ -464,6 +548,29 @@ def scrape_official_sources(timeout, fetch_method):
                     "error": str(exc),
                 })
                 print(f"  ⚠️ 取得失敗: {exc}")
+            time.sleep(1)
+
+        # 固定ページが1件も読めない回は、ふるさと応援だけで保存しない
+        for area, page_url in (FURUSATO_PAGES if coupons else []):
+            title = f"ふるさと応援特集（{area}）"
+            print(f"📡 [公式] {title}: {page_url}")
+            try:
+                if fetch_method == "chrome":
+                    html = fetch_official_html_with_chrome(chrome[1], page_url, timeout)
+                    method_used = fetch_method
+                else:
+                    html = fetch_official_html(page_url, timeout)
+                    method_used = "requests"
+                found = parse_furusato_page(area, page_url, html, method_used)
+                if not found:
+                    raise ValueError("券の枠が1件も読めませんでした")
+                coupons.extend(found)
+                print(f"  ✅ 取得: {len(found)}件")
+            except Exception as exc:
+                kept = previous_furusato(page_url)
+                coupons.extend(kept)
+                failures.append({"title": title, "url": page_url, "method": fetch_method, "error": str(exc)})
+                print(f"  ⚠️ 取得失敗（前回の{len(kept)}件を残す）: {exc}")
             time.sleep(1)
     finally:
         if chrome:
