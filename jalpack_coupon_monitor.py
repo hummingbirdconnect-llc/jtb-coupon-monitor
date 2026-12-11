@@ -562,6 +562,15 @@ def scrape_official_sources(timeout, fetch_method):
                     html = fetch_official_html(page_url, timeout)
                     method_used = "requests"
                 found = parse_furusato_page(area, page_url, html, method_used)
+                for _ in range(2):  # 読み込みの途中で返ることがあるので、0件なら少し待って読み直す
+                    if found:
+                        break
+                    time.sleep(5)
+                    if fetch_method == "chrome":
+                        html = fetch_official_html_with_chrome(chrome[1], page_url, timeout)
+                    else:
+                        html = fetch_official_html(page_url, timeout)
+                    found = parse_furusato_page(area, page_url, html, method_used)
                 if not found:
                     raise ValueError("券の枠が1件も読めませんでした")
                 coupons.extend(found)
