@@ -2,9 +2,9 @@
   "provider_id": "jalan",
   "provider_label": "じゃらん",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-11T16:06:13.465215+09:00",
-  "completed_at": "2026-12-11T16:06:31.162464+09:00",
-  "official_fetched_at": "2026-12-11T16:06:31.162470+09:00",
+  "started_at": "2026-12-12T07:23:32.632841+09:00",
+  "completed_at": "2026-12-12T07:23:49.645940+09:00",
+  "official_fetched_at": "2026-12-12T07:23:49.645946+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -247,5 +247,5 @@
   "coupon_count": 23,
   "content_hash": "e297c59b7df3124a441fc4afa72ed34c5b2b5b7289116a8d68ba8f8d8154af6f",
   "error": "",
-  "freshness_status": "fresh"
+  "freshness_status": "stale"
 }
