@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "31a3986a5daefd68a6fc05a81bd6587b1b9879fe4c2b51470a10c5feaba3ad1f",
-  "last_checked_at": "2026-12-12T07:23:56.869458+09:00",
+  "observed_hash": "6cc487f3d0a6dff53f8eeee7b4f218b6ea423570e085565160e6269e5165a73b",
+  "last_checked_at": "2026-12-12T07:41:00.298023+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -124,6 +124,20 @@
       "content_hash": "f2683bec1fc79ed3cf532c83859ee36030f48a2d0595d43ae37e684bf3c0d778"
     },
     {
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/word/2026/japan_0-0-0-4-4-1",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 箱根強羅温泉　コージーイン　箱根の山 〔強羅旅〕おつかれさま〜！！２０２６年。",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 14571,
+      "content_hash": "938a050d8af75afc8ed8bb08a76707ac387a632a645c1548e316e0c839964434"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
       "ok": true,
       "status_code": 200,
@@ -166,10 +180,10 @@
       "content_hash": "1babcf5904c72c9f2d558a834224686bc4f4ad93ef224240fb6b1fa38f8e3836"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-12-10T07:24:48.649461+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "6cc487f3d0a6dff53f8eeee7b4f218b6ea423570e085565160e6269e5165a73b",
+  "queued_candidate_id": "rakuten_travel-6cc487f3d0a6dff5",
+  "queued_at": "2026-12-12T07:41:00.302832+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-10T09:11:40.509278+09:00",
   "last_audit_candidate_id": "rakuten_travel-31a3986a5daefd68",
   "processed_hash": "31a3986a5daefd68a6fc05a81bd6587b1b9879fe4c2b51470a10c5feaba3ad1f",
