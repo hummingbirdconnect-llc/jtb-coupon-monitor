@@ -483,8 +483,7 @@
    {
     "key": "jtb/2605ito2",
     "title": "今こそ伊東へ！キャンペーン　伊東温泉・伊豆高原・川奈で使える割引クーポン＜第2期＞",
-    "basis": "コード一致",
-    "code": "zsito"
+    "basis": "名称一致"
    },
    {
     "key": "jtb/2611chubu",
@@ -973,12 +972,6 @@
     "code": "remmc"
    },
    {
-    "key": "jtb/2605ito2",
-    "title": "今こそ伊東へ！キャンペーン　伊東温泉・伊豆高原・川奈で使える割引クーポン＜第2期＞",
-    "basis": "コード一致",
-    "code": "zsito"
-   },
-   {
     "key": "jtb/2609shiga",
     "title": "滋賀県　びわ湖の歴史と湖上交通　夕食に認証「近江牛」が楽しめる　おすすめ施設で使える割引クーポン",
     "basis": "コード一致",
@@ -1050,6 +1043,11 @@
   "date": "2026-12-11",
   "status": "照合済み",
   "matches": [
+   {
+    "key": "knt/sp-fukkou-fukuoka-238a84",
+    "title": "「ふくおか平日おトク旅」観光キャンペーン",
+    "basis": "名称一致"
+   },
    {
     "key": "knt/yado-sp-kyoto-kcp-117d09",
     "title": "GOGO！天橋立・丹後キャンペーン 第2弾",
@@ -1853,6 +1851,11 @@
   "status": "照合済み",
   "matches": [
    {
+    "key": "knt/sp-fukkou-fukuoka-238a84",
+    "title": "「ふくおか平日おトク旅」観光キャンペーン",
+    "basis": "名称一致"
+   },
+   {
     "key": "knt/yado-sp-kyoto-kcp-117d09",
     "title": "GOGO！天橋立・丹後キャンペーン 第2弾",
     "basis": "名称一致"
@@ -1933,6 +1936,12 @@
     "code": "ruapp5m"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-ricm26dec10-72046843d6",
+    "title": "全国のリッチモンドホテルズで使えるクーポン（最大10,000円引き）",
+    "basis": "コード一致",
+    "code": "ricm26dec10"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-itht26nov10-bef17e103c",
     "title": "伊東園ホテルズのおすすめ施設で使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
@@ -1949,6 +1958,12 @@
     "title": "【11月～12月出発】北海道のJRイン6館で使えるクーポン（最大5,000円引き）",
     "basis": "コード一致",
     "code": "jrinn26oc10"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-hcjm26sep20-f543743b1b",
+    "title": "がんばろう！八丈島で使えるクーポン（ひとり1泊あたり）",
+    "basis": "コード一致",
+    "code": "hcjm26sep20"
    },
    {
     "key": "rurubu_travel/rurubu_travel-osaka26jun5-d40c4c3235",
@@ -2179,6 +2194,12 @@
     "code": "pp26seya100"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-ayst26dec20-96fe32dd79",
+    "title": "2月出発限定！熊本県 人吉温泉 あゆの里で使えるクーポン（最大14,000円引き）",
+    "basis": "コード一致",
+    "code": "ayst26dec20"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26miyaz15-697af20b64",
     "title": "宮崎県 宮崎観光ホテルで使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
@@ -2351,6 +2372,12 @@
     "title": "愛知県 西浦温泉 天空海遊の宿 末広で使えるクーポン（最大6,000円引き）",
     "basis": "コード一致",
     "code": "sehr26nov15"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-gmcs26dec15-fdb8ea06cf",
+    "title": "愛知県 蒲郡クラシックホテルで使えるクーポン（最大9,000円引き）",
+    "basis": "コード一致",
+    "code": "gmcs26dec15"
    },
    {
     "key": "rurubu_travel/rurubu_travel-yamag26oc15-997e0fabf9",
