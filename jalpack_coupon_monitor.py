@@ -572,7 +572,11 @@ def scrape_official_sources(timeout, fetch_method):
                         html = fetch_official_html(page_url, timeout)
                     found = parse_furusato_page(area, page_url, html, method_used)
                 if not found:
-                    raise ValueError("券の枠が1件も読めませんでした")
+                    page_title = BeautifulSoup(html, "html.parser").title
+                    raise ValueError(
+                        f"券の枠が1件も読めませんでした（{len(html)}字・題名「"
+                        f"{page_title.get_text(strip=True)[:40] if page_title else ''}」）"
+                    )
                 coupons.extend(found)
                 print(f"  ✅ 取得: {len(found)}件")
             except Exception as exc:
