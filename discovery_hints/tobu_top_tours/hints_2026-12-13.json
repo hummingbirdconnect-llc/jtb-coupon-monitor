@@ -1,0 +1,32 @@
+{
+  "provider_id": "tobu_top_tours",
+  "provider_label": "東武トップツアーズ",
+  "generated_at": "2026-12-13T07:41:52.815306+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 9,
+  "registered_url_count": 2,
+  "candidates": [
+    {
+      "title": "会員登録 特典クーポン",
+      "kind": "coupon",
+      "found_url": "https://tobutoptours.jp/members_new/coupon/",
+      "official_url": "https://tobutoptours.jp/members_new/coupon/",
+      "official_domain_match": true,
+      "evidence": "公開一覧の公式画像に「旅行代金5%引」「新規会員登録 限定」「すべての国内旅行商品」。予約・出発期間は制限なし、併用不可。",
+      "observed_date": "2026-12-13",
+      "discount": "旅行代金5%引",
+      "period": "予約対象期間：制限なし／出発対象期間：制限なし",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 1,
+  "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-13.json"
+}
