@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "a3f8ee59eea0e7738267ef3f9a1c948579854e1272c6d7c27991ebc2205e2d1e",
-  "last_checked_at": "2026-12-13T07:24:16.278644+09:00",
+  "observed_hash": "16bafa199684608c6ef9e106a90a9df8c048b9c95361b855b17e4ee06b7b961d",
+  "last_checked_at": "2026-12-13T07:43:08.583303+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -138,6 +138,20 @@
       "content_hash": "bfe592dd95b5e3cc4958a1abb60017fd42f672cae1b5c71434b45dbb83370da6"
     },
     {
+      "url": "https://travel.rakuten.co.jp/select/mobile/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 【超得祭！楽天モバイルご契約者様限定】グランドプリンスホテル高輪で使える20％割引クーポン※併用可",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 10486,
+      "content_hash": "ac8be47b0db3eb7e352e1b46abfaf899aefe5366c38fb09bb1bc88cb1a2ce78b"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
       "ok": true,
       "status_code": 200,
@@ -180,9 +194,9 @@
       "content_hash": "1babcf5904c72c9f2d558a834224686bc4f4ad93ef224240fb6b1fa38f8e3836"
     }
   ],
-  "queued_hash": "a3f8ee59eea0e7738267ef3f9a1c948579854e1272c6d7c27991ebc2205e2d1e",
-  "queued_candidate_id": "rakuten_travel-a3f8ee59eea0e773",
-  "queued_at": "2026-12-13T07:24:16.283443+09:00",
+  "queued_hash": "16bafa199684608c6ef9e106a90a9df8c048b9c95361b855b17e4ee06b7b961d",
+  "queued_candidate_id": "rakuten_travel-16bafa199684608c",
+  "queued_at": "2026-12-13T07:43:08.587986+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-10T09:11:40.509278+09:00",
   "last_audit_candidate_id": "rakuten_travel-31a3986a5daefd68",

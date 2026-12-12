@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-13T07:24:07.606092+09:00",
-  "completed_at": "2026-12-13T07:24:16.275667+09:00",
-  "official_fetched_at": "2026-12-13T07:24:16.275673+09:00",
+  "started_at": "2026-12-13T07:42:58.444777+09:00",
+  "completed_at": "2026-12-13T07:43:08.580189+09:00",
+  "official_fetched_at": "2026-12-13T07:43:08.580195+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -141,6 +141,20 @@
       "content_hash": "bfe592dd95b5e3cc4958a1abb60017fd42f672cae1b5c71434b45dbb83370da6"
     },
     {
+      "url": "https://travel.rakuten.co.jp/select/mobile/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 【超得祭！楽天モバイルご契約者様限定】グランドプリンスホテル高輪で使える20％割引クーポン※併用可",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 10486,
+      "content_hash": "ac8be47b0db3eb7e352e1b46abfaf899aefe5366c38fb09bb1bc88cb1a2ce78b"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
       "ok": true,
       "status_code": 200,
@@ -184,10 +198,10 @@
     }
   ],
   "failed_source_count": 0,
-  "configured_source_count": 9,
-  "hint_source_count": 7,
+  "configured_source_count": 10,
+  "hint_source_count": 8,
   "discovered_source_count": 3,
-  "audit_source_count": 11,
+  "audit_source_count": 12,
   "manual_source_count": 0,
   "coverage_scope": "all_confirmed_deals",
   "count_scope_label": "クーポン",
@@ -197,12 +211,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "a3f8ee59eea0e7738267ef3f9a1c948579854e1272c6d7c27991ebc2205e2d1e",
+  "content_hash": "16bafa199684608c6ef9e106a90a9df8c048b9c95361b855b17e4ee06b7b961d",
   "data_date": "2026-12-10",
   "latest_file": "coupons_2026-12-10.json",
   "coupon_count": 48,
-  "audit_candidate_id": "rakuten_travel-a3f8ee59eea0e773",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-a3f8ee59eea0e773.json",
+  "audit_candidate_id": "rakuten_travel-16bafa199684608c",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-16bafa199684608c.json",
   "error": "",
   "freshness_status": "stale"
 }
