@@ -4,7 +4,7 @@
   {
    "site": "welltrip",
    "name": "ウェルトリップ",
-   "checked_at": "2026-12-13T15:48:49+09:00",
+   "checked_at": "2026-12-14T06:03:56+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -1047,7 +1047,7 @@
   {
    "site": "yakushimafan",
    "name": "屋久島ファン",
-   "checked_at": "2026-12-13T15:48:49+09:00",
+   "checked_at": "2026-12-14T06:03:56+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -1125,12 +1125,13 @@
      "post_id": 53330,
      "title": "HISクーポンコード一覧｜誰でも使える割引と限定特典【海外・国内】",
      "url": "https://yakushima.fun/his-coupon/",
-     "modified": "2026-12-13T06:37:35+09:00",
+     "modified": "2026-12-13T19:30:07+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-13T06:36:59+09:00",
+      "changed_at": "2026-12-13T19:26:29+09:00",
       "fields": [
-       "予約・利用期間"
+       "予約・利用期間",
+       "割引・利用金額"
       ]
      },
      "job": {
