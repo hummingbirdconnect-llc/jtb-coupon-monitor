@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "16bafa199684608c6ef9e106a90a9df8c048b9c95361b855b17e4ee06b7b961d",
-  "last_checked_at": "2026-12-13T16:05:01.276280+09:00",
+  "observed_hash": "b5bb9401566a4522a5346b191e893b5b0a8fd22219a424ed8367db503018d0cc",
+  "last_checked_at": "2026-12-14T06:24:33.832491+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -134,8 +134,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 14574,
-      "content_hash": "bfe592dd95b5e3cc4958a1abb60017fd42f672cae1b5c71434b45dbb83370da6"
+      "text_chars": 14573,
+      "content_hash": "2b54b8de7949934c9ac61d3d06ea2b53e2df94fed6df3963e8891c3ea1e81c3c"
     },
     {
       "url": "https://travel.rakuten.co.jp/select/mobile/",
@@ -194,9 +194,9 @@
       "content_hash": "1babcf5904c72c9f2d558a834224686bc4f4ad93ef224240fb6b1fa38f8e3836"
     }
   ],
-  "queued_hash": "16bafa199684608c6ef9e106a90a9df8c048b9c95361b855b17e4ee06b7b961d",
-  "queued_candidate_id": "rakuten_travel-16bafa199684608c",
-  "queued_at": "2026-12-13T07:43:08.587986+09:00",
+  "queued_hash": "b5bb9401566a4522a5346b191e893b5b0a8fd22219a424ed8367db503018d0cc",
+  "queued_candidate_id": "rakuten_travel-b5bb9401566a4522",
+  "queued_at": "2026-12-14T06:24:33.837494+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-10T09:11:40.509278+09:00",
   "last_audit_candidate_id": "rakuten_travel-31a3986a5daefd68",
