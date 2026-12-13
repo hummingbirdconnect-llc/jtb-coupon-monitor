@@ -1,0 +1,32 @@
+{
+  "provider_id": "jr_tokai_tours",
+  "provider_label": "JR東海ツアーズ",
+  "generated_at": "2026-12-14T07:39:10.545958+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 22,
+  "registered_url_count": 10,
+  "candidates": [
+    {
+      "title": "お年玉先取り！！先着50名様限定！50％OFFクーポン（上限3,000円）",
+      "kind": "coupon",
+      "found_url": "https://travel.jr-central.co.jp/plan/tokushu/ex/newyear/",
+      "official_url": "https://travel.jr-central.co.jp/plan/tokushu/ex/newyear/",
+      "official_domain_match": true,
+      "evidence": "一部の新春観光プランが対象。先着50名、1人1回、他クーポン併用不可。",
+      "observed_date": "2026-12-14",
+      "discount": "旅行代金の50％OFF（割引上限3,000円）",
+      "period": "予約：2026年12月10日(木)10:00～12月20日(日)23:59 / 出発：2027年1月1日(金)～1月31日(日)",
+      "confidence": "high",
+      "status": "new",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 1,
+  "candidate_count": 1,
+  "hints_file": "discovery_hints/jr_tokai_tours/hints_2026-12-14.json"
+}

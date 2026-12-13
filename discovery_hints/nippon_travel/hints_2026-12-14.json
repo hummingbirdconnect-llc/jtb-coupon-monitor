@@ -1,0 +1,17 @@
+{
+  "provider_id": "nippon_travel",
+  "provider_label": "日本旅行",
+  "generated_at": "2026-12-14T07:39:10.545958+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "候補の公式確認が未完了: 本文に開催期間と「終了」の表記が併存。現時点の有効性を確定できない。",
+  "known_title_count": 3,
+  "registered_url_count": 1,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/nippon_travel/hints_2026-12-14.json"
+}

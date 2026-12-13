@@ -1,10 +1,10 @@
 {
-  "completed_at": "2026-12-13T07:41:52.815306+09:00",
+  "completed_at": "2026-12-14T07:39:10.545958+09:00",
   "scope": "codex-auto",
-  "provider_count": 13,
-  "error_count": 5,
-  "candidate_count": 23,
-  "new_count": 2,
+  "provider_count": 42,
+  "error_count": 17,
+  "candidate_count": 22,
+  "new_count": 3,
   "results": [
     {
       "provider_id": "his",
@@ -13,16 +13,16 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/his/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/his/hints_2026-12-14.json"
     },
     {
       "provider_id": "jtb",
       "provider_label": "JTB",
       "status": "ok",
       "error": "",
-      "candidate_count": 5,
+      "candidate_count": 3,
       "new_count": 0,
-      "hints_file": "discovery_hints/jtb/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/jtb/hints_2026-12-14.json"
     },
     {
       "provider_id": "knt",
@@ -31,79 +31,79 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/knt/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/knt/hints_2026-12-14.json"
     },
     {
       "provider_id": "jalpack",
       "provider_label": "JALパック",
       "status": "error",
-      "error": "新規クリスマスセールの公式ページは拒否: 403。最新監視データに該当施策なし。",
+      "error": "候補の公式確認が未完了: 監視データに該当施策なし。検索に2025年表記も混在。公式取得は未実行。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalpack/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/jalpack/hints_2026-12-14.json"
     },
     {
       "provider_id": "jalan",
       "provider_label": "じゃらん",
       "status": "error",
-      "error": "検索で見つけた未保存ページの候補は公式未確認。監視データは2026-12-10。",
+      "error": "当日取得失敗。監視データ2026-12-10（freshness_status: unknown）。既知の施策のみ。",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalan/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/jalan/hints_2026-12-14.json"
     },
     {
       "provider_id": "rakuten_travel",
       "provider_label": "楽天トラベル",
       "status": "ok",
       "error": "",
-      "candidate_count": 2,
-      "new_count": 2,
-      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-13.json"
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-14.json"
     },
     {
       "provider_id": "ikkyu",
       "provider_label": "一休",
       "status": "ok",
-      "error": "",
+      "error": "候補の公式確認が未完了: ページ取得禁止。最新監視データに施策名・割引額・期間の揃う記録なし。",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/ikkyu/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/ikkyu/hints_2026-12-14.json"
     },
     {
       "provider_id": "yahoo_travel",
       "provider_label": "Yahoo!トラベル",
       "status": "ok",
-      "error": "",
+      "error": "候補の公式確認が未完了: ページ取得禁止。最新監視データに施策名・割引額・期間の揃う記録なし。",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-14.json"
     },
     {
       "provider_id": "asoview",
       "provider_label": "アソビュー",
-      "status": "error",
-      "error": "新規の個別チケット候補は保存済み資料にない。監視データは2026-12-11。",
+      "status": "ok",
+      "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/asoview/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/asoview/hints_2026-12-14.json"
     },
     {
       "provider_id": "tobu_top_tours",
       "provider_label": "東武トップツアーズ",
       "status": "ok",
       "error": "",
-      "candidate_count": 1,
+      "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-14.json"
     },
     {
       "provider_id": "booking",
       "provider_label": "Booking.com",
-      "status": "error",
-      "error": "HTTP 202。JavaScript検証画面のため停止。",
-      "candidate_count": 0,
-      "new_count": 0,
-      "hints_file": "discovery_hints/booking/hints_2026-12-13.json"
+      "status": "ok",
+      "error": "",
+      "candidate_count": 1,
+      "new_count": 1,
+      "hints_file": "discovery_hints/booking/hints_2026-12-14.json"
     },
     {
       "provider_id": "rurubu_travel",
@@ -112,16 +112,277 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "jalan_activity",
+      "provider_label": "じゃらん遊び体験",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 保存済みページなし。公開期間・対象の公式確認未了。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/jalan_activity/hints_2026-12-14.json"
     },
     {
       "provider_id": "klook",
       "provider_label": "Klook",
       "status": "error",
-      "error": "拒否: 403（公式ブログ）。再取得していない。",
+      "error": "HTTP 404",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/klook/hints_2026-12-13.json"
+      "hints_file": "discovery_hints/klook/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "jtrip",
+      "provider_label": "ジェイトリップ",
+      "status": "error",
+      "error": "拒否: 403",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/jtrip/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "yumeyado",
+      "provider_label": "ゆめやど",
+      "status": "error",
+      "error": "拒否: 403",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/yumeyado/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "relux",
+      "provider_label": "Relux",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/relux/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "activityjapan",
+      "provider_label": "アクティビティジャパン",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 1,
+      "new_count": 1,
+      "hints_file": "discovery_hints/activityjapan/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "club_tourism",
+      "provider_label": "クラブツーリズム",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/club_tourism/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "jr_tokai_tours",
+      "provider_label": "JR東海ツアーズ",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 1,
+      "new_count": 1,
+      "hints_file": "discovery_hints/jr_tokai_tours/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "skypack_tours",
+      "provider_label": "スカイパックツアーズ",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/skypack_tours/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "yomiuri_travel",
+      "provider_label": "読売旅行",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/yomiuri_travel/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "toku",
+      "provider_label": "トクー",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 対象プラン30％OFF以上の説明はあるが開催期間がない。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/toku/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "newt",
+      "provider_label": "NEWT",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 取得本文だけでは国内対象と各割引率・条件の対応を確定できない。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/newt/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "surprice",
+      "provider_label": "Surprice",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/surprice/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "traveloka",
+      "provider_label": "Traveloka",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 取得本文に具体的な割引額・期間が出ていない。12.12セールは12月12日終了のため除外。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/traveloka/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "airtrip",
+      "provider_label": "エアトリ",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/airtrip/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "skyticket",
+      "provider_label": "スカイチケット",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 公式本文に期間はあるが割引額がない。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/skyticket/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "jcation",
+      "provider_label": "Jcation",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/jcation/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "jalan_rentacar",
+      "provider_label": "じゃらんレンタカー",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 保存済みページなし。検索抜粋のみで公式確認条件を満たさない。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/jalan_rentacar/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "tabirai_rentacar",
+      "provider_label": "たびらいレンタカー",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/tabirai_rentacar/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "nippon_travel",
+      "provider_label": "日本旅行",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 本文に開催期間と「終了」の表記が併存。現時点の有効性を確定できない。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/nippon_travel/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "hankyu_travel",
+      "provider_label": "阪急交通社",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/hankyu_travel/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "jamjam",
+      "provider_label": "JAMJAMライナー",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/jamjam/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "skyscanner",
+      "provider_label": "スカイスキャナー",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/skyscanner/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "jalan_pack",
+      "provider_label": "じゃらんパック",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 保存済みページなし。検索で発見、当日の有効性未確認。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/jalan_pack/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "orion_tour",
+      "provider_label": "オリオンツアー",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 1,
+      "new_count": 0,
+      "hints_file": "discovery_hints/orion_tour/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "shirokuma_tour",
+      "provider_label": "しろくまツアー",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 公式本文に国内対象・期間はあるが割引額がない。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/shirokuma_tour/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "agoda",
+      "provider_label": "Agoda",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 検索で最大25％OFFを発見。開催期間と公式本文の取得は未確認。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/agoda/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "expedia",
+      "provider_label": "Expedia",
+      "status": "error",
+      "error": "候補の公式確認が未完了: 検索で発見。現在の予約に使える期間か未確認。",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/expedia/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "hotels",
+      "provider_label": "Hotels.com",
+      "status": "ok",
+      "error": "",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/hotels/hints_2026-12-14.json"
+    },
+    {
+      "provider_id": "tripcom",
+      "provider_label": "Trip.com",
+      "status": "error",
+      "error": "HTTP 432",
+      "candidate_count": 0,
+      "new_count": 0,
+      "hints_file": "discovery_hints/tripcom/hints_2026-12-14.json"
     }
   ]
 }

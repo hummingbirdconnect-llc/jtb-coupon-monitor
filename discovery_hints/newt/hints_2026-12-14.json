@@ -1,0 +1,17 @@
+{
+  "provider_id": "newt",
+  "provider_label": "NEWT",
+  "generated_at": "2026-12-14T07:39:10.545958+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "候補の公式確認が未完了: 取得本文だけでは国内対象と各割引率・条件の対応を確定できない。",
+  "known_title_count": 12,
+  "registered_url_count": 1,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/newt/hints_2026-12-14.json"
+}

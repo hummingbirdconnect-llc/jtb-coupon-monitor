@@ -1,0 +1,17 @@
+{
+  "provider_id": "jalan_rentacar",
+  "provider_label": "じゃらんレンタカー",
+  "generated_at": "2026-12-14T07:39:10.545958+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "候補の公式確認が未完了: 保存済みページなし。検索抜粋のみで公式確認条件を満たさない。",
+  "known_title_count": 20,
+  "registered_url_count": 2,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/jalan_rentacar/hints_2026-12-14.json"
+}
