@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-09-15",
-    "type": "🆕 新規",
-    "id": "a358f728ffe4-46d741",
-    "category": "【花巻発着】海外旅行",
-    "title": "パスポート取得（更新）の方はお１人様あたり5,000円支援",
-    "discount": "",
-    "region_codes": [
-      "tohoku",
-      "koshinetsu",
-      "shikoku"
-    ],
-    "region_labels": [
-      "東北版",
-      "甲信越（新潟）版",
-      "四国版"
-    ]
-  },
-  {
-    "date": "2026-09-15",
-    "type": "🆕 新規",
-    "id": "99511f0dbc58",
-    "category": "海外航空券",
-    "title": "ナイトタイムクーポン！海外航空券1グループ2,000円引き",
-    "discount": "2,000円引き",
-    "region_codes": [
-      "kanto",
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chubu",
-      "hokuriku",
-      "kansai",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "首都圏版",
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中部版",
-      "北陸版",
-      "関西版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ]
-  },
-  {
     "date": "2026-09-16",
     "type": "❌ 消失",
     "id": "99511f0dbc58",
@@ -9383,6 +9331,116 @@
       "四国版",
       "九州版",
       "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "🆕 新規",
+    "id": "8022eb20d28d-28625c",
+    "category": "海外添乗員同行ツアー",
+    "title": "岩手・秋田県在住の方に10,000円交通費サポート",
+    "discount": "",
+    "region_codes": [
+      "shikoku"
+    ],
+    "region_labels": [
+      "四国版"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "🆕 新規",
+    "id": "8022eb20d28d-d4f959",
+    "category": "海外添乗員同行ツアー",
+    "title": "岩手・秋田県在住の方に10,000円交通費サポート",
+    "discount": "",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "🆕 新規",
+    "id": "d8281f860aaf-b41fba",
+    "category": "海外添乗員同行ツアー",
+    "title": "宮城県外在住の方に10,000円交通費サポート",
+    "discount": "",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu",
+      "shikoku"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版",
+      "四国版"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "❌ 消失",
+    "id": "59479c04aee7",
+    "category": "海外添乗員同行ツアー",
+    "title": "期間限定！歳末クーポン1グループ最大30,000円引き",
+    "discount": "最大30,000円引き",
+    "region_codes": [
+      "kanto"
+    ],
+    "region_labels": [
+      "首都圏版"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "❌ 消失",
+    "id": "8022eb20d28d-7d8d27",
+    "category": "海外添乗員同行ツアー",
+    "title": "岩手・秋田県在住の方に10,000円交通費サポート",
+    "discount": "",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu",
+      "shikoku"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版",
+      "四国版"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "❌ 消失",
+    "id": "d8281f860aaf-02dac3",
+    "category": "海外添乗員同行ツアー",
+    "title": "宮城県外在住の方に10,000円交通費サポート",
+    "discount": "",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "❌ 消失",
+    "id": "d8281f860aaf-2723ae",
+    "category": "海外添乗員同行ツアー",
+    "title": "宮城県外在住の方に10,000円交通費サポート",
+    "discount": "",
+    "region_codes": [
+      "shikoku"
+    ],
+    "region_labels": [
+      "四国版"
     ]
   }
 ]
