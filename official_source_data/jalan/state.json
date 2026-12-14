@@ -1,7 +1,7 @@
 {
   "provider_id": "jalan",
-  "observed_hash": "fecd4cac453800ebe37ad11ad68d9e205e0d7a50779ab4842efef931b69b69ca",
-  "last_checked_at": "2026-12-14T16:05:39.073419+09:00",
+  "observed_hash": "e297c59b7df3124a441fc4afa72ed34c5b2b5b7289116a8d68ba8f8d8154af6f",
+  "last_checked_at": "2026-12-15T06:23:27.184353+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -52,15 +52,15 @@
       "url": "https://www.jalan.net/discountCoupon/CAM1322324/",
       "ok": true,
       "status_code": 200,
-      "fetch_method": "playwright",
+      "fetch_method": "html",
       "error": "",
       "purpose": "代表的な直接クーポン詳細",
       "source_role": "representative_coupon",
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 1726,
-      "content_hash": "cde4fa205a7f2fbc675a169bf2a3fb1a418b24209479d98e973f46c149fd337f"
+      "text_chars": 1725,
+      "content_hash": "4738f1e116194cc2ecacc137c395413afde97204dc2199f470033636fc1fa888"
     },
     {
       "url": "https://www.jalan.net/dp/theme/jp_coupon/",
@@ -228,7 +228,7 @@
   "queued_hash": "fecd4cac453800ebe37ad11ad68d9e205e0d7a50779ab4842efef931b69b69ca",
   "queued_candidate_id": "jalan-fecd4cac453800eb",
   "queued_at": "2026-12-14T16:05:39.075460+09:00",
-  "last_audit_status": "pending",
+  "last_audit_status": "processed",
   "last_audited_at": "2026-12-10T09:11:40.505292+09:00",
   "last_audit_candidate_id": "jalan-e297c59b7df3124a",
   "processed_hash": "e297c59b7df3124a441fc4afa72ed34c5b2b5b7289116a8d68ba8f8d8154af6f",

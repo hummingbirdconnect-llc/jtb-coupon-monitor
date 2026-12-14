@@ -2,9 +2,9 @@
   "provider_id": "jalan",
   "provider_label": "じゃらん",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-14T16:05:24.098626+09:00",
-  "completed_at": "2026-12-14T16:05:39.072163+09:00",
-  "official_fetched_at": "2026-12-14T16:05:39.072170+09:00",
+  "started_at": "2026-12-15T06:23:16.114843+09:00",
+  "completed_at": "2026-12-15T06:23:27.182961+09:00",
+  "official_fetched_at": "2026-12-15T06:23:27.182967+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -55,15 +55,15 @@
       "url": "https://www.jalan.net/discountCoupon/CAM1322324/",
       "ok": true,
       "status_code": 200,
-      "fetch_method": "playwright",
+      "fetch_method": "html",
       "error": "",
       "purpose": "代表的な直接クーポン詳細",
       "source_role": "representative_coupon",
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 1726,
-      "content_hash": "cde4fa205a7f2fbc675a169bf2a3fb1a418b24209479d98e973f46c149fd337f"
+      "text_chars": 1725,
+      "content_hash": "4738f1e116194cc2ecacc137c395413afde97204dc2199f470033636fc1fa888"
     },
     {
       "url": "https://www.jalan.net/dp/theme/jp_coupon/",
@@ -238,16 +238,14 @@
   "count_scope_label": "代表クーポン",
   "count_scope_detail": "代表的な公式クーポンページのみ。個別宿クーポン約1,000件は集計対象外。",
   "ai_used": false,
-  "codex_audit_required": true,
+  "codex_audit_required": false,
   "wp_review_eligible": false,
-  "status": "audit_pending",
-  "change_kind": "update",
-  "content_hash": "fecd4cac453800ebe37ad11ad68d9e205e0d7a50779ab4842efef931b69b69ca",
+  "status": "unchanged",
+  "change_kind": "unchanged",
   "data_date": "2026-12-10",
   "latest_file": "coupons_2026-12-10.json",
   "coupon_count": 23,
-  "audit_candidate_id": "jalan-fecd4cac453800eb",
-  "audit_candidate_path": "codex_audit_queue/jalan/jalan-fecd4cac453800eb.json",
+  "content_hash": "e297c59b7df3124a441fc4afa72ed34c5b2b5b7289116a8d68ba8f8d8154af6f",
   "error": "",
   "freshness_status": "stale"
 }
