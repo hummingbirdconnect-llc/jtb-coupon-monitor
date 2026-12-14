@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T07:44:48.641822+09:00",
+  "last_updated": "2026-12-14T16:03:42.783916+09:00",
   "ids": {
     "2612thkcp": {
       "category": "国内",
@@ -27,7 +27,7 @@
       "title": "【早期100日前までの予約限定】＜1～3月出発＞先どり！航空機（往復JALまたはANA限定）利用の国内ツアーで使える割引クーポン",
       "discount": "5,000円引",
       "area": "全国",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "2611airhayawari": {
       "category": "国内",
@@ -57,6 +57,13 @@
       "area": "全国",
       "stock_status": "配布中"
     },
+    "2612tokyu": {
+      "category": "国内",
+      "title": "【1～3月宿泊】全国の東急ホテルズ＆リゾーツで使える割引クーポン",
+      "discount": "最大5,000円引",
+      "area": "全国",
+      "stock_status": "配布中"
+    },
     "2611kyoritsu": {
       "category": "国内",
       "title": "<11～3月宿泊>全国の共立リゾート44施設で使える割引クーポン",
@@ -67,6 +74,13 @@
     "2606ooedo": {
       "category": "国内",
       "title": "【9～1月宿泊】全国の大江戸温泉物語とTAOYAで使える割引クーポン",
+      "discount": "最大5,000円引",
+      "area": "全国",
+      "stock_status": "配布中"
+    },
+    "2612ooedo": {
+      "category": "国内",
+      "title": "【2～3月宿泊】全国の大江戸温泉物語とTAOYAで使える割引クーポン",
       "discount": "最大5,000円引",
       "area": "全国",
       "stock_status": "配布中"
@@ -321,7 +335,7 @@
       "title": "【兵庫県】のおすすめ施設で使える割引クーポン",
       "discount": "15％引",
       "area": "兵庫県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2611kobeakashi": {
       "category": "国内",
@@ -419,7 +433,7 @@
       "title": "九州ふっこう応援割 みやざきキャンペーン",
       "discount": "最大50％引",
       "area": "宮崎県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2612miyazaki": {
       "category": "国内",
@@ -433,7 +447,7 @@
       "title": "鹿児島ふっこう応援割",
       "discount": "最大60％引",
       "area": "鹿児島県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2607jalka": {
       "category": "国内",
