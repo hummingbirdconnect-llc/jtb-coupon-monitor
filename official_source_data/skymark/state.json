@@ -1,7 +1,7 @@
 {
   "provider_id": "skymark",
-  "observed_hash": "7b5728f448caf18af644715a7f5e66710c354b9c00a9c0191f83660d638f3857",
-  "last_checked_at": "2026-12-09T06:45:14.141779+09:00",
+  "observed_hash": "e236a92c8f3c718506011062995c58ce62853b918523998aa38890894b628975",
+  "last_checked_at": "2026-12-15T06:45:16.086121+09:00",
   "sources": [
     {
       "url": "https://www.skymark.co.jp/ja/campaign/sky_sale/index.html",
@@ -28,14 +28,14 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 5313,
-      "content_hash": "2254db3923390b21439671456efa71d113fc17379555f8ccc69a654b99bf2aa7"
+      "text_chars": 5442,
+      "content_hash": "962e5dcf7730272543f280b732ef579970fec556f64d2a9d1c7cca0f25bba4ef"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-12-05T06:45:15.928304+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "e236a92c8f3c718506011062995c58ce62853b918523998aa38890894b628975",
+  "queued_candidate_id": "skymark-e236a92c8f3c7185",
+  "queued_at": "2026-12-15T06:45:16.086625+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-05T09:10:15.992989+09:00",
   "last_audit_candidate_id": "skymark-7b5728f448caf18a",
   "processed_hash": "7b5728f448caf18af644715a7f5e66710c354b9c00a9c0191f83660d638f3857",
