@@ -4,7 +4,7 @@
   {
    "site": "welltrip",
    "name": "ウェルトリップ",
-   "checked_at": "2026-12-15T07:24:58+09:00",
+   "checked_at": "2026-12-15T15:48:41+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -38,7 +38,7 @@
      "post_id": 700,
      "title": "楽天トラベル クーポン一覧｜配布中の10,000円割引の条件も解説！",
      "url": "https://travel.hb-connect.co.jp/rakuten-travel-coupon/",
-     "modified": "2026-12-13T10:29:25+09:00",
+     "modified": "2026-12-15T11:06:25+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-13T10:29:25+09:00",
@@ -79,7 +79,7 @@
      "post_id": 1456,
      "title": "アソビューのクーポンまとめ【2026年12月】今使える割引と一番お得な使い方",
      "url": "https://travel.hb-connect.co.jp/asoview-coupon/",
-     "modified": "2026-12-01T18:36:45+09:00",
+     "modified": "2026-12-15T11:06:16+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-01T18:36:45+09:00",
@@ -337,12 +337,11 @@
      "post_id": 4954,
      "title": "HISクーポンコード一覧【2026年12月】誰でも使える海外・国内割引",
      "url": "https://travel.hb-connect.co.jp/his-couponcode/",
-     "modified": "2026-12-09T20:29:00+09:00",
+     "modified": "2026-12-15T11:06:53+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-08T22:15:55+09:00",
+      "changed_at": "2026-12-15T11:06:53+09:00",
       "fields": [
-       "クーポンコード",
        "割引・利用金額"
       ]
      },
@@ -356,12 +355,14 @@
      "post_id": 4959,
      "title": "JTBクーポンコード一覧｜今使える割引とLINE・初回・5％OFFの配布状況",
      "url": "https://travel.hb-connect.co.jp/jtb-coupon/",
-     "modified": "2026-12-11T12:20:48+09:00",
+     "modified": "2026-12-15T11:06:03+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-10T11:47:59+09:00",
+      "changed_at": "2026-12-15T11:06:03+09:00",
       "fields": [
-       "割引・利用金額"
+       "予約・利用期間",
+       "割引・利用金額",
+       "配布枚数"
       ]
      },
      "job": {
@@ -394,13 +395,12 @@
      "post_id": 4974,
      "title": "じゃらん最新クーポン一覧と使い方",
      "url": "https://travel.hb-connect.co.jp/jalan-coupon/",
-     "modified": "2026-12-02T17:26:47+09:00",
+     "modified": "2026-12-15T11:05:33+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-02T15:22:16+09:00",
+      "changed_at": "2026-12-15T11:05:33+09:00",
       "fields": [
-       "予約・利用期間",
-       "割引・利用金額"
+       "予約・利用期間"
       ]
      },
      "job": {
@@ -440,12 +440,13 @@
      "post_id": 5777,
      "title": "JTBの新幹線に使える割引クーポンコード一覧｜日帰りツアーは対象？",
      "url": "https://travel.hb-connect.co.jp/jtb-shinkansen-coupon/",
-     "modified": "2026-12-11T12:20:16+09:00",
+     "modified": "2026-12-15T11:05:45+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-11T12:20:16+09:00",
+      "changed_at": "2026-12-15T11:05:45+09:00",
       "fields": [
-       "クーポンコード"
+       "予約・利用期間",
+       "割引・利用金額"
       ]
      }
     },
@@ -564,7 +565,7 @@
      "post_id": 7955,
      "title": "Trip.com（トリップドットコム）クーポンコード・セール一覧｜初回・LINE・航空券とホテルの割引",
      "url": "https://travel.hb-connect.co.jp/trip-com-coupon/",
-     "modified": "2026-12-13T13:56:09+09:00",
+     "modified": "2026-12-15T11:05:19+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-13T13:56:09+09:00",
@@ -592,7 +593,7 @@
      "post_id": 7982,
      "title": "NEWT（ニュート）クーポンコード一覧【2026年12月最新】初回8%OFF・セール・カード優待まで",
      "url": "https://travel.hb-connect.co.jp/newt-coupon/",
-     "modified": "2026-12-14T07:19:58+09:00",
+     "modified": "2026-12-15T11:05:10+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-14T07:19:58+09:00",
@@ -1048,7 +1049,7 @@
   {
    "site": "yakushimafan",
    "name": "屋久島ファン",
-   "checked_at": "2026-12-15T07:24:58+09:00",
+   "checked_at": "2026-12-15T15:48:41+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -1113,12 +1114,11 @@
      "post_id": 53330,
      "title": "HISクーポンコード一覧｜誰でも使える割引と限定特典【海外・国内】",
      "url": "https://yakushima.fun/his-coupon/",
-     "modified": "2026-12-15T05:13:19+09:00",
+     "modified": "2026-12-15T09:00:22+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-14T08:12:55+09:00",
+      "changed_at": "2026-12-15T09:00:19+09:00",
       "fields": [
-       "予約・利用期間",
        "割引・利用金額"
       ]
      },
@@ -1146,10 +1146,10 @@
      "post_id": 53702,
      "title": "【2026年12月】日本旅行クーポン&誰でも使える割引情報一覧！",
      "url": "https://yakushima.fun/nta-coupon/",
-     "modified": "2026-12-14T07:08:10+09:00",
+     "modified": "2026-12-15T09:32:58+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-01T13:59:25+09:00",
+      "changed_at": "2026-12-15T09:32:58+09:00",
       "fields": [
        "予約・利用期間",
        "割引・利用金額"
@@ -1173,7 +1173,7 @@
      "post_id": 54056,
      "title": "【2026年12月】近畿日本ツーリストのクーポンコード一覧｜初回でも使える？取得方法も解説！",
      "url": "https://yakushima.fun/knt-coupon/",
-     "modified": "2026-12-12T09:38:16+09:00",
+     "modified": "2026-12-15T09:32:54+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-12T08:38:26+09:00",
@@ -1385,13 +1385,11 @@
      "post_id": 61633,
      "title": "【2026年12月】るるぶトラベルのクーポンコード一覧（初回&誰でも使える）",
      "url": "https://yakushima.fun/rurubu-coupon/",
-     "modified": "2026-12-13T06:40:30+09:00",
+     "modified": "2026-12-15T09:33:03+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-13T06:40:30+09:00",
+      "changed_at": "2026-12-15T09:33:03+09:00",
       "fields": [
-       "クーポンコード",
-       "予約・利用期間",
        "割引・利用金額"
       ]
      },
@@ -1433,7 +1431,7 @@
      "post_id": 64942,
      "title": "【2026年12月】じゃらんはいつがお得？定番から今使えるクーポンまで一覧でご案内",
      "url": "https://yakushima.fun/jalan-coupon-code/",
-     "modified": "2026-12-14T07:08:04+09:00",
+     "modified": "2026-12-15T10:06:27+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-05T10:48:05+09:00",
@@ -1501,7 +1499,7 @@
      "post_id": 86902,
      "title": "一休.comクーポン・クーポンコード・セール一覧",
      "url": "https://yakushima.fun/first-ikyu/",
-     "modified": "2026-12-14T09:47:00+09:00",
+     "modified": "2026-12-15T09:16:19+09:00",
      "history": {
       "result": "以前に確認した変更",
       "changed_at": "2026-12-11T13:49:48+09:00",
