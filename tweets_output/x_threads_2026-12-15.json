@@ -1,36 +1,36 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15 07:47 JST",
+  "generated_at": "2026-12-15 16:07 JST",
   "sites": [
     {
       "site_id": "yakushimafan",
       "display_name": "屋久島ファン",
       "x_account": "@yakushimafan",
-      "candidates": 446,
+      "candidates": 451,
       "threads": [
         {
           "provider_id": "jtb",
           "provider_label": "JTB",
-          "coupon_id": "2609kyushukagoshima",
-          "title": "鹿児島ふっこう応援割",
+          "coupon_id": "2612iwate",
+          "title": "おでんせ！いわて旅割キャンペーン＜第3弾＞",
           "score": 52,
           "reasons": [
             "本日配布再開",
-            "割引60%"
+            "割引50%"
           ],
           "pattern": "last_check",
           "pattern_name": "最終確認型",
           "article_url": "https://yakushima.fun/jtb-first/",
           "posts": [
             {
-              "text": "【JTB】いま最大60%OFFクーポンが配布中です。\n予約ボタンを押す前のひと確認が、いちばん確実な節約です\n\n対象は宿泊・ツアー。\n予約期限は1/31まで。\n\n詳しい条件はこの下に👇\n(1/3)",
-              "weight": 171,
-              "chars": 98
+              "text": "【JTB】いま最大50%OFFクーポンが配布中です。\n予約ボタンを押す前のひと確認が、いちばん確実な節約です\n\n対象は宿泊。\n予約期限は2/27まで。\n\n詳しい条件はこの下に👇\n(1/3)",
+              "weight": 163,
+              "chars": 94
             },
             {
-              "text": "使う前にここだけ確認してください。\n\n✅割引: 最大60％引\n✅対象: 宿泊・ツアー\n✅予約期限: 1/31まで\n\n⚠️先着制のため早めの確認がおすすめです\n(2/3)",
-              "weight": 144,
-              "chars": 84
+              "text": "使う前にここだけ確認してください。\n\n✅割引: 最大50％引\n✅対象: 宿泊\n✅予約期限: 2/27まで\n\n⚠️先着制のため早めの確認がおすすめです\n(2/3)",
+              "weight": 136,
+              "chars": 80
             },
             {
               "text": "取得の手順と使い方はここにまとめています\n→ https://yakushima.fun/jtb-first/\n\n屋久島に行く予定がある人は予約前に一度見ておくと安心です。\n\n#旅行クーポン #JTB\n(3/3)",
@@ -108,31 +108,31 @@
       "site_id": "welltrip",
       "display_name": "ウェルトリップ",
       "x_account": "welltrip",
-      "candidates": 349,
+      "candidates": 348,
       "threads": [
         {
           "provider_id": "jtb",
           "provider_label": "JTB",
-          "coupon_id": "2609kyushukagoshima",
-          "title": "鹿児島ふっこう応援割",
+          "coupon_id": "2612iwate",
+          "title": "おでんせ！いわて旅割キャンペーン＜第3弾＞",
           "score": 52,
           "reasons": [
             "本日配布再開",
-            "割引60%"
+            "割引50%"
           ],
           "pattern": "question",
           "pattern_name": "問いかけ型",
           "article_url": "https://travel.hb-connect.co.jp/jtb-coupon/",
           "posts": [
             {
-              "text": "宿泊・ツアーの予約、もう済ませましたか？\n【JTB】に最大60%OFFクーポンが出てます\n\n期限は1/31まで。\n\n使える条件をまとめました👇\n(1/3)",
-              "weight": 130,
-              "chars": 77
+              "text": "宿泊の予約、もう済ませましたか？\n【JTB】に最大50%OFFクーポンが出てます\n\n期限は2/27まで。\n\n使える条件をまとめました👇\n(1/3)",
+              "weight": 122,
+              "chars": 73
             },
             {
-              "text": "予約前に見ておきたい条件はこちらです。\n\n✅割引: 最大60％引\n✅対象: 宿泊・ツアー\n✅予約期限: 1/31まで\n\n⚠️先着制のため早めの確認がおすすめです\n(2/3)",
-              "weight": 148,
-              "chars": 86
+              "text": "予約前に見ておきたい条件はこちらです。\n\n✅割引: 最大50％引\n✅対象: 宿泊\n✅予約期限: 2/27まで\n\n⚠️先着制のため早めの確認がおすすめです\n(2/3)",
+              "weight": 140,
+              "chars": 82
             },
             {
               "text": "使い方の手順はこちらから確認できます\n→ https://travel.hb-connect.co.jp/jtb-coupon/\n\n次の旅の計画に、よければ役立ててください。\n\n#旅行クーポン #JTB\n(3/3)",
