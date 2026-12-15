@@ -61,7 +61,71 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1161636",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ホテルグランバッハ熱海クレッシェンド 先着30名様限定 2,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "2,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "静岡県／熱海",
+    "regions": [
+      "静岡県"
+    ],
+    "booking_period": "～ 2026/12/20 12:00",
+    "travel_period": "2026/12/15 ～ 2027/03/07",
+    "stay_period": "2026/12/15 ～ 2027/03/07",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1161636",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1161636",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ホテルグランバッハ熱海クレッシェンド",
+      "hotel_url": "https://www.ikyu.com/00001943/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001943"
+      ],
+      "accommodations": [
+        {
+          "name": "ホテルグランバッハ熱海クレッシェンド",
+          "accommodation_id": "00001943",
+          "prefecture": "静岡県",
+          "area": "熱海",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着30名様限定 2,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2026-12-20T12:00:00+09:00",
+      "checkout_begin": "2026-12-15T00:00:00+09:00",
+      "checkout_end": "2027-03-07T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -124,7 +188,7 @@
       "checkout_end": "2026-12-24T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -188,7 +252,7 @@
       "checkout_end": "2026-12-29T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -251,7 +315,7 @@
       "checkout_end": "2026-12-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -316,7 +380,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -381,7 +445,7 @@
       "checkout_end": "2027-03-02T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -444,7 +508,7 @@
       "checkout_end": "2026-12-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -509,71 +573,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
-    }
-  },
-  {
-    "id": "ikkyu-1149554",
-    "provider": "ikkyu",
-    "provider_label": "一休.com",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "ikyu-coupon",
-    "title": "THE LUIGANS－Spa ＆ Resort－ザ・ルイガンズ． 枚数限定 2,000円OFFクーポン",
-    "category": "宿限定クーポン",
-    "discount": "2,000円割引",
-    "stock_status": "配布中",
-    "product_type": "宿泊",
-    "area": "福岡県／海の中道",
-    "regions": [
-      "福岡県"
-    ],
-    "booking_period": "～ 2026/12/31 12:00",
-    "travel_period": "2026/12/03 ～ 2027/05/31",
-    "stay_period": "2026/12/03 ～ 2027/05/31",
-    "coupon_codes": [],
-    "conditions": [
-      "予約金額30,000円以上",
-      "枚数限定",
-      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
-    ],
-    "source_url": "https://www.ikyu.com/coupons/accommodations",
-    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1149554",
-    "source_type": "official_page",
-    "fetch_method": "nuxt_data",
-    "last_checked": "2026-12-15",
-    "confidence": "high",
-    "display_type": "table",
-    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
-    "detail_data": {
-      "platform": "ikyu",
-      "platform_manage_id": "1149554",
-      "origin_provider": "ikkyu",
-      "shared_with": [],
-      "hotel_name": "THE LUIGANS－Spa ＆ Resort－ザ・ルイガンズ．",
-      "hotel_url": "https://www.ikyu.com/00000725/?discsort=1&lc=1&ppc=2&rc=1&st=1",
-      "accommodation_ids": [
-        "00000725"
-      ],
-      "accommodations": [
-        {
-          "name": "THE LUIGANS－Spa ＆ Resort－ザ・ルイガンズ．",
-          "accommodation_id": "00000725",
-          "prefecture": "福岡県",
-          "area": "海の中道",
-          "large_area": "西日本"
-        }
-      ],
-      "large_area": "西日本",
-      "description": "枚数限定 2,000円OFFクーポン",
-      "min_amount": 30000,
-      "expired_at": "2026-12-31T12:00:00+09:00",
-      "checkout_begin": "2026-12-03T00:00:00+09:00",
-      "checkout_end": "2027-05-31T00:00:00+09:00",
-      "day_use_exclude": false,
-      "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -637,7 +637,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -701,7 +701,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -765,7 +765,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -829,7 +829,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -893,7 +893,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -958,7 +958,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1022,7 +1022,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1087,7 +1087,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1152,7 +1152,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1219,7 +1219,7 @@
       "checkout_end": "2027-02-03T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1286,7 +1286,7 @@
       "checkout_end": "2027-04-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1353,7 +1353,7 @@
       "checkout_end": "2027-02-03T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1420,7 +1420,7 @@
       "checkout_end": "2027-04-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1487,7 +1487,7 @@
       "checkout_end": "2027-02-03T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1554,7 +1554,7 @@
       "checkout_end": "2027-04-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1619,7 +1619,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1685,7 +1685,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1751,7 +1751,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1817,7 +1817,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1884,7 +1884,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -1951,7 +1951,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2017,7 +2017,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2082,7 +2082,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2148,7 +2148,71 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1161648",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ベストウェスタン沖縄恩納ビーチ 先着30名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "沖縄県／恩納村",
+    "regions": [
+      "沖縄県"
+    ],
+    "booking_period": "～ 2026/12/20 12:00",
+    "travel_period": "2026/12/29 ～ 2027/01/31",
+    "stay_period": "2026/12/29 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額10,000円以上",
+      "先着30名様限定",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1161648",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1161648",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ベストウェスタン沖縄恩納ビーチ",
+      "hotel_url": "https://www.ikyu.com/00030136/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030136"
+      ],
+      "accommodations": [
+        {
+          "name": "ベストウェスタン沖縄恩納ビーチ",
+          "accommodation_id": "00030136",
+          "prefecture": "沖縄県",
+          "area": "恩納村",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着30名様限定 5,000円OFFクーポン",
+      "min_amount": 10000,
+      "expired_at": "2026-12-20T12:00:00+09:00",
+      "checkout_begin": "2026-12-29T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2215,7 +2279,7 @@
       "checkout_end": "2027-02-10T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2282,7 +2346,7 @@
       "checkout_end": "2027-02-10T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2349,7 +2413,7 @@
       "checkout_end": "2027-02-10T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2415,7 +2479,7 @@
       "checkout_end": "2027-02-10T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2481,7 +2545,7 @@
       "checkout_end": "2027-08-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2547,7 +2611,7 @@
       "checkout_end": "2027-08-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2613,7 +2677,7 @@
       "checkout_end": "2027-08-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2679,7 +2743,7 @@
       "checkout_end": "2027-08-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2745,7 +2809,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2811,7 +2875,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2877,7 +2941,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -2943,7 +3007,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3010,7 +3074,7 @@
       "checkout_end": "2026-12-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3074,7 +3138,7 @@
       "checkout_end": "2026-12-24T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3421,7 +3485,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": true,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3568,7 +3632,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": true,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3633,7 +3697,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3699,73 +3763,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
-    }
-  },
-  {
-    "id": "ikkyu-1145018",
-    "provider": "ikkyu",
-    "provider_label": "一休.com",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "ikyu-coupon",
-    "title": "ガーデンテラス長崎ホテル＆リゾート 先着50名様限定 5,000円OFFクーポン",
-    "category": "宿限定クーポン",
-    "discount": "5,000円割引",
-    "stock_status": "配布中",
-    "product_type": "宿泊",
-    "area": "長崎県／長崎市内",
-    "regions": [
-      "長崎県"
-    ],
-    "booking_period": "～ 2026/12/25 12:00",
-    "travel_period": "2027/01/02 ～ 2027/02/28",
-    "stay_period": "2027/01/02 ～ 2027/02/28",
-    "coupon_codes": [],
-    "conditions": [
-      "先着50名様限定",
-      "デイユース（日帰り）は対象外",
-      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
-    ],
-    "source_url": "https://www.ikyu.com/coupons/accommodations",
-    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1145018",
-    "source_type": "official_page",
-    "fetch_method": "nuxt_data",
-    "last_checked": "2026-12-15",
-    "confidence": "high",
-    "display_type": "table",
-    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
-    "detail_data": {
-      "platform": "ikyu",
-      "platform_manage_id": "1145018",
-      "origin_provider": "ikkyu",
-      "shared_with": [
-        "yahoo_travel"
-      ],
-      "hotel_name": "ガーデンテラス長崎ホテル＆リゾート",
-      "hotel_url": "https://www.ikyu.com/00001558/?discsort=1&lc=1&ppc=2&rc=1&st=1",
-      "accommodation_ids": [
-        "00001558"
-      ],
-      "accommodations": [
-        {
-          "name": "ガーデンテラス長崎ホテル＆リゾート",
-          "accommodation_id": "00001558",
-          "prefecture": "長崎県",
-          "area": "長崎市内",
-          "large_area": "西日本"
-        }
-      ],
-      "large_area": "西日本",
-      "description": "先着50名様限定 5,000円OFFクーポン",
-      "min_amount": null,
-      "expired_at": "2026-12-25T12:00:00+09:00",
-      "checkout_begin": "2027-01-02T00:00:00+09:00",
-      "checkout_end": "2027-02-28T00:00:00+09:00",
-      "day_use_exclude": true,
-      "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3831,37 +3829,38 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
-    "id": "ikkyu-1158344",
+    "id": "ikkyu-1160663",
     "provider": "ikkyu",
     "provider_label": "一休.com",
     "site_targets": [
       "welltrip"
     ],
     "article_slug": "ikyu-coupon",
-    "title": "ホテルふじ 先着20名様限定 2,000円OFFクーポン",
+    "title": "上諏訪温泉 ホテル紅や 先着10名様限定 1,000円OFFクーポン",
     "category": "宿限定クーポン",
-    "discount": "2,000円割引",
+    "discount": "1,000円割引",
     "stock_status": "配布中",
     "product_type": "宿泊",
-    "area": "山梨県／石和温泉",
+    "area": "長野県／上諏訪温泉",
     "regions": [
-      "山梨県"
+      "長野県"
     ],
     "booking_period": "～ 2026/12/25 12:00",
-    "travel_period": "2027/01/04 ～ 2027/03/12",
-    "stay_period": "2027/01/04 ～ 2027/03/12",
+    "travel_period": "2026/12/14 ～ 2027/03/31",
+    "stay_period": "2026/12/14 ～ 2027/03/31",
     "coupon_codes": [],
     "conditions": [
       "予約金額40,000円以上",
-      "先着20名様限定",
+      "先着10名様限定",
+      "デイユース（日帰り）は対象外",
       "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
     ],
     "source_url": "https://www.ikyu.com/coupons/accommodations",
-    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1158344",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1160663",
     "source_type": "official_page",
     "fetch_method": "nuxt_data",
     "last_checked": "2026-12-15",
@@ -3870,34 +3869,32 @@
     "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
     "detail_data": {
       "platform": "ikyu",
-      "platform_manage_id": "1158344",
+      "platform_manage_id": "1160663",
       "origin_provider": "ikkyu",
-      "shared_with": [
-        "yahoo_travel"
-      ],
-      "hotel_name": "ホテルふじ",
-      "hotel_url": "https://www.ikyu.com/00030477/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "shared_with": [],
+      "hotel_name": "上諏訪温泉 ホテル紅や",
+      "hotel_url": "https://www.ikyu.com/00002030/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
-        "00030477"
+        "00002030"
       ],
       "accommodations": [
         {
-          "name": "ホテルふじ",
-          "accommodation_id": "00030477",
-          "prefecture": "山梨県",
-          "area": "石和温泉",
+          "name": "上諏訪温泉 ホテル紅や",
+          "accommodation_id": "00002030",
+          "prefecture": "長野県",
+          "area": "上諏訪温泉",
           "large_area": "中日本"
         }
       ],
       "large_area": "中日本",
-      "description": "先着20名様限定 2,000円OFFクーポン",
+      "description": "先着10名様限定 1,000円OFFクーポン",
       "min_amount": 40000,
       "expired_at": "2026-12-25T12:00:00+09:00",
-      "checkout_begin": "2027-01-04T00:00:00+09:00",
-      "checkout_end": "2027-03-12T00:00:00+09:00",
-      "day_use_exclude": false,
+      "checkout_begin": "2026-12-14T00:00:00+09:00",
+      "checkout_end": "2027-03-31T00:00:00+09:00",
+      "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -3962,7 +3959,7 @@
       "checkout_end": "2026-12-26T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4002,7 +3999,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1159876",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "amarancia cottage hugging nature house",
       "hotel_url": "https://www.ikyu.com/00031296/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4025,7 +4024,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4091,7 +4090,7 @@
       "checkout_end": "2026-12-29T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4157,7 +4156,7 @@
       "checkout_end": "2026-12-29T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4223,7 +4222,7 @@
       "checkout_end": "2026-12-29T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4289,7 +4288,7 @@
       "checkout_end": "2026-12-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4356,7 +4355,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4422,7 +4421,7 @@
       "checkout_end": "2027-01-11T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4486,7 +4485,72 @@
       "checkout_end": "2026-12-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1125257",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "たびのホテルlit豊川駅前 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "愛知県／JR豊川駅から徒歩1分",
+    "regions": [
+      "愛知県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/11/01 ～ 2027/01/31",
+    "stay_period": "2026/11/01 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額8,000円以上",
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1125257",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1125257",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "たびのホテルlit豊川駅前",
+      "hotel_url": "https://www.ikyu.com/00082811/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00082811"
+      ],
+      "accommodations": [
+        {
+          "name": "たびのホテルlit豊川駅前",
+          "accommodation_id": "00082811",
+          "prefecture": "愛知県",
+          "area": "JR豊川駅から徒歩1分",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": 8000,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-11-01T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4552,7 +4616,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4618,7 +4682,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4684,7 +4748,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4750,7 +4814,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4816,7 +4880,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4882,7 +4946,71 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1127014",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "一の宿倶楽部 数寄の宿 野鶴亭 先着20名様限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "鹿児島県／霧島",
+    "regions": [
+      "鹿児島県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/12/02 ～ 2027/01/31",
+    "stay_period": "2026/12/02 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "先着20名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1127014",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1127014",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "一の宿倶楽部 数寄の宿 野鶴亭",
+      "hotel_url": "https://www.ikyu.com/00001323/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001323"
+      ],
+      "accommodations": [
+        {
+          "name": "数寄の宿 野鶴亭",
+          "accommodation_id": "00001323",
+          "prefecture": "鹿児島県",
+          "area": "霧島",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "先着20名様限定 3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-02T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -4948,7 +5076,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5014,7 +5142,135 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1127027",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "一の宿倶楽部 那須別邸 回 先着20名様限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "栃木県／那須",
+    "regions": [
+      "栃木県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/12/02 ～ 2027/01/31",
+    "stay_period": "2026/12/02 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "先着20名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1127027",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1127027",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "一の宿倶楽部 那須別邸 回",
+      "hotel_url": "https://www.ikyu.com/00001830/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001830"
+      ],
+      "accommodations": [
+        {
+          "name": "那須別邸 回",
+          "accommodation_id": "00001830",
+          "prefecture": "栃木県",
+          "area": "那須",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着20名様限定 3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-02T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1127028",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "一の宿倶楽部 那須高原の宿 山水閣 先着20名様限定 3,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "3,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "栃木県／那須",
+    "regions": [
+      "栃木県"
+    ],
+    "booking_period": "～ 2026/12/31 12:00",
+    "travel_period": "2026/12/02 ～ 2027/01/31",
+    "stay_period": "2026/12/02 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "先着20名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1127028",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1127028",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "一の宿倶楽部 那須高原の宿 山水閣",
+      "hotel_url": "https://www.ikyu.com/00000910/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00000910"
+      ],
+      "accommodations": [
+        {
+          "name": "那須高原の宿 山水閣",
+          "accommodation_id": "00000910",
+          "prefecture": "栃木県",
+          "area": "那須",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "先着20名様限定 3,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2026-12-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-02T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5080,73 +5336,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
-    }
-  },
-  {
-    "id": "ikkyu-1127031",
-    "provider": "ikkyu",
-    "provider_label": "一休.com",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "ikyu-coupon",
-    "title": "一の宿倶楽部 藤龍館 先着20名様限定 3,000円OFFクーポン",
-    "category": "宿限定クーポン",
-    "discount": "3,000円割引",
-    "stock_status": "配布中",
-    "product_type": "宿泊",
-    "area": "福島県／会津・湯野上",
-    "regions": [
-      "福島県"
-    ],
-    "booking_period": "～ 2026/12/31 12:00",
-    "travel_period": "2026/12/02 ～ 2027/01/31",
-    "stay_period": "2026/12/02 ～ 2027/01/31",
-    "coupon_codes": [],
-    "conditions": [
-      "先着20名様限定",
-      "デイユース（日帰り）は対象外",
-      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
-    ],
-    "source_url": "https://www.ikyu.com/coupons/accommodations",
-    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1127031",
-    "source_type": "official_page",
-    "fetch_method": "nuxt_data",
-    "last_checked": "2026-12-15",
-    "confidence": "high",
-    "display_type": "table",
-    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
-    "detail_data": {
-      "platform": "ikyu",
-      "platform_manage_id": "1127031",
-      "origin_provider": "ikkyu",
-      "shared_with": [
-        "yahoo_travel"
-      ],
-      "hotel_name": "一の宿倶楽部 藤龍館",
-      "hotel_url": "https://www.ikyu.com/00001427/?discsort=1&lc=1&ppc=2&rc=1&st=1",
-      "accommodation_ids": [
-        "00001427"
-      ],
-      "accommodations": [
-        {
-          "name": "藤龍館",
-          "accommodation_id": "00001427",
-          "prefecture": "福島県",
-          "area": "会津・湯野上",
-          "large_area": "東日本"
-        }
-      ],
-      "large_area": "東日本",
-      "description": "先着20名様限定 3,000円OFFクーポン",
-      "min_amount": null,
-      "expired_at": "2026-12-31T12:00:00+09:00",
-      "checkout_begin": "2026-12-02T00:00:00+09:00",
-      "checkout_end": "2027-01-31T00:00:00+09:00",
-      "day_use_exclude": true,
-      "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5212,7 +5402,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5279,7 +5469,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5345,7 +5535,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5411,7 +5601,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5477,7 +5667,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5543,7 +5733,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5609,7 +5799,7 @@
       "checkout_end": "2027-10-01T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5676,7 +5866,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5743,7 +5933,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5810,7 +6000,7 @@
       "checkout_end": "2027-03-20T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5876,7 +6066,7 @@
       "checkout_end": "2027-03-20T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -5942,7 +6132,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6008,7 +6198,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6075,7 +6265,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6141,7 +6331,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6207,7 +6397,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6273,7 +6463,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6339,7 +6529,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6405,7 +6595,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6471,7 +6661,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6537,7 +6727,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6603,7 +6793,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6669,7 +6859,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6735,7 +6925,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6801,7 +6991,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6867,7 +7057,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -6934,7 +7124,7 @@
       "checkout_end": "2027-01-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7001,7 +7191,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7068,7 +7258,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7135,239 +7325,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
-    }
-  },
-  {
-    "id": "ikkyu-1158286",
-    "provider": "ikkyu",
-    "provider_label": "一休.com",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "ikyu-coupon",
-    "title": "スイスホテル南海大阪 枚数限定 5,000円OFFクーポン",
-    "category": "宿限定クーポン",
-    "discount": "5,000円割引",
-    "stock_status": "配布中",
-    "product_type": "宿泊",
-    "area": "大阪府／南海なんば駅直結",
-    "regions": [
-      "大阪府"
-    ],
-    "booking_period": "～ 2026/12/31 12:00",
-    "travel_period": "2027/01/02 ～ 2027/02/21",
-    "stay_period": "2027/01/02 ～ 2027/02/21",
-    "coupon_codes": [],
-    "conditions": [
-      "予約金額40,000円以上",
-      "枚数限定",
-      "デイユース（日帰り）は対象外",
-      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
-    ],
-    "source_url": "https://www.ikyu.com/coupons/accommodations",
-    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1158286",
-    "source_type": "official_page",
-    "fetch_method": "nuxt_data",
-    "last_checked": "2026-12-15",
-    "confidence": "high",
-    "display_type": "table",
-    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
-    "detail_data": {
-      "platform": "ikyu",
-      "platform_manage_id": "1158286",
-      "origin_provider": "ikkyu",
-      "shared_with": [],
-      "hotel_name": "スイスホテル南海大阪",
-      "hotel_url": "https://www.ikyu.com/00000281/?discsort=1&lc=1&ppc=2&rc=1&st=1",
-      "accommodation_ids": [
-        "00000281"
-      ],
-      "accommodations": [
-        {
-          "name": "スイスホテル南海大阪",
-          "accommodation_id": "00000281",
-          "prefecture": "大阪府",
-          "area": "南海なんば駅直結",
-          "large_area": "西日本"
-        }
-      ],
-      "large_area": "西日本",
-      "description": "枚数限定 5,000円OFFクーポン",
-      "min_amount": 40000,
-      "expired_at": "2026-12-31T12:00:00+09:00",
-      "checkout_begin": "2027-01-02T00:00:00+09:00",
-      "checkout_end": "2027-02-21T00:00:00+09:00",
-      "day_use_exclude": true,
-      "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
-    }
-  },
-  {
-    "id": "ikkyu-1158287",
-    "provider": "ikkyu",
-    "provider_label": "一休.com",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "ikyu-coupon",
-    "title": "スイスホテル南海大阪 枚数限定 5,000円OFFクーポン",
-    "category": "宿限定クーポン",
-    "discount": "5,000円割引",
-    "stock_status": "配布中",
-    "product_type": "宿泊",
-    "area": "大阪府／南海なんば駅直結",
-    "regions": [
-      "大阪府"
-    ],
-    "booking_period": "～ 2026/12/31 12:00",
-    "travel_period": "2027/02/26 ～ 2027/04/30",
-    "stay_period": "2027/02/26 ～ 2027/04/30",
-    "coupon_codes": [],
-    "conditions": [
-      "予約金額40,000円以上",
-      "枚数限定",
-      "デイユース（日帰り）は対象外",
-      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
-    ],
-    "source_url": "https://www.ikyu.com/coupons/accommodations",
-    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1158287",
-    "source_type": "official_page",
-    "fetch_method": "nuxt_data",
-    "last_checked": "2026-12-15",
-    "confidence": "high",
-    "display_type": "table",
-    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
-    "detail_data": {
-      "platform": "ikyu",
-      "platform_manage_id": "1158287",
-      "origin_provider": "ikkyu",
-      "shared_with": [],
-      "hotel_name": "スイスホテル南海大阪",
-      "hotel_url": "https://www.ikyu.com/00000281/?discsort=1&lc=1&ppc=2&rc=1&st=1",
-      "accommodation_ids": [
-        "00000281"
-      ],
-      "accommodations": [
-        {
-          "name": "スイスホテル南海大阪",
-          "accommodation_id": "00000281",
-          "prefecture": "大阪府",
-          "area": "南海なんば駅直結",
-          "large_area": "西日本"
-        }
-      ],
-      "large_area": "西日本",
-      "description": "枚数限定 5,000円OFFクーポン",
-      "min_amount": 40000,
-      "expired_at": "2026-12-31T12:00:00+09:00",
-      "checkout_begin": "2027-02-26T00:00:00+09:00",
-      "checkout_end": "2027-04-30T00:00:00+09:00",
-      "day_use_exclude": true,
-      "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
-    }
-  },
-  {
-    "id": "ikkyu-1140222",
-    "provider": "ikkyu",
-    "provider_label": "一休.com",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "ikyu-coupon",
-    "title": "グランビスタ ホテル＆リゾート 枚数限定 1,000円OFFクーポン",
-    "category": "宿限定クーポン",
-    "discount": "1,000円割引",
-    "stock_status": "配布中",
-    "product_type": "宿泊",
-    "area": "京都府／地下鉄烏丸線「四条」駅より徒歩5分",
-    "regions": [
-      "京都府",
-      "東京都",
-      "広島県",
-      "石川県",
-      "大阪府"
-    ],
-    "booking_period": "～ 2027/01/03 12:00",
-    "travel_period": "2026/12/01 ～ 2027/03/31",
-    "stay_period": "2026/12/01 ～ 2027/03/31",
-    "coupon_codes": [],
-    "conditions": [
-      "予約金額20,000円以上",
-      "枚数限定",
-      "デイユース（日帰り）は対象外",
-      "対象施設5軒（グループ共通）",
-      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
-    ],
-    "source_url": "https://www.ikyu.com/coupons/accommodations",
-    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1140222",
-    "source_type": "official_page",
-    "fetch_method": "nuxt_data",
-    "last_checked": "2026-12-15",
-    "confidence": "high",
-    "display_type": "table",
-    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
-    "detail_data": {
-      "platform": "ikyu",
-      "platform_manage_id": "1140222",
-      "origin_provider": "ikkyu",
-      "shared_with": [],
-      "hotel_name": "グランビスタ ホテル＆リゾート",
-      "hotel_url": "https://www.ikyu.com/00081435/?discsort=1&lc=1&ppc=2&rc=1&st=1",
-      "accommodation_ids": [
-        "00081435",
-        "00081436",
-        "00081676",
-        "00081677",
-        "00082140"
-      ],
-      "accommodations": [
-        {
-          "name": "ホテルインターゲート京都 四条新町",
-          "accommodation_id": "00081435",
-          "prefecture": "京都府",
-          "area": "地下鉄烏丸線「四条」駅より徒歩5分",
-          "large_area": "西日本"
-        },
-        {
-          "name": "ホテルインターゲート東京 京橋",
-          "accommodation_id": "00081436",
-          "prefecture": "東京都",
-          "area": "銀座線京橋駅・都営浅草線宝町駅 徒歩1分",
-          "large_area": "東日本"
-        },
-        {
-          "name": "ホテルインターゲート広島",
-          "accommodation_id": "00081676",
-          "prefecture": "広島県",
-          "area": "広島電鉄 八丁堀駅より徒歩にて約3分",
-          "large_area": "西日本"
-        },
-        {
-          "name": "ホテルインターゲート金沢",
-          "accommodation_id": "00081677",
-          "prefecture": "石川県",
-          "area": "JR金沢駅からタクシーで約10分",
-          "large_area": "中日本"
-        },
-        {
-          "name": "ホテルインターゲート大阪 梅田",
-          "accommodation_id": "00082140",
-          "prefecture": "大阪府",
-          "area": "JR大阪駅徒歩5分",
-          "large_area": "西日本"
-        }
-      ],
-      "large_area": "西日本",
-      "description": "枚数限定 1,000円OFFクーポン",
-      "min_amount": 20000,
-      "expired_at": "2027-01-03T12:00:00+09:00",
-      "checkout_begin": "2026-12-01T00:00:00+09:00",
-      "checkout_end": "2027-03-31T00:00:00+09:00",
-      "day_use_exclude": true,
-      "is_hotel_group_coupon": true,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7432,7 +7390,7 @@
       "checkout_end": "2027-01-06T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7498,7 +7456,7 @@
       "checkout_end": "2027-03-19T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7563,7 +7521,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7628,7 +7586,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7693,7 +7651,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7760,7 +7718,7 @@
       "checkout_end": "2027-01-14T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7827,7 +7785,261 @@
       "checkout_end": "2027-01-14T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1153253",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "雨晴温泉 磯はなび 先着10名様限定 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "富山県／高岡市(雨晴)",
+    "regions": [
+      "富山県"
+    ],
+    "booking_period": "～ 2027/01/13 12:00",
+    "travel_period": "2026/12/06 ～ 2027/01/14",
+    "stay_period": "2026/12/06 ～ 2027/01/14",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額60,000円以上",
+      "先着10名様限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1153253",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1153253",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "雨晴温泉 磯はなび",
+      "hotel_url": "https://www.ikyu.com/00030085/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00030085"
+      ],
+      "accommodations": [
+        {
+          "name": "雨晴温泉 磯はなび",
+          "accommodation_id": "00030085",
+          "prefecture": "富山県",
+          "area": "高岡市(雨晴)",
+          "large_area": "中日本"
+        }
+      ],
+      "large_area": "中日本",
+      "description": "先着10名様限定 5,000円OFFクーポン",
+      "min_amount": 60000,
+      "expired_at": "2027-01-13T12:00:00+09:00",
+      "checkout_begin": "2026-12-06T00:00:00+09:00",
+      "checkout_end": "2027-01-14T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1156092",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAクラウンプラザリゾート安比高原 by IHG 5,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "5,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "岩手県／安比高原",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "～ 2027/01/15 12:00",
+    "travel_period": "2026/12/15 ～ 2027/01/15",
+    "stay_period": "2026/12/15 ～ 2027/01/15",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額50,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1156092",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1156092",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAクラウンプラザリゾート安比高原 by IHG",
+      "hotel_url": "https://www.ikyu.com/00001098/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001098"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAクラウンプラザリゾート安比高原 by IHG",
+          "accommodation_id": "00001098",
+          "prefecture": "岩手県",
+          "area": "安比高原",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "5,000円OFFクーポン",
+      "min_amount": 50000,
+      "expired_at": "2027-01-15T12:00:00+09:00",
+      "checkout_begin": "2026-12-15T00:00:00+09:00",
+      "checkout_end": "2027-01-15T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1156095",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAクラウンプラザリゾート安比高原 by IHG 10,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "10,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "岩手県／安比高原",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "～ 2027/01/15 12:00",
+    "travel_period": "2026/12/15 ～ 2027/01/15",
+    "stay_period": "2026/12/15 ～ 2027/01/15",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額100,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1156095",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1156095",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAクラウンプラザリゾート安比高原 by IHG",
+      "hotel_url": "https://www.ikyu.com/00001098/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001098"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAクラウンプラザリゾート安比高原 by IHG",
+          "accommodation_id": "00001098",
+          "prefecture": "岩手県",
+          "area": "安比高原",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "10,000円OFFクーポン",
+      "min_amount": 100000,
+      "expired_at": "2027-01-15T12:00:00+09:00",
+      "checkout_begin": "2026-12-15T00:00:00+09:00",
+      "checkout_end": "2027-01-15T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1156096",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "ANAクラウンプラザリゾート安比高原 by IHG 15,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "15,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "岩手県／安比高原",
+    "regions": [
+      "岩手県"
+    ],
+    "booking_period": "～ 2027/01/15 12:00",
+    "travel_period": "2026/12/15 ～ 2027/01/15",
+    "stay_period": "2026/12/15 ～ 2027/01/15",
+    "coupon_codes": [],
+    "conditions": [
+      "予約金額150,000円以上",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1156096",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1156096",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "ANAクラウンプラザリゾート安比高原 by IHG",
+      "hotel_url": "https://www.ikyu.com/00001098/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00001098"
+      ],
+      "accommodations": [
+        {
+          "name": "ANAクラウンプラザリゾート安比高原 by IHG",
+          "accommodation_id": "00001098",
+          "prefecture": "岩手県",
+          "area": "安比高原",
+          "large_area": "東日本"
+        }
+      ],
+      "large_area": "東日本",
+      "description": "15,000円OFFクーポン",
+      "min_amount": 150000,
+      "expired_at": "2027-01-15T12:00:00+09:00",
+      "checkout_begin": "2026-12-15T00:00:00+09:00",
+      "checkout_end": "2027-01-15T00:00:00+09:00",
+      "day_use_exclude": false,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7894,7 +8106,7 @@
       "checkout_end": "2027-02-11T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -7960,7 +8172,7 @@
       "checkout_end": "2027-01-29T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8026,7 +8238,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8093,7 +8305,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8157,7 +8369,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8221,7 +8433,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8287,7 +8499,7 @@
       "checkout_end": "2027-02-24T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8354,7 +8566,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8421,7 +8633,71 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
+    }
+  },
+  {
+    "id": "ikkyu-1161622",
+    "provider": "ikkyu",
+    "provider_label": "一休.com",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "ikyu-coupon",
+    "title": "JR九州ホテル長崎 枚数限定 1,000円OFFクーポン",
+    "category": "宿限定クーポン",
+    "discount": "1,000円割引",
+    "stock_status": "配布中",
+    "product_type": "宿泊",
+    "area": "長崎県／JR長崎駅東口より徒歩3～5分",
+    "regions": [
+      "長崎県"
+    ],
+    "booking_period": "～ 2027/01/31 12:00",
+    "travel_period": "2026/12/20 ～ 2027/01/31",
+    "stay_period": "2026/12/20 ～ 2027/01/31",
+    "coupon_codes": [],
+    "conditions": [
+      "枚数限定",
+      "デイユース（日帰り）は対象外",
+      "一休会員でログインしてクーポンを獲得（予約入力画面で自動選択）"
+    ],
+    "source_url": "https://www.ikyu.com/coupons/accommodations",
+    "detail_url": "https://www.ikyu.com/coupons/accommodations?cmid=1161622",
+    "source_type": "official_page",
+    "fetch_method": "nuxt_data",
+    "last_checked": "2026-12-15",
+    "confidence": "high",
+    "display_type": "table",
+    "placement_hint": "一休.comの宿限定クーポン一覧（公式確認済み）",
+    "detail_data": {
+      "platform": "ikyu",
+      "platform_manage_id": "1161622",
+      "origin_provider": "ikkyu",
+      "shared_with": [],
+      "hotel_name": "JR九州ホテル長崎",
+      "hotel_url": "https://www.ikyu.com/00080238/?discsort=1&lc=1&ppc=2&rc=1&st=1",
+      "accommodation_ids": [
+        "00080238"
+      ],
+      "accommodations": [
+        {
+          "name": "JR九州ホテル長崎",
+          "accommodation_id": "00080238",
+          "prefecture": "長崎県",
+          "area": "JR長崎駅東口より徒歩3～5分",
+          "large_area": "西日本"
+        }
+      ],
+      "large_area": "西日本",
+      "description": "枚数限定 1,000円OFFクーポン",
+      "min_amount": null,
+      "expired_at": "2027-01-31T12:00:00+09:00",
+      "checkout_begin": "2026-12-20T00:00:00+09:00",
+      "checkout_end": "2027-01-31T00:00:00+09:00",
+      "day_use_exclude": true,
+      "is_hotel_group_coupon": false,
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8488,7 +8764,7 @@
       "checkout_end": "2027-03-02T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8553,7 +8829,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8620,7 +8896,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8684,7 +8960,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8749,7 +9025,7 @@
       "checkout_end": "2027-11-18T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8815,7 +9091,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8881,7 +9157,7 @@
       "checkout_end": "2027-03-01T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -8945,7 +9221,7 @@
       "checkout_end": "2027-03-11T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9010,7 +9286,7 @@
       "checkout_end": "2027-09-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9077,7 +9353,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9122,7 +9398,7 @@
       "ended_label": false,
       "search_url": "https://www.ikyu.com/tohoku/120240/",
       "raw_discount": "最大40,000円OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9167,7 +9443,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/tohoku/120220/",
       "raw_discount": "最大50%OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9212,7 +9488,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9257,7 +9533,7 @@
       "ended_label": false,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9302,7 +9578,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9347,7 +9623,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9392,7 +9668,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/koshinetsu/210551/",
       "raw_discount": "最大30%OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9437,7 +9713,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9482,7 +9758,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9527,7 +9803,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9572,7 +9848,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9617,7 +9893,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9662,7 +9938,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9707,7 +9983,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/kyushu/350906/",
       "raw_discount": "最大50%OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9752,7 +10028,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/kyushu/350907/",
       "raw_discount": "最大50%OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9797,7 +10073,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/kyushu/350902/",
       "raw_discount": "最大50%OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9842,7 +10118,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/kyushu/350905/",
       "raw_discount": "最大60%OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9887,7 +10163,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/kyushu/350904/",
       "raw_discount": "最大60%OFFクーポン",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9932,7 +10208,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -9977,7 +10253,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   },
   {
@@ -10022,7 +10298,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2026-12-14.json"
+      "sibling_checked_file": "coupons_2026-12-15.json"
     }
   }
 ]
