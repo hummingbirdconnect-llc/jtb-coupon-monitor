@@ -1,5 +1,5 @@
 {
-  "completed_at": "2026-12-17T06:24:37.317519+09:00",
+  "completed_at": "2026-12-17T07:39:17.853592+09:00",
   "scope": "due",
   "provider_count": 8,
   "error_count": 0,
@@ -37,9 +37,9 @@
       "provider_label": "JTB",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2026-12-17T06:08:51.638696+09:00",
-      "completed_at": "2026-12-17T06:22:30.624017+09:00",
-      "official_fetched_at": "2026-12-17T06:22:30.624017+09:00",
+      "started_at": "2026-12-17T07:25:05.721001+09:00",
+      "completed_at": "2026-12-17T07:37:15.521373+09:00",
+      "official_fetched_at": "2026-12-17T07:37:15.521373+09:00",
       "needs_review": false,
       "data_date": "2026-12-17",
       "freshness_status": "fresh",
@@ -49,16 +49,16 @@
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2026-12-17T06:22:30.624017+09:00"
+      "deep_dive_at": "2026-12-17T07:37:15.521373+09:00"
     },
     {
       "provider_id": "knt",
       "provider_label": "近畿日本ツーリスト",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2026-12-17T06:22:30.635921+09:00",
-      "completed_at": "2026-12-17T06:23:15.715036+09:00",
-      "official_fetched_at": "2026-12-17T06:23:15.715036+09:00",
+      "started_at": "2026-12-17T07:37:15.527649+09:00",
+      "completed_at": "2026-12-17T07:38:04.029558+09:00",
+      "official_fetched_at": "2026-12-17T07:38:04.029558+09:00",
       "needs_review": false,
       "data_date": "2026-12-17",
       "freshness_status": "fresh",
@@ -68,16 +68,16 @@
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2026-12-17T06:23:15.715036+09:00"
+      "deep_dive_at": "2026-12-17T07:38:04.029558+09:00"
     },
     {
       "provider_id": "jalpack",
       "provider_label": "JALパック",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2026-12-17T06:23:15.716419+09:00",
-      "completed_at": "2026-12-17T06:23:56.489948+09:00",
-      "official_fetched_at": "2026-12-17T06:23:56.489948+09:00",
+      "started_at": "2026-12-17T07:38:04.030594+09:00",
+      "completed_at": "2026-12-17T07:38:51.409751+09:00",
+      "official_fetched_at": "2026-12-17T07:38:51.409751+09:00",
       "needs_review": false,
       "data_date": "2026-12-17",
       "freshness_status": "fresh",
@@ -87,15 +87,15 @@
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2026-12-17T06:23:56.489948+09:00"
+      "deep_dive_at": "2026-12-17T07:38:51.409751+09:00"
     },
     {
       "provider_id": "jalan",
       "provider_label": "じゃらん",
       "check_type": "official_page_candidate",
-      "started_at": "2026-12-17T06:23:56.491357+09:00",
-      "completed_at": "2026-12-17T06:24:11.775361+09:00",
-      "official_fetched_at": "2026-12-17T06:24:11.775368+09:00",
+      "started_at": "2026-12-17T07:38:51.411000+09:00",
+      "completed_at": "2026-12-17T07:39:00.163414+09:00",
+      "official_fetched_at": "2026-12-17T07:39:00.163423+09:00",
       "source_results": [
         {
           "url": "https://www.jalan.net/jalancponsum/",
@@ -344,9 +344,9 @@
       "provider_id": "rakuten_travel",
       "provider_label": "楽天トラベル",
       "check_type": "official_page_candidate",
-      "started_at": "2026-12-17T06:24:11.777613+09:00",
-      "completed_at": "2026-12-17T06:24:25.975109+09:00",
-      "official_fetched_at": "2026-12-17T06:24:25.975116+09:00",
+      "started_at": "2026-12-17T07:39:00.165715+09:00",
+      "completed_at": "2026-12-17T07:39:07.456199+09:00",
+      "official_fetched_at": "2026-12-17T07:39:07.456205+09:00",
       "source_results": [
         {
           "url": "https://travel.rakuten.co.jp/coupon/",
@@ -566,9 +566,9 @@
       "provider_id": "asoview",
       "provider_label": "アソビュー",
       "check_type": "official_page_candidate",
-      "started_at": "2026-12-17T06:24:25.983207+09:00",
-      "completed_at": "2026-12-17T06:24:32.801023+09:00",
-      "official_fetched_at": "2026-12-17T06:24:32.801031+09:00",
+      "started_at": "2026-12-17T07:39:07.460107+09:00",
+      "completed_at": "2026-12-17T07:39:13.320966+09:00",
+      "official_fetched_at": "2026-12-17T07:39:13.320972+09:00",
       "source_results": [
         {
           "url": "https://www.asoview.com/coupon/",
@@ -628,9 +628,9 @@
       "provider_id": "tobu_top_tours",
       "provider_label": "東武トップツアーズ",
       "check_type": "official_page_candidate",
-      "started_at": "2026-12-17T06:24:32.804603+09:00",
-      "completed_at": "2026-12-17T06:24:36.021628+09:00",
-      "official_fetched_at": "2026-12-17T06:24:36.021635+09:00",
+      "started_at": "2026-12-17T07:39:13.321984+09:00",
+      "completed_at": "2026-12-17T07:39:16.592345+09:00",
+      "official_fetched_at": "2026-12-17T07:39:16.592351+09:00",
       "source_results": [
         {
           "url": "https://tobutoptours.jp/members_new/coupon/",
@@ -689,9 +689,9 @@
       "provider_label": "るるぶトラベル",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2026-12-17T06:24:36.023447+09:00",
-      "completed_at": "2026-12-17T06:24:37.314071+09:00",
-      "official_fetched_at": "2026-12-17T06:24:37.314071+09:00",
+      "started_at": "2026-12-17T07:39:16.593445+09:00",
+      "completed_at": "2026-12-17T07:39:17.849956+09:00",
+      "official_fetched_at": "2026-12-17T07:39:17.849956+09:00",
       "needs_review": false,
       "data_date": "2026-12-17",
       "freshness_status": "fresh",
@@ -701,7 +701,7 @@
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2026-12-17T06:24:37.314071+09:00"
+      "deep_dive_at": "2026-12-17T07:39:17.849956+09:00"
     }
   ]
 }
