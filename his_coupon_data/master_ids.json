@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-16T07:25:59.727488+09:00",
+  "last_updated": "2026-12-16T15:48:54.401029+09:00",
   "ids": {
-    "1fea0af35a06": {
+    "bb7ce1112714": {
       "category": "オーストラリアツアー",
-      "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアーお1人様最大20,000円引き",
+      "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアー1名様につき最大20,000円引き",
       "discount": "最大20,000円引き",
       "region_codes": [
         "kanto",
@@ -136,6 +136,37 @@
         "沖縄版"
       ]
     },
+    "6a0f41c74707": {
+      "category": "国内バスツアー",
+      "title": "早めの予約がお得！1名様につき最大3,000円引き",
+      "discount": "最大3,000円引き",
+      "region_codes": [
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
+      ],
+      "region_labels": [
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
+      ]
+    },
     "ee6c43ff5adf": {
       "category": "国内航空券＋ホテル",
       "title": "早めの予約がお得！1グループ最大10,000円引き",
@@ -178,10 +209,10 @@
         "首都圏版"
       ]
     },
-    "6a0f41c74707": {
-      "category": "国内バスツアー",
-      "title": "早めの予約がお得！1名様につき最大3,000円引き",
-      "discount": "最大3,000円引き",
+    "dca1b1ed227f": {
+      "category": "国内旅行",
+      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
+      "discount": "最大5,000円引き",
       "region_codes": [
         "kanto",
         "hokkaido",
@@ -209,26 +240,35 @@
         "沖縄版"
       ]
     },
-    "dca1b1ed227f": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "kanto"
-      ],
-      "region_labels": [
-        "首都圏版"
-      ]
-    },
     "4a65989ea216": {
       "category": "国内旅行",
       "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
       "discount": "最大6,000円引き",
       "region_codes": [
-        "kanto"
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
       ],
       "region_labels": [
-        "首都圏版"
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
       ]
     },
     "7f79a514aaa9": {
@@ -236,10 +276,30 @@
       "title": "学生一人旅応援！1名様につき1,000円引き",
       "discount": "1,000円引き",
       "region_codes": [
-        "kanto"
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
       ],
       "region_labels": [
-        "首都圏版"
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
       ]
     },
     "2291e0cd6211-1c6fe3": {
@@ -263,39 +323,6 @@
         "四国版",
         "九州版",
         "沖縄版"
-      ]
-    },
-    "dca1b1ed227f-d3bd5e": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "hokkaido"
-      ],
-      "region_labels": [
-        "北海道版"
-      ]
-    },
-    "4a65989ea216-d34306": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "hokkaido"
-      ],
-      "region_labels": [
-        "北海道版"
-      ]
-    },
-    "7f79a514aaa9-f4629c": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "hokkaido"
-      ],
-      "region_labels": [
-        "北海道版"
       ]
     },
     "56115f418d27-ad1a4d": {
@@ -358,17 +385,19 @@
         "四国版"
       ]
     },
-    "8022eb20d28d-d4f959": {
+    "8022eb20d28d-7d8d27": {
       "category": "海外添乗員同行ツアー",
       "title": "岩手・秋田県在住の方に10,000円交通費サポート",
       "discount": "",
       "region_codes": [
         "tohoku",
-        "koshinetsu"
+        "koshinetsu",
+        "shikoku"
       ],
       "region_labels": [
         "東北版",
-        "甲信越（新潟）版"
+        "甲信越（新潟）版",
+        "四国版"
       ]
     },
     "4f386cab4bfd-272b82": {
@@ -566,45 +595,6 @@
         "四国版"
       ]
     },
-    "dca1b1ed227f-aee4e7": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "tohoku",
-        "koshinetsu"
-      ],
-      "region_labels": [
-        "東北版",
-        "甲信越（新潟）版"
-      ]
-    },
-    "4a65989ea216-aeb2a4": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "tohoku",
-        "koshinetsu"
-      ],
-      "region_labels": [
-        "東北版",
-        "甲信越（新潟）版"
-      ]
-    },
-    "7f79a514aaa9-696765": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "tohoku",
-        "koshinetsu"
-      ],
-      "region_labels": [
-        "東北版",
-        "甲信越（新潟）版"
-      ]
-    },
     "ae0ca4be18e6-0bee43": {
       "category": "【東北・新潟発着】国内ツアー",
       "title": "初夢フェア 国内ウルトラクーポン東北・新潟発着国内ツアーが最大10,000円引き",
@@ -633,45 +623,6 @@
         "北陸版"
       ]
     },
-    "dca1b1ed227f-ef3629": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "chubu",
-        "hokuriku"
-      ],
-      "region_labels": [
-        "中部版",
-        "北陸版"
-      ]
-    },
-    "4a65989ea216-0a59eb": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "chubu",
-        "hokuriku"
-      ],
-      "region_labels": [
-        "中部版",
-        "北陸版"
-      ]
-    },
-    "7f79a514aaa9-37a0bc": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "chubu",
-        "hokuriku"
-      ],
-      "region_labels": [
-        "中部版",
-        "北陸版"
-      ]
-    },
     "2291e0cd6211-039698": {
       "category": "沖縄ツアー",
       "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
@@ -683,116 +634,6 @@
         "関西版"
       ]
     },
-    "dca1b1ed227f-621741": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "kansai"
-      ],
-      "region_labels": [
-        "関西版"
-      ]
-    },
-    "4a65989ea216-71a13e": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "kansai"
-      ],
-      "region_labels": [
-        "関西版"
-      ]
-    },
-    "7f79a514aaa9-37ec2b": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "kansai"
-      ],
-      "region_labels": [
-        "関西版"
-      ]
-    },
-    "dca1b1ed227f-16ac21": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "chugoku"
-      ],
-      "region_labels": [
-        "中国版"
-      ]
-    },
-    "4a65989ea216-2efb8e": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "chugoku"
-      ],
-      "region_labels": [
-        "中国版"
-      ]
-    },
-    "7f79a514aaa9-db413d": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "chugoku"
-      ],
-      "region_labels": [
-        "中国版"
-      ]
-    },
-    "8022eb20d28d-28625c": {
-      "category": "海外添乗員同行ツアー",
-      "title": "岩手・秋田県在住の方に10,000円交通費サポート",
-      "discount": "",
-      "region_codes": [
-        "shikoku"
-      ],
-      "region_labels": [
-        "四国版"
-      ]
-    },
-    "dca1b1ed227f-1cbf81": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "shikoku"
-      ],
-      "region_labels": [
-        "四国版"
-      ]
-    },
-    "4a65989ea216-dac126": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "shikoku"
-      ],
-      "region_labels": [
-        "四国版"
-      ]
-    },
-    "7f79a514aaa9-535f66": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "shikoku"
-      ],
-      "region_labels": [
-        "四国版"
-      ]
-    },
     "ef419153a177-b6265b": {
       "category": "九州発 海外旅行",
       "title": "2・3月出発限定 3名以上の予約がお得！1グループ5,000円引き",
@@ -802,72 +643,6 @@
       ],
       "region_labels": [
         "九州版"
-      ]
-    },
-    "dca1b1ed227f-f588f4": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "kyushu"
-      ],
-      "region_labels": [
-        "九州版"
-      ]
-    },
-    "4a65989ea216-54f07c": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "kyushu"
-      ],
-      "region_labels": [
-        "九州版"
-      ]
-    },
-    "7f79a514aaa9-242ca4": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "kyushu"
-      ],
-      "region_labels": [
-        "九州版"
-      ]
-    },
-    "dca1b1ed227f-9f67af": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
-      "discount": "最大5,000円引き",
-      "region_codes": [
-        "okinawa"
-      ],
-      "region_labels": [
-        "沖縄版"
-      ]
-    },
-    "4a65989ea216-ca80c7": {
-      "category": "国内旅行",
-      "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
-      "discount": "最大6,000円引き",
-      "region_codes": [
-        "okinawa"
-      ],
-      "region_labels": [
-        "沖縄版"
-      ]
-    },
-    "7f79a514aaa9-6953be": {
-      "category": "国内旅行",
-      "title": "学生一人旅応援！1名様につき1,000円引き",
-      "discount": "1,000円引き",
-      "region_codes": [
-        "okinawa"
-      ],
-      "region_labels": [
-        "沖縄版"
       ]
     }
   }

@@ -143,8 +143,8 @@
   "status": "照合済み",
   "matches": [
    {
-    "key": "his/1fea0af35a06",
-    "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアーお1人様最大20,000円引き",
+    "key": "his/bb7ce1112714",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアー1名様につき最大20,000円引き",
     "basis": "コード一致",
     "code": "dcq1tbqtlymlwyaq"
    },
@@ -173,22 +173,46 @@
     "code": "gcp7ejgjptlfttps"
    },
    {
-    "key": "his/ee6c43ff5adf",
-    "title": "早めの予約がお得！1グループ最大10,000円引き",
-    "basis": "コード一致",
-    "code": "3eutd4ydm8k2pksd"
-   },
-   {
     "key": "his/6a0f41c74707",
     "title": "早めの予約がお得！1名様につき最大3,000円引き",
     "basis": "コード一致",
     "code": "54ezm2ny9zlpmt44"
    },
    {
+    "key": "his/ee6c43ff5adf",
+    "title": "早めの予約がお得！1グループ最大10,000円引き",
+    "basis": "コード一致",
+    "code": "3eutd4ydm8k2pksd"
+   },
+   {
+    "key": "his/dca1b1ed227f",
+    "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
+    "basis": "コード一致",
+    "code": "35b5hgwe8vluptw4"
+   },
+   {
+    "key": "his/4a65989ea216",
+    "title": "学生旅行応援！4名様以上のグループがお得！1グループにつき最大6,000円引き",
+    "basis": "コード一致",
+    "code": "ck6sh2jhyjc9z6m8"
+   },
+   {
+    "key": "his/7f79a514aaa9",
+    "title": "学生一人旅応援！1名様につき1,000円引き",
+    "basis": "コード一致",
+    "code": "pgf3qvwzw87tcgj5"
+   },
+   {
     "key": "his/56115f418d27-ad1a4d",
     "title": "【オンライン予約限定】東北・新潟発 海外ツアーをご予約で1グループあたり1,000円引き",
     "basis": "コード一致",
     "code": "th76kruugwmelntg"
+   },
+   {
+    "key": "his/ae0ca4be18e6-0bee43",
+    "title": "初夢フェア 国内ウルトラクーポン東北・新潟発着国内ツアーが最大10,000円引き",
+    "basis": "コード一致",
+    "code": "7s6b7ptg7jf7b3f2"
    },
    {
     "key": "his/ef419153a177-b6265b",
@@ -571,12 +595,6 @@
     "title": "沖縄【秋冬旅】タイムセールや年末年始にも利用できる割引クーポン",
     "basis": "コード一致",
     "code": "okisy"
-   },
-   {
-    "key": "jtb/2609akifuyu",
-    "title": "JTBのおすすめ施設で使える秋冬旅割引クーポン",
-    "basis": "コード一致",
-    "code": "akifu"
    },
    {
     "key": "jtb/2608fdacp",
@@ -1090,8 +1108,8 @@
   "status": "照合済み",
   "matches": [
    {
-    "key": "his/1fea0af35a06",
-    "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアーお1人様最大20,000円引き",
+    "key": "his/bb7ce1112714",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアー1名様につき最大20,000円引き",
     "basis": "コード一致",
     "code": "dcq1tbqtlymlwyaq"
    },
@@ -1102,16 +1120,16 @@
     "code": "gcp4psglyjxgevcf"
    },
    {
-    "key": "his/ee6c43ff5adf",
-    "title": "早めの予約がお得！1グループ最大10,000円引き",
-    "basis": "コード一致",
-    "code": "3eutd4ydm8k2pksd"
-   },
-   {
     "key": "his/6a0f41c74707",
     "title": "早めの予約がお得！1名様につき最大3,000円引き",
     "basis": "コード一致",
     "code": "54ezm2ny9zlpmt44"
+   },
+   {
+    "key": "his/ee6c43ff5adf",
+    "title": "早めの予約がお得！1グループ最大10,000円引き",
+    "basis": "コード一致",
+    "code": "3eutd4ydm8k2pksd"
    },
    {
     "key": "his/56115f418d27-ad1a4d",
@@ -1228,8 +1246,18 @@
     "basis": "名称一致"
    },
    {
+    "key": "jtb/2612tokyu",
+    "title": "【1～3月宿泊】全国の東急ホテルズ＆リゾーツで使える割引クーポン",
+    "basis": "名称一致"
+   },
+   {
     "key": "jtb/2611kyoritsu",
     "title": "<11～3月宿泊>全国の共立リゾート44施設で使える割引クーポン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "jtb/2612ooedo",
+    "title": "【2～3月宿泊】全国の大江戸温泉物語とTAOYAで使える割引クーポン",
     "basis": "名称一致"
    },
    {
@@ -1892,6 +1920,12 @@
     "code": "jrinn26oc10"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-ibrk26jun15-56a84a4dd7",
+    "title": "茨城県のおすすめ施設で使えるクーポン（ひとり1泊あたり）",
+    "basis": "コード一致",
+    "code": "ibrk26jun15"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-hcjm26sep20-f543743b1b",
     "title": "がんばろう！八丈島で使えるクーポン（ひとり1泊あたり）",
     "basis": "コード一致",
@@ -2060,6 +2094,18 @@
     "code": "pp26tenyu60"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26ssro120-pp26ssro60-cc4da3338c",
+    "title": "神奈川県 山翠楼ＳＡＮＳＵＩＲＯＵで使えるクーポン",
+    "basis": "コード一致",
+    "code": "pp26ssro120"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-pp26tsbk120-7c9ee0bedf",
+    "title": "神奈川県 海石榴つばきで使えるクーポン",
+    "basis": "コード一致",
+    "code": "pp26tsbk120"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-pp26hakho80-pp26hakho50-8c1d240853",
     "title": "神奈川県 小涌谷温泉 箱根ホテル小涌園で使えるクーポン",
     "basis": "コード一致",
@@ -2088,6 +2134,12 @@
     "title": "福井県 あわら温泉 まつや千千で使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
     "code": "pp26sensn15"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-pp2618rou15-pp2618rou12-437ade99ca",
+    "title": "岐阜県 長良川温泉 十八楼で使えるクーポン（旅行代金12％引き・最大割引額5,000円、旅行代金55,000円以上で15％引き・最大割引額10,000円)",
+    "basis": "コード一致",
+    "code": "pp2618rou12"
    },
    {
     "key": "rurubu_travel/rurubu_travel-pp26yknsb15-d03126ddb4",
@@ -2376,6 +2428,12 @@
     "title": "和歌山県 ホテル 三楽荘で使えるクーポン（最大10,000円引き）＜第二弾＞",
     "basis": "コード一致",
     "code": "srk26dec10"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-mtfk26dc100-mtfk26dc40-f23fd86d26",
+    "title": "福岡県 ホテルモントレ福岡で使えるクーポン＜第二弾＞",
+    "basis": "コード一致",
+    "code": "mtfk26dc100"
    }
   ],
   "post_id": 61633
