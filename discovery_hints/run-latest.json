@@ -1,8 +1,8 @@
 {
-  "completed_at": "2026-12-16T07:33:58.431669+09:00",
+  "completed_at": "2026-12-17T07:33:54.806785+09:00",
   "scope": "codex-auto",
   "provider_count": 13,
-  "error_count": 6,
+  "error_count": 3,
   "candidate_count": 15,
   "new_count": 0,
   "results": [
@@ -13,25 +13,25 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/his/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/his/hints_2026-12-17.json"
     },
     {
       "provider_id": "jtb",
       "provider_label": "JTB",
-      "status": "error",
-      "error": "Web検索実施。新規施策の名称・金額・期間の詳細照合は未完了",
+      "status": "ok",
+      "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jtb/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/jtb/hints_2026-12-17.json"
     },
     {
       "provider_id": "knt",
       "provider_label": "近畿日本ツーリスト",
-      "status": "error",
-      "error": "Web検索実施。新規施策の名称・金額・期間の詳細照合は未完了",
+      "status": "ok",
+      "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/knt/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/knt/hints_2026-12-17.json"
     },
     {
       "provider_id": "jalpack",
@@ -40,7 +40,7 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalpack/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/jalpack/hints_2026-12-17.json"
     },
     {
       "provider_id": "jalan",
@@ -49,16 +49,16 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalan/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/jalan/hints_2026-12-17.json"
     },
     {
       "provider_id": "rakuten_travel",
       "provider_label": "楽天トラベル",
       "status": "error",
-      "error": "Web検索実施。新規施策の名称・金額・期間の詳細照合は未完了",
+      "error": "Web検索実施。新規候補の公式本文確認は未完了",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-17.json"
     },
     {
       "provider_id": "ikkyu",
@@ -67,7 +67,7 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/ikkyu/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/ikkyu/hints_2026-12-17.json"
     },
     {
       "provider_id": "yahoo_travel",
@@ -76,7 +76,7 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-17.json"
     },
     {
       "provider_id": "asoview",
@@ -85,25 +85,25 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/asoview/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/asoview/hints_2026-12-17.json"
     },
     {
       "provider_id": "tobu_top_tours",
       "provider_label": "東武トップツアーズ",
-      "status": "error",
-      "error": "Web検索実施。新規施策の名称・金額・期間の詳細照合は未完了",
+      "status": "ok",
+      "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-17.json"
     },
     {
       "provider_id": "booking",
       "provider_label": "Booking.com",
       "status": "error",
-      "error": "Web検索実施。新規施策の名称・金額・期間の詳細照合は未完了",
+      "error": "公式本文未確認（404）",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/booking/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/booking/hints_2026-12-17.json"
     },
     {
       "provider_id": "rurubu_travel",
@@ -112,16 +112,16 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-17.json"
     },
     {
       "provider_id": "klook",
       "provider_label": "Klook",
       "status": "error",
-      "error": "Web検索実施。新規施策の名称・金額・期間の詳細照合は未完了",
+      "error": "301転送先の本文取得は未実行",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/klook/hints_2026-12-16.json"
+      "hints_file": "discovery_hints/klook/hints_2026-12-17.json"
     }
   ]
 }
