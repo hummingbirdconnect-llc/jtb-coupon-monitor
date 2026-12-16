@@ -1,13 +1,6 @@
 {
-  "last_updated": "2026-12-16T16:04:49.519084+09:00",
+  "last_updated": "2026-12-17T06:22:30.566331+09:00",
   "ids": {
-    "2612thkcp": {
-      "category": "国内",
-      "title": "＜年末年始・3連休も使える＞3月までの国内ツアー割引クーポン",
-      "discount": "最大10,000円引",
-      "area": "全国",
-      "stock_status": "配布中"
-    },
     "2611mdscp": {
       "category": "国内",
       "title": "3月までの宿泊で使える国内宿泊クーポン",
@@ -160,7 +153,7 @@
       "title": "おでんせ！いわて旅割キャンペーン＜第3弾＞",
       "discount": "最大50％引",
       "area": "岩手県",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "2611fukushima": {
       "category": "国内",
@@ -328,7 +321,7 @@
       "title": "【兵庫県】のおすすめ施設で使える割引クーポン",
       "discount": "15％引",
       "area": "兵庫県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2611kobeakashi": {
       "category": "国内",
@@ -378,13 +371,6 @@
       "discount": "最大20,000円引",
       "area": "福岡県・佐賀県・長崎県・熊本県・大分県・宮崎県・鹿児島県",
       "stock_status": "配布中"
-    },
-    "2609kyushufukuoka": {
-      "category": "国内",
-      "title": "九州ふっこう応援割 ふくおかキャンペーン",
-      "discount": "最大50％引",
-      "area": "福岡県",
-      "stock_status": "配布終了"
     },
     "2609kyushusaga": {
       "category": "国内",
@@ -505,6 +491,13 @@
       "area": "全国",
       "stock_status": "配布終了"
     },
+    "2612thkcp": {
+      "category": "国内",
+      "title": "＜年末年始・3連休も使える＞3月までの国内ツアー割引クーポン",
+      "discount": "最大10,000円引",
+      "area": "全国",
+      "stock_status": "配布終了"
+    },
     "2609akifuyu": {
       "category": "国内",
       "title": "JTBのおすすめ施設で使える秋冬旅割引クーポン",
@@ -580,7 +573,7 @@
       "title": "海外ツアールックJTBMySTYLEどこでも使えるクーポン＜2026年12月-2027年3月出発＞",
       "discount": "最大40,000円引",
       "area": "全方面",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "2611sum": {
       "category": "海外",
