@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-16T07:49:27.667078+09:00",
-  "completed_at": "2026-12-16T07:49:39.436106+09:00",
-  "official_fetched_at": "2026-12-16T07:49:39.436112+09:00",
+  "started_at": "2026-12-16T16:06:42.552493+09:00",
+  "completed_at": "2026-12-16T16:06:51.582885+09:00",
+  "official_fetched_at": "2026-12-16T16:06:51.582892+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -124,7 +124,7 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 21451,
-      "content_hash": "f2683bec1fc79ed3cf532c83859ee36030f48a2d0595d43ae37e684bf3c0d778"
+      "content_hash": "de7e8d68e580239338fbbc5f5cf7eb895fb73fd7cd381c0e294cd1769eb24cd7"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/word/2026/japan_0-0-0-4-4-1",
@@ -137,8 +137,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 13929,
-      "content_hash": "28ac74fb66bf6c79d733825b5187691dee7a54996d40ff2dab30da487b4ed813"
+      "text_chars": 14472,
+      "content_hash": "be6c47958a7759d6edb4ef21b4fa67a69b691ae16323668eeafd23ab0b37a162"
     },
     {
       "url": "https://travel.rakuten.co.jp/select/mobile/",
@@ -211,12 +211,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "dab494f825241dcca7a4ddb3a3a2d381fba5f2f968f4aacc5d10e2daa0f68b7e",
+  "content_hash": "69b272008de75a676d14c1f4c088055d73ef737cef322ed5ecbf1a80a76b021a",
   "data_date": "2026-12-10",
   "latest_file": "coupons_2026-12-10.json",
   "coupon_count": 48,
-  "audit_candidate_id": "rakuten_travel-dab494f825241dcc",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-dab494f825241dcc.json",
+  "audit_candidate_id": "rakuten_travel-69b272008de75a67",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-69b272008de75a67.json",
   "error": "",
   "freshness_status": "stale"
 }

@@ -2,9 +2,9 @@
   "provider_id": "asoview",
   "provider_label": "アソビュー",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-16T07:49:39.440683+09:00",
-  "completed_at": "2026-12-16T07:49:46.760724+09:00",
-  "official_fetched_at": "2026-12-16T07:49:46.760730+09:00",
+  "started_at": "2026-12-16T16:06:51.591914+09:00",
+  "completed_at": "2026-12-16T16:06:57.807416+09:00",
+  "official_fetched_at": "2026-12-16T16:06:57.807422+09:00",
   "source_results": [
     {
       "url": "https://www.asoview.com/coupon/",
@@ -19,8 +19,8 @@
       "discovered_urls": [
         "https://www.asoview.com/coupon/login"
       ],
-      "text_chars": 825,
-      "content_hash": "7ed4f75dbf18eb322b37b139a620c068791e5da0b1bc584912c7227d656e47df"
+      "text_chars": 888,
+      "content_hash": "1264c044c7675a9863cda594fc4bbf758ec15e103d3ca6692f388022ecae280a"
     },
     {
       "url": "https://www.asoview.com/coupon/login",
@@ -51,12 +51,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "e8dad83ea83c3b15c30a6179525d1d2f1a2e23566115dd0901a2a4ee01f1af82",
+  "content_hash": "035014f542ae5529e029bc890e96d91afd61bb7bdd0507c72e1d65b8b4354fc3",
   "data_date": "2026-12-11",
   "latest_file": "coupons_2026-12-11.json",
   "coupon_count": 23,
-  "audit_candidate_id": "asoview-e8dad83ea83c3b15",
-  "audit_candidate_path": "codex_audit_queue/asoview/asoview-e8dad83ea83c3b15.json",
+  "audit_candidate_id": "asoview-035014f542ae5529",
+  "audit_candidate_path": "codex_audit_queue/asoview/asoview-035014f542ae5529.json",
   "error": "",
   "freshness_status": "stale"
 }
