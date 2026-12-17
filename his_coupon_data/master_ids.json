@@ -1,10 +1,41 @@
 {
-  "last_updated": "2026-12-17T15:49:23.884091+09:00",
+  "last_updated": "2026-12-18T06:04:30.560289+09:00",
   "ids": {
     "6a038f7faee9": {
       "category": "海外航空券・AirZ（海外航空券＋ホテル）",
       "title": "【初夢フェア】オンライン予約限定！1グループ3,000円引き",
       "discount": "3,000円引き",
+      "region_codes": [
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
+      ],
+      "region_labels": [
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
+      ]
+    },
+    "1dab1173543d": {
+      "category": "スリランカツアー",
+      "title": "オンライン配信「旅情報LIVE」視聴者限定！スリランカツアー1名様につき5,000円引き",
+      "discount": "5,000円引き",
       "region_codes": [
         "kanto",
         "hokkaido",
