@@ -2,9 +2,9 @@
   "provider_id": "hankyu_travel",
   "provider_label": "阪急交通社",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-17T05:45:14.017681+09:00",
-  "completed_at": "2026-12-17T05:45:16.043714+09:00",
-  "official_fetched_at": "2026-12-17T05:45:16.043718+09:00",
+  "started_at": "2026-12-17T15:30:15.040568+09:00",
+  "completed_at": "2026-12-17T15:30:17.326002+09:00",
+  "official_fetched_at": "2026-12-17T15:30:17.326007+09:00",
   "source_results": [
     {
       "url": "https://www.hankyu-travel.com/coupon/",
@@ -31,8 +31,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 825,
-      "content_hash": "938a93d67b922bc8e0b53659e797e121e7f873d579aa69343b252dea231b842e"
+      "text_chars": 2043,
+      "content_hash": "c7fee2d909df5aea9bdea647ff2fd172be2beb71ff267f5b1a7cc2f5379fff5d"
     },
     {
       "url": "https://www.hankyu-travel.com/natsutabi/",
@@ -73,16 +73,18 @@
   "count_scope_label": "クーポン",
   "count_scope_detail": "",
   "ai_used": false,
-  "codex_audit_required": false,
+  "codex_audit_required": true,
   "wp_review_eligible": false,
-  "status": "unchanged",
-  "change_kind": "unchanged",
+  "status": "audit_pending",
+  "change_kind": "update",
+  "content_hash": "bfe49dc0ae2a4254b7bbab882f138ebe9b8a3644ff6c17986835e7d9e757adac",
   "data_date": "2026-12-10",
   "latest_file": "coupons_2026-12-10.json",
   "coupon_count": 8,
-  "content_hash": "293290951997a4f677065cbd694cb45039dbbcb1528d0a1692ea201b0aa9d60a",
+  "audit_candidate_id": "hankyu_travel-bfe49dc0ae2a4254",
+  "audit_candidate_path": "codex_audit_queue/hankyu_travel/hankyu_travel-bfe49dc0ae2a4254.json",
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-17T05:45:16.043714+09:00"
+  "deep_dive_at": "2026-12-17T15:30:17.326002+09:00"
 }

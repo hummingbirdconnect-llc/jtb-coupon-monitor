@@ -1,7 +1,7 @@
 {
   "provider_id": "hankyu_travel",
-  "observed_hash": "293290951997a4f677065cbd694cb45039dbbcb1528d0a1692ea201b0aa9d60a",
-  "last_checked_at": "2026-12-17T05:45:16.044685+09:00",
+  "observed_hash": "bfe49dc0ae2a4254b7bbab882f138ebe9b8a3644ff6c17986835e7d9e757adac",
+  "last_checked_at": "2026-12-17T15:30:17.327646+09:00",
   "sources": [
     {
       "url": "https://www.hankyu-travel.com/coupon/",
@@ -28,8 +28,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 825,
-      "content_hash": "938a93d67b922bc8e0b53659e797e121e7f873d579aa69343b252dea231b842e"
+      "text_chars": 2043,
+      "content_hash": "c7fee2d909df5aea9bdea647ff2fd172be2beb71ff267f5b1a7cc2f5379fff5d"
     },
     {
       "url": "https://www.hankyu-travel.com/natsutabi/",
@@ -60,10 +60,10 @@
       "content_hash": "c3f342e781acbb7f0946166372e58700d213b3b036773d627f3203af3e64063d"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-12-09T15:30:16.909246+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "bfe49dc0ae2a4254b7bbab882f138ebe9b8a3644ff6c17986835e7d9e757adac",
+  "queued_candidate_id": "hankyu_travel-bfe49dc0ae2a4254",
+  "queued_at": "2026-12-17T15:30:17.328259+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-10T09:11:40.502358+09:00",
   "last_audit_candidate_id": "hankyu_travel-293290951997a4f6",
   "processed_hash": "293290951997a4f677065cbd694cb45039dbbcb1528d0a1692ea201b0aa9d60a",
