@@ -3,7 +3,7 @@
   "site": "トリップブッキング",
   "provider": "agoda",
   "url": "https://tripbooking.jp/agoda-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [],
   "post_id": 1472
@@ -12,7 +12,7 @@
   "site": "トリップブッキング",
   "provider": "expedia",
   "url": "https://tripbooking.jp/expedia-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [],
   "post_id": 642
@@ -21,7 +21,7 @@
   "site": "トリップブッキング",
   "provider": "hotels",
   "url": "https://tripbooking.jp/hotels-com-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -55,7 +55,7 @@
   "site": "トリップブッキング",
   "provider": "tripcom",
   "url": "https://tripbooking.jp/tripcom-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [],
   "post_id": 241
@@ -64,7 +64,7 @@
   "site": "ウェルトリップ",
   "provider": "activityjapan",
   "url": "https://travel.hb-connect.co.jp/activityjapan-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -79,14 +79,9 @@
   "site": "ウェルトリップ",
   "provider": "asoview",
   "url": "https://travel.hb-connect.co.jp/asoview-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
-   {
-    "key": "asoview/asoview-ad40cb55d79f7728",
-    "title": "名古屋おでかけ特集クーポン 第3弾",
-    "basis": "名称一致"
-   },
    {
     "key": "asoview/asoview-f6e70cb0f9362237",
     "title": "ナイトペアチケットで使える100円OFFクーポン",
@@ -121,16 +116,6 @@
     "key": "asoview/asoview-1ea6f776da88f682",
     "title": "【対象チケット限定】ニンジャ☆パーク1日フリーパス 500円引き",
     "basis": "名称一致"
-   },
-   {
-    "key": "asoview/asoview-121b4c49d0bc2d8e",
-    "title": "名古屋おでかけ特集クーポン",
-    "basis": "名称一致"
-   },
-   {
-    "key": "asoview/asoview-d57e48fa988c2be5",
-    "title": "神戸おでかけ特集クーポン",
-    "basis": "名称一致"
    }
   ],
   "post_id": 1456
@@ -139,9 +124,21 @@
   "site": "ウェルトリップ",
   "provider": "his",
   "url": "https://travel.hb-connect.co.jp/his-couponcode/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
+   {
+    "key": "his/6a038f7faee9",
+    "title": "【初夢フェア】オンライン予約限定！1グループ3,000円引き",
+    "basis": "コード一致",
+    "code": "fd26wbpqggcgzcjp"
+   },
+   {
+    "key": "his/1dab1173543d",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！スリランカツアー1名様につき5,000円引き",
+    "basis": "コード一致",
+    "code": "dcr1rmqzykbdnsxs"
+   },
    {
     "key": "his/bb7ce1112714",
     "title": "オンライン配信「旅情報LIVE」視聴者限定！ウルルツアー1名様につき最大20,000円引き",
@@ -173,10 +170,58 @@
     "code": "gcp7ejgjptlfttps"
    },
    {
+    "key": "his/a26275e8edd5",
+    "title": "【初夢フェア】海外お土産500円引き",
+    "basis": "コード一致",
+    "code": "mvkouaz1m1hurix0papp"
+   },
+   {
+    "key": "his/c9dca9e731f0",
+    "title": "【初夢フェアウルトラクーポン】1グループ最大10％引き",
+    "basis": "コード一致",
+    "code": "s42nvrmdjrc6en88"
+   },
+   {
+    "key": "his/0470d46189a7",
+    "title": "【初夢フェア】オリックスレンタカー同時予約で1グループ2,027円引き",
+    "basis": "コード一致",
+    "code": "ksulynpbxrmq6wcc"
+   },
+   {
+    "key": "his/49ccc1122728",
+    "title": "【初夢フェア】早めの予約がお得！1グループ最大10,000円引き",
+    "basis": "コード一致",
+    "code": "a3kkry8z9qpnatrc"
+   },
+   {
+    "key": "his/8be371a0b67f",
+    "title": "【初夢フェアウルトラクーポン】1グループ最大8％引き",
+    "basis": "コード一致",
+    "code": "zwlx5kbnm8gf9655"
+   },
+   {
+    "key": "his/1521c50b0000",
+    "title": "【初夢フェアウルトラクーポン】1グループ最大8％引き",
+    "basis": "コード一致",
+    "code": "zwlx5kbnm8gf7788"
+   },
+   {
     "key": "his/6a0f41c74707",
     "title": "早めの予約がお得！1名様につき最大3,000円引き",
     "basis": "コード一致",
     "code": "54ezm2ny9zlpmt44"
+   },
+   {
+    "key": "his/0e9f04095c73",
+    "title": "【初夢フェアウルトラクーポン】1名様につき5％引き",
+    "basis": "コード一致",
+    "code": "wjcz85jdskscd6y6"
+   },
+   {
+    "key": "his/2bab000d092c",
+    "title": "【初夢フェア】3月以降出発の対象航空会社利用で1名様につき3,000円引き",
+    "basis": "コード一致",
+    "code": "8xagywqbjtq7cree"
    },
    {
     "key": "his/dca1b1ed227f",
@@ -201,6 +246,12 @@
     "title": "初夢フェア 国内ウルトラクーポン東北・新潟発着国内ツアーが最大10,000円引き",
     "basis": "コード一致",
     "code": "7s6b7ptg7jf7b3f2"
+   },
+   {
+    "key": "his/ad0e43f7999c-f6eeb9",
+    "title": "海外インプレッソ割引クーポンお1人様あたり5,000円引き",
+    "basis": "コード一致",
+    "code": "fuk1thflvgzncebg"
    }
   ],
   "post_id": 4954
@@ -209,7 +260,7 @@
   "site": "ウェルトリップ",
   "provider": "ikkyu",
   "url": "https://travel.hb-connect.co.jp/ikyu-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -224,7 +275,7 @@
   "site": "ウェルトリップ",
   "provider": "jalpack",
   "url": "https://travel.hb-connect.co.jp/jal-pack-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -244,7 +295,7 @@
   "site": "ウェルトリップ",
   "provider": "jalan_activity",
   "url": "https://travel.hb-connect.co.jp/jalan-activity-coupons/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [],
   "post_id": 1806
@@ -253,7 +304,7 @@
   "site": "ウェルトリップ",
   "provider": "jalan",
   "url": "https://travel.hb-connect.co.jp/jalan-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -273,7 +324,7 @@
   "site": "ウェルトリップ",
   "provider": "jr_tokai_tours",
   "url": "https://travel.hb-connect.co.jp/jr-tokai-tours-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [],
   "post_id": 3680
@@ -282,7 +333,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -290,6 +341,12 @@
     "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン（26年12月～2027年3月出発）",
     "basis": "コード一致",
     "code": "cpnew"
+   },
+   {
+    "key": "jtb/2612fuksp",
+    "title": "【福春】国内ツアーで使える割引クーポン",
+    "basis": "コード一致",
+    "code": "fuksp"
    },
    {
     "key": "jtb/2611mdscp",
@@ -452,6 +509,11 @@
     "basis": "名称一致"
    },
    {
+    "key": "jtb/2612chubu",
+    "title": "【中部８県】おすすめの旅館・ホテルで使える国内ツアー割引クーポン",
+    "basis": "名称一致"
+   },
+   {
     "key": "jtb/2608notoairport",
     "title": "【往復ANA便】能登空港利用で使える国内ツアー割引クーポン",
     "basis": "コード一致",
@@ -582,6 +644,18 @@
     "title": "日本の旬九州特別企画　九州内の宿泊＋往復FDA利用で使える割引クーポン",
     "basis": "コード一致",
     "code": "fdacp"
+   },
+   {
+    "key": "jtb/2612fkh",
+    "title": "【福春】海外航空券+ホテルどこでも使える割引クーポン",
+    "basis": "コード一致",
+    "code": "2612c1"
+   },
+   {
+    "key": "jtb/2612fh",
+    "title": "【福春】ルックJTBMySTYLE海外ツアーどこでも使えるクーポン＜2027年1-3月出発＞",
+    "basis": "コード一致",
+    "code": "2612d1"
    },
    {
     "key": "jtb/2611sum",
@@ -852,7 +926,7 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-first-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "未取得",
   "matches": []
  },
@@ -860,9 +934,21 @@
   "site": "ウェルトリップ",
   "provider": "jtb",
   "url": "https://travel.hb-connect.co.jp/jtb-shinkansen-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
+   {
+    "key": "jtb/2612jtb_fukucpnew",
+    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン（26年12月～2027年3月出発）",
+    "basis": "コード一致",
+    "code": "cpnew"
+   },
+   {
+    "key": "jtb/2612fuksp",
+    "title": "【福春】国内ツアーで使える割引クーポン",
+    "basis": "コード一致",
+    "code": "fuksp"
+   },
    {
     "key": "jtb/2609young",
     "title": "【U-29旅応援！】　国内ツアーで使える割引クーポン＜1～3月出発＞",
@@ -972,7 +1058,7 @@
   "site": "ウェルトリップ",
   "provider": "klook",
   "url": "https://travel.hb-connect.co.jp/klook-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "未取得",
   "matches": []
  },
@@ -980,12 +1066,17 @@
   "site": "ウェルトリップ",
   "provider": "knt",
   "url": "https://travel.hb-connect.co.jp/knt-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
     "key": "knt/yado-sp-nara-kcp-b91c6e",
     "title": "奈良県を楽しもうキャンペーン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "knt/kokunaidp-sp-hiroshima_kcp-769fe9",
+    "title": "ぶち得でがんす！きんちゃい広島キャンペーン",
     "basis": "名称一致"
    },
    {
@@ -1015,7 +1106,7 @@
   "site": "ウェルトリップ",
   "provider": "rakuten_travel",
   "url": "https://travel.hb-connect.co.jp/rakuten-travel-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -1040,7 +1131,7 @@
   "site": "ウェルトリップ",
   "provider": "skypack_tours",
   "url": "https://travel.hb-connect.co.jp/skypaktours-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -1062,7 +1153,7 @@
   "site": "ウェルトリップ",
   "provider": "toku",
   "url": "https://travel.hb-connect.co.jp/tocoo-travel-coupons/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "未取得",
   "matches": []
  },
@@ -1070,7 +1161,7 @@
   "site": "ウェルトリップ",
   "provider": "yumeyado",
   "url": "https://travel.hb-connect.co.jp/yumeyado-coupons/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -1085,7 +1176,7 @@
   "site": "屋久島ファン",
   "provider": "his",
   "url": "https://yakushima.fun/his-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -1195,7 +1286,7 @@
   "site": "屋久島ファン",
   "provider": "hotels",
   "url": "https://yakushima.fun/hotels-com-couponcode/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -1223,7 +1314,7 @@
   "site": "屋久島ファン",
   "provider": "jamjam",
   "url": "https://yakushima.fun/jamjamtour-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [],
   "post_id": 56283
@@ -1232,7 +1323,7 @@
   "site": "屋久島ファン",
   "provider": "jtb",
   "url": "https://yakushima.fun/jtb-first/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -1240,6 +1331,27 @@
     "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン（26年12月～2027年3月出発）",
     "basis": "コード一致",
     "code": "cpnew"
+   },
+   {
+    "key": "jtb/2612fuksp",
+    "title": "【福春】国内ツアーで使える割引クーポン",
+    "basis": "コード一致",
+    "code": "fuksp"
+   },
+   {
+    "key": "jtb/2612jaldp",
+    "title": "【福春】＜1～3月出発＞往復JAL便利用の国内ツアーで使える割引クーポン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "jtb/2612jaldp2",
+    "title": "【福春】＜4月出発＞往復JAL便利用の国内ツアーで使える割引クーポン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "jtb/2612thkcp2",
+    "title": "＜年末年始・3連休も使える＞3月までの国内ツアー割引クーポン＜第2弾＞",
+    "basis": "名称一致"
    },
    {
     "key": "jtb/2611mdscp",
@@ -1284,6 +1396,12 @@
     "key": "jtb/2612tokyu",
     "title": "【1～3月宿泊】全国の東急ホテルズ＆リゾーツで使える割引クーポン",
     "basis": "名称一致"
+   },
+   {
+    "key": "jtb/2612orixc",
+    "title": "全国のORIX HOTELS & RESORTS施設で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "orixc"
    },
    {
     "key": "jtb/2611kyoritsu",
@@ -1442,6 +1560,11 @@
     "basis": "名称一致"
    },
    {
+    "key": "jtb/2612chubu",
+    "title": "【中部８県】おすすめの旅館・ホテルで使える国内ツアー割引クーポン",
+    "basis": "名称一致"
+   },
+   {
     "key": "jtb/2608notoairport",
     "title": "【往復ANA便】能登空港利用で使える国内ツアー割引クーポン",
     "basis": "コード一致",
@@ -1488,6 +1611,12 @@
     "title": "神戸・明石のおすすめ施設で使える割引クーポン",
     "basis": "コード一致",
     "code": "kobea"
+   },
+   {
+    "key": "jtb/2612okayama",
+    "title": "晴れの国おかやま！岡山県のおすすめ施設で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "okaya"
    },
    {
     "key": "jtb/2610tottori",
@@ -1590,6 +1719,11 @@
     "title": "沖縄【秋冬旅】タイムセールや年末年始にも利用できる割引クーポン",
     "basis": "コード一致",
     "code": "okisy"
+   },
+   {
+    "key": "jtb/2612thkcp",
+    "title": "＜年末年始・3連休も使える＞3月までの国内ツアー割引クーポン",
+    "basis": "名称一致"
    },
    {
     "key": "jtb/2612fh",
@@ -1808,12 +1942,6 @@
     "code": "2607g1"
    },
    {
-    "key": "jtb/2612hpcpn",
-    "title": "海外ツアールックJTBMySTYLEどこでも使えるクーポン＜2026年12月-2027年3月出発＞",
-    "basis": "コード一致",
-    "code": "2612a1"
-   },
-   {
     "key": "jtb/lead-f49bff18560cbd27bf35",
     "title": "海外航空券+ホテル割引クーポン【日本航空(JAL)対象】",
     "basis": "名称一致"
@@ -1821,6 +1949,11 @@
    {
     "key": "jtb/lead-7b4f50642d1d3aa7e434",
     "title": "【9～11月宿泊限定】「阪急阪神ホテルズ」大阪・京都４施設で使える！割引クーポン",
+    "basis": "名称一致"
+   },
+   {
+    "key": "jtb/lead-0ef7af96fc5cd6927d43",
+    "title": "新規会員限定！初めてのJTB国内旅行で使える最大10,000円引クーポン",
     "basis": "名称一致"
    }
   ],
@@ -1830,7 +1963,7 @@
   "site": "屋久島ファン",
   "provider": "knt",
   "url": "https://yakushima.fun/knt-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -1875,7 +2008,7 @@
   "site": "屋久島ファン",
   "provider": "orion_tour",
   "url": "https://yakushima.fun/orion-tour/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [],
   "post_id": 57778
@@ -1884,7 +2017,7 @@
   "site": "屋久島ファン",
   "provider": "rurubu_travel",
   "url": "https://yakushima.fun/rurubu-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -2296,6 +2429,12 @@
     "code": "pp26novo15"
    },
    {
+    "key": "rurubu_travel/rurubu_travel-pp26mtoky15-7cd5da7fcc",
+    "title": "沖縄県 宮古島東急ホテル＆リゾーツで使えるクーポン（最大6,000円引き）",
+    "basis": "コード一致",
+    "code": "pp26mtoky15"
+   },
+   {
     "key": "rurubu_travel/rurubu_travel-cgks26oct15-b730282736",
     "title": "北海道 シャトレーゼ ガトーキングダム札幌で使えるクーポン（最大4,000円引き）",
     "basis": "コード一致",
@@ -2342,6 +2481,12 @@
     "title": "【11月～3月出発】3名から使える！北海道 函館湯の川温泉 海と灯／ヒューイットリゾートで使えるクーポン（最大10,000円引き）",
     "basis": "コード一致",
     "code": "hwetd26oc20"
+   },
+   {
+    "key": "rurubu_travel/rurubu_travel-kvwh26dec10-dad6428d9a",
+    "title": "2026年11月 リニューアルオープン記念！福島県 郡山ビューホテルで使えるクーポン（最大10,000円引き）",
+    "basis": "コード一致",
+    "code": "kvwh26dec10"
    },
    {
     "key": "rurubu_travel/rurubu_travel-wsn26jul100-wsn26jul50-bc111c33c5",
@@ -2464,7 +2609,7 @@
   "site": "屋久島ファン",
   "provider": "yahoo_travel",
   "url": "https://yakushima.fun/yahoo-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
@@ -2484,7 +2629,7 @@
   "site": "屋久島ファン",
   "provider": "yukoyuko",
   "url": "https://yakushima.fun/yukoyuko-coupon/",
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "status": "照合済み",
   "matches": [
    {
