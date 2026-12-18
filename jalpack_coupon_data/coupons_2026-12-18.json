@@ -324,49 +324,6 @@
     }
   },
   {
-    "id": "jalpack-furusato-1b158197ec01",
-    "provider": "jalpack",
-    "provider_label": "JALパック",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "jal-pack-coupon",
-    "category": "ふるさと応援",
-    "title": "JALふるさと応援割 青森・三沢から羽田へひとっ飛び！関東を満喫しよう",
-    "discount": "15,000円助成（1名様）",
-    "area": "東北・北陸・関東",
-    "type": "JALダイナミックパッケージ",
-    "product_type": "JALダイナミックパッケージ",
-    "booking_period": "",
-    "travel_period": "2027年1月1日～3月9日 ※3月10日（水）帰着分まで",
-    "coupon_codes": [],
-    "conditions": [
-      "掲載地域: 東北・北陸・関東",
-      "●青森－羽田線・三沢－羽田線をご利用される方 ※乗り継ぎでご利用の場合は対象外となります。"
-    ],
-    "source_url": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/aomori-kanto/",
-    "source_type": "official_html",
-    "fetch_method": "chrome",
-    "last_checked": "2026-12-18",
-    "confidence": "high",
-    "display_type": "yellow_list",
-    "placement_hint": "ふるさと応援割の一覧",
-    "stock_status": "配布中",
-    "detail_url": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/aomori-kanto/",
-    "detail_data": {
-      "discount": "15,000円助成（1名様）",
-      "conditions": [
-        "掲載地域: 東北・北陸・関東",
-        "●青森－羽田線・三沢－羽田線をご利用される方 ※乗り継ぎでご利用の場合は対象外となります。"
-      ],
-      "booking_period": "",
-      "stay_period": "2027年1月1日～3月9日 ※3月10日（水）帰着分まで",
-      "coupon_codes": [],
-      "notes": []
-    },
-    "source_page": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/thu.html"
-  },
-  {
     "id": "jalpack-furusato-7a9b3751b2fa",
     "provider": "jalpack",
     "provider_label": "JALパック",
