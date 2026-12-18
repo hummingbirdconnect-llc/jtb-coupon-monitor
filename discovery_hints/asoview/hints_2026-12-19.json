@@ -1,0 +1,60 @@
+{
+  "provider_id": "asoview",
+  "provider_label": "アソビュー",
+  "generated_at": "2026-12-19T07:34:22.303898+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "監視データは7日超のため不使用",
+  "known_title_count": 23,
+  "registered_url_count": 2,
+  "candidates": [
+    {
+      "title": "【1月】「千葉遊び尽くし！応援割 26」平日30%OFF/休日10%OFFクーポン",
+      "kind": "coupon",
+      "found_url": "https://www.asoview.com/coupon/",
+      "official_url": "https://www.asoview.com/coupon/",
+      "official_domain_match": true,
+      "evidence": "保存ページ 2026-12-19 07:30: 表示価格から最大30%OFF。1/31まで有効（年の明記なし）",
+      "observed_date": "2026-12-19",
+      "discount": "表示価格から最大30%OFF",
+      "period": "1/31まで有効",
+      "confidence": "medium",
+      "status": "known_url",
+      "matched_title": ""
+    },
+    {
+      "title": "いちご狩りフェア5%OFFクーポン",
+      "kind": "coupon",
+      "found_url": "https://www.asoview.com/coupon/",
+      "official_url": "https://www.asoview.com/coupon/",
+      "official_domain_match": true,
+      "evidence": "保存ページ 2026-12-19 07:30: 表示価格から5%OFF。2/28まで有効（年の明記なし）",
+      "observed_date": "2026-12-19",
+      "discount": "表示価格から5%OFF",
+      "period": "2/28まで有効",
+      "confidence": "medium",
+      "status": "known_url",
+      "matched_title": ""
+    },
+    {
+      "title": "東京ジョイポリス 学割キャンパスポート 100円OFFクーポン",
+      "kind": "coupon",
+      "found_url": "https://www.asoview.com/coupon/",
+      "official_url": "https://www.asoview.com/coupon/",
+      "official_domain_match": true,
+      "evidence": "保存ページ 2026-12-19 07:30: 1人あたり、100円OFF。5/5まで有効（年の明記なし）",
+      "observed_date": "2026-12-19",
+      "discount": "1人あたり、100円OFF",
+      "period": "5/5まで有効",
+      "confidence": "medium",
+      "status": "known_url",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 3,
+  "hints_file": "discovery_hints/asoview/hints_2026-12-19.json"
+}
