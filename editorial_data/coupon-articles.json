@@ -4,7 +4,7 @@
   {
    "site": "welltrip",
    "name": "ウェルトリップ",
-   "checked_at": "2026-12-19T15:49:17+09:00",
+   "checked_at": "2026-12-20T06:04:34+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -225,15 +225,18 @@
      "post_id": 2497,
      "title": "一休レストランクーポンの使い方｜60分・ランチ・予約前の注意点",
      "url": "https://travel.hb-connect.co.jp/ikyu-coupon-restaurant/",
-     "modified": "2026-12-11T16:49:23+09:00",
+     "modified": "2026-12-19T16:32:24+09:00",
      "history": {
-      "result": "調べた履歴に条件差なし"
+      "result": "変更を確認",
+      "changed_at": "2026-12-19T16:32:24+09:00",
+      "fields": [
+       "割引・利用金額"
+      ]
      },
      "job": {
       "last_run": "2026-11-20 朝",
       "run_result": "公開本文の変更なし"
-     },
-     "draft_at": "2026-12-19T10:35:31+09:00"
+     }
     },
     {
      "post_id": 2498,
@@ -322,7 +325,7 @@
      "post_id": 3680,
      "title": "JR東海ツアーズの割引クーポン最新一覧｜使い方・取得方法もご案内！",
      "url": "https://travel.hb-connect.co.jp/jr-tokai-tours-coupon/",
-     "modified": "2026-12-02T09:22:22+09:00",
+     "modified": "2026-12-19T16:32:02+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-02T09:21:57+09:00",
@@ -332,7 +335,7 @@
        "配布枚数"
       ]
      },
-     "draft_at": "2026-12-19T10:35:39+09:00"
+     "draft_at": "2026-05-22T07:01:19+09:00"
     },
     {
      "post_id": 4954,
@@ -464,14 +467,15 @@
      "post_id": 7025,
      "title": "Yahoo!トラベルクーポン一覧と8桁クーポンコード一覧",
      "url": "https://travel.hb-connect.co.jp/yahootravel-coupon/",
-     "modified": "2026-12-17T21:34:40+09:00",
+     "modified": "2026-12-19T16:02:11+09:00",
      "history": {
-      "result": "変更を確認",
+      "result": "以前に確認した変更",
       "changed_at": "2026-12-09T13:04:41+09:00",
       "fields": [
        "予約・利用期間",
        "割引・利用金額"
-      ]
+      ],
+      "latest_check": "調べた履歴に条件差なし"
      },
      "job": {
       "last_run": "2026-11-20 朝",
@@ -675,7 +679,8 @@
        "予約・利用期間",
        "割引・利用金額"
       ]
-     }
+     },
+     "draft_at": "2026-12-19T16:51:07+09:00"
     },
     {
      "post_id": 8333,
@@ -866,7 +871,8 @@
      "modified": "2026-08-24T18:49:40+09:00",
      "history": {
       "result": "履歴不足"
-     }
+     },
+     "draft_at": "2026-12-19T16:50:36+09:00"
     },
     {
      "post_id": 11648,
@@ -1058,7 +1064,7 @@
   {
    "site": "yakushimafan",
    "name": "屋久島ファン",
-   "checked_at": "2026-12-19T15:49:17+09:00",
+   "checked_at": "2026-12-20T06:04:34+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -1167,16 +1173,17 @@
     },
     {
      "post_id": 53731,
-     "title": "Yahoo!トラベル最新クーポン一覧とクーポンコード（3,000円など）の出し方",
+     "title": "Yahoo!トラベル最新クーポンまとめ｜3,000円クーポンコードの出し方も解説",
      "url": "https://yakushima.fun/yahoo-coupon/",
-     "modified": "2026-12-17T09:03:34+09:00",
+     "modified": "2026-12-20T03:11:39+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-09T13:10:11+09:00",
+      "changed_at": "2026-12-19T19:41:23+09:00",
       "fields": [
-       "予約・利用期間"
+       "割引・利用金額"
       ]
-     }
+     },
+     "draft_at": "2026-12-19T12:12:27+09:00"
     },
     {
      "post_id": 54056,
@@ -1510,12 +1517,12 @@
      "post_id": 86902,
      "title": "一休.comクーポン・クーポンコード・セール一覧",
      "url": "https://yakushima.fun/first-ikyu/",
-     "modified": "2026-12-18T17:12:22+09:00",
+     "modified": "2026-12-19T17:22:27+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-16T11:53:11+09:00",
+      "changed_at": "2026-12-19T17:16:35+09:00",
       "fields": [
-       "割引・利用金額"
+       "予約・利用期間"
       ]
      },
      "draft_at": "2026-11-17T12:14:55+09:00"
