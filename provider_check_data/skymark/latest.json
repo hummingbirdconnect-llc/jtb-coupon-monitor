@@ -2,9 +2,9 @@
   "provider_id": "skymark",
   "provider_label": "スカイマーク（航空券のセール）",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-19T05:45:10.578838+09:00",
-  "completed_at": "2026-12-19T05:45:11.454792+09:00",
-  "official_fetched_at": "2026-12-19T05:45:11.454797+09:00",
+  "started_at": "2026-12-19T15:30:13.466458+09:00",
+  "completed_at": "2026-12-19T15:30:14.452738+09:00",
+  "official_fetched_at": "2026-12-19T15:30:14.452742+09:00",
   "source_results": [
     {
       "url": "https://www.skymark.co.jp/ja/campaign/sky_sale/index.html",
@@ -58,5 +58,5 @@
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-19T05:45:11.454792+09:00"
+  "deep_dive_at": "2026-12-19T15:30:14.452738+09:00"
 }
