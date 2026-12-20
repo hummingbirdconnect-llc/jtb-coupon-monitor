@@ -311,11 +311,6 @@
     "key": "jalan/jalan-d464dfcb6dae0082",
     "title": "ふるさとキャンペーン＆お得クーポン",
     "basis": "名称一致"
-   },
-   {
-    "key": "jalan/lead-fc77d1c6c6bee27c9720",
-    "title": "宿泊施設クーポン最大22,500円分",
-    "basis": "名称一致"
    }
   ],
   "post_id": 4974
@@ -371,6 +366,12 @@
     "title": "<12～2月宿泊>全国の西武プリンスホテルズ＆リゾーツ56施設で使える割引クーポン",
     "basis": "コード一致",
     "code": "princ"
+   },
+   {
+    "key": "jtb/2612orixc",
+    "title": "全国のORIX HOTELS & RESORTS施設で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "orixc"
    },
    {
     "key": "jtb/2611kyoritsu",
@@ -560,6 +561,12 @@
     "title": "神戸・明石のおすすめ施設で使える割引クーポン",
     "basis": "コード一致",
     "code": "kobea"
+   },
+   {
+    "key": "jtb/2612okayama",
+    "title": "晴れの国おかやま！岡山県のおすすめ施設で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "okaya"
    },
    {
     "key": "jtb/2610tottori",
@@ -962,6 +969,12 @@
     "code": "jrcpn"
    },
    {
+    "key": "jtb/2612orixc",
+    "title": "全国のORIX HOTELS & RESORTS施設で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "orixc"
+   },
+   {
     "key": "jtb/2607ihghotels",
     "title": "IHG One Rewards × JTBトラベルメンバー パートナーシッププランで使える割引クーポン",
     "basis": "コード一致",
@@ -1008,6 +1021,12 @@
     "title": "【9～12月宿泊限定】「阪急阪神ホテルズ」大阪・京都４施設で使える！割引クーポン",
     "basis": "コード一致",
     "code": "hanky"
+   },
+   {
+    "key": "jtb/2612okayama",
+    "title": "晴れの国おかやま！岡山県のおすすめ施設で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "okaya"
    },
    {
     "key": "jtb/2610matsue",
