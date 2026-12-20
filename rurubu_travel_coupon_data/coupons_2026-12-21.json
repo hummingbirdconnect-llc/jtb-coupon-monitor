@@ -22,13 +22,13 @@
         "discount": "7% クーポン",
         "expired": false,
         "min_booking_amount": "なし",
-        "coupons_left": "クーポン残り9,972,159枚！",
+        "coupons_left": "クーポン残り9,972,160枚！",
         "search_url": "https://www.rurubu.travel/?cid=1924078",
         "booking_period": "2026年4月22日～2999年12月1日"
       }
     ],
     "conditions": [
-      "残数表示: クーポン残り9,972,159枚！"
+      "残数表示: クーポン残り9,972,160枚！"
     ],
     "source_url": "https://www.rurubu.travel/deals",
     "detail_url": "https://www.rurubu.travel/deals",
@@ -48,7 +48,7 @@
           "discount": "7% クーポン",
           "expired": false,
           "min_booking_amount": "なし",
-          "coupons_left": "クーポン残り9,972,159枚！",
+          "coupons_left": "クーポン残り9,972,160枚！",
           "search_url": "https://www.rurubu.travel/?cid=1924078",
           "booking_period": "2026年4月22日～2999年12月1日"
         }
@@ -202,13 +202,13 @@
         "discount": "4% クーポン",
         "expired": false,
         "min_booking_amount": "なし",
-        "coupons_left": "クーポン残り9,998,225枚！",
+        "coupons_left": "クーポン残り9,998,229枚！",
         "search_url": "https://www.rurubu.travel/?cid=1924078",
         "booking_period": "2026年4月22日～2999年12月1日"
       }
     ],
     "conditions": [
-      "残数表示: クーポン残り9,998,225枚！"
+      "残数表示: クーポン残り9,998,229枚！"
     ],
     "source_url": "https://www.rurubu.travel/deals",
     "detail_url": "https://www.rurubu.travel/deals",
@@ -228,7 +228,7 @@
           "discount": "4% クーポン",
           "expired": false,
           "min_booking_amount": "なし",
-          "coupons_left": "クーポン残り9,998,225枚！",
+          "coupons_left": "クーポン残り9,998,229枚！",
           "search_url": "https://www.rurubu.travel/?cid=1924078",
           "booking_period": "2026年4月22日～2999年12月1日"
         }
@@ -375,7 +375,7 @@
     "title": "伊東園ホテルズのおすすめ施設で使えるクーポン（最大10,000円引き）",
     "category": "複数エリア対象クーポン",
     "discount": "最大10%引き",
-    "stock_status": "配布中",
+    "stock_status": "配布終了",
     "product_type": "国内宿泊",
     "booking_period": "2026年11月16日～2027年2月28日",
     "travel_period": "2026年11月16日～2027年2月28日",
@@ -384,18 +384,18 @@
       {
         "code": "ITHT26NOV10",
         "discount": "10% クーポン",
-        "expired": false,
+        "expired": true,
         "min_booking_amount": "¥ 1",
-        "coupons_left": "クーポン残り1枚！",
-        "search_url": "https://www.rurubu.travel/search?region=2133&checkIn=2026-12-21&los=1&adults=1&children=0&rooms=1&cid=1839358",
+        "coupons_left": "クーポン配布終了",
         "booking_period": "2026年11月16日～2027年2月28日",
         "stay_period": "2026年11月16日～2027年2月28日"
       }
     ],
     "conditions": [
       "最低利用金額: ¥ 1",
-      "残数表示: クーポン残り1枚！",
-      "クーポン欄の「宿泊施設を検索」から対象施設検索が必要"
+      "残数表示: クーポン配布終了",
+      "クーポン欄の「宿泊施設を検索」から対象施設検索が必要",
+      "一部または全てのコードにexpiredフラグあり"
     ],
     "source_url": "https://www.rurubu.travel/deals",
     "detail_url": "https://www.rurubu.travel/deals",
@@ -413,17 +413,14 @@
         {
           "code": "ITHT26NOV10",
           "discount": "10% クーポン",
-          "expired": false,
+          "expired": true,
           "min_booking_amount": "¥ 1",
-          "coupons_left": "クーポン残り1枚！",
-          "search_url": "https://www.rurubu.travel/search?region=2133&checkIn=2026-12-21&los=1&adults=1&children=0&rooms=1&cid=1839358",
+          "coupons_left": "クーポン配布終了",
           "booking_period": "2026年11月16日～2027年2月28日",
           "stay_period": "2026年11月16日～2027年2月28日"
         }
       ],
-      "search_urls": [
-        "https://www.rurubu.travel/search?region=2133&checkIn=2026-12-21&los=1&adults=1&children=0&rooms=1&cid=1839358"
-      ],
+      "search_urls": [],
       "source_page_title": "【お得な割引クーポン】今日のおトク情報をチェック！"
     }
   },
@@ -1458,9 +1455,10 @@
       {
         "code": "KGWA26OCT40",
         "discount": "¥4,000 クーポン",
-        "expired": true,
+        "expired": false,
         "min_booking_amount": "¥ 20,000",
-        "coupons_left": "クーポン配布終了",
+        "coupons_left": "クーポン残り1枚！",
+        "search_url": "https://www.rurubu.travel/search?region=2114&checkIn=2026-12-21&los=1&adults=2&children=0&rooms=1&cid=1839358",
         "booking_period": "2026年10月1日～2027年2月28日",
         "stay_period": "2026年11月24日～2026年12月26日、2027年1月5日～2027年2月28日",
         "guests": "大人2名以上"
@@ -1520,9 +1518,10 @@
         {
           "code": "KGWA26OCT40",
           "discount": "¥4,000 クーポン",
-          "expired": true,
+          "expired": false,
           "min_booking_amount": "¥ 20,000",
-          "coupons_left": "クーポン配布終了",
+          "coupons_left": "クーポン残り1枚！",
+          "search_url": "https://www.rurubu.travel/search?region=2114&checkIn=2026-12-21&los=1&adults=2&children=0&rooms=1&cid=1839358",
           "booking_period": "2026年10月1日～2027年2月28日",
           "stay_period": "2026年11月24日～2026年12月26日、2027年1月5日～2027年2月28日",
           "guests": "大人2名以上"
@@ -1539,6 +1538,7 @@
         }
       ],
       "search_urls": [
+        "https://www.rurubu.travel/search?region=2114&checkIn=2026-12-21&los=1&adults=2&children=0&rooms=1&cid=1839358",
         "https://www.rurubu.travel/search?region=2114&checkIn=2026-12-21&los=1&adults=2&children=0&rooms=1&cid=1839358"
       ],
       "source_page_title": "【お得な割引クーポン】今日のおトク情報をチェック！"
@@ -4835,7 +4835,7 @@
         "discount": "¥6,000 クーポン",
         "expired": false,
         "min_booking_amount": "¥ 6,001",
-        "coupons_left": "クーポン残り83枚！",
+        "coupons_left": "クーポン残り82枚！",
         "search_url": "https://www.rurubu.travel/search?region=1679&checkIn=2026-12-21&los=1&adults=1&children=0&rooms=1&cid=1839358",
         "booking_period": "2026年12月14日～2027年2月28日",
         "stay_period": "2026年12月15日～2027年2月28日"
@@ -4843,7 +4843,7 @@
     ],
     "conditions": [
       "最低利用金額: ¥ 6,001",
-      "残数表示: クーポン残り83枚！",
+      "残数表示: クーポン残り82枚！",
       "クーポン欄の「宿泊施設を検索」から対象施設検索が必要"
     ],
     "source_url": "https://www.rurubu.travel/deals",
@@ -4864,7 +4864,7 @@
           "discount": "¥6,000 クーポン",
           "expired": false,
           "min_booking_amount": "¥ 6,001",
-          "coupons_left": "クーポン残り83枚！",
+          "coupons_left": "クーポン残り82枚！",
           "search_url": "https://www.rurubu.travel/search?region=1679&checkIn=2026-12-21&los=1&adults=1&children=0&rooms=1&cid=1839358",
           "booking_period": "2026年12月14日～2027年2月28日",
           "stay_period": "2026年12月15日～2027年2月28日"
