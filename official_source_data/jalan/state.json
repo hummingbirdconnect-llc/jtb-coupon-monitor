@@ -1,7 +1,7 @@
 {
   "provider_id": "jalan",
-  "observed_hash": "e297c59b7df3124a441fc4afa72ed34c5b2b5b7289116a8d68ba8f8d8154af6f",
-  "last_checked_at": "2026-12-20T07:43:28.523742+09:00",
+  "observed_hash": "3578208f1aa301dde47678174c30aa6ebf3ea4feaf3347d6f77328443fc0c2ba",
+  "last_checked_at": "2026-12-20T16:06:03.966461+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -106,11 +106,14 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [
-        "https://www.jalan.net/theme/coupon/kikaku-jot-tokubi",
+        "https://www.jalan.net/theme/coupon/kikaku-jot-high-tokubi/",
+        "https://www.jalan.net/theme/coupon/kikaku-jot-high/",
+        "https://www.jalan.net/theme/coupon/kikaku-jot-timesale/",
+        "https://www.jalan.net/theme/coupon/kikaku-jot-tokubi/",
         "https://www.jalan.net/theme/coupon/kikaku/"
       ],
-      "text_chars": 1664,
-      "content_hash": "009eb75b3ef711b70accb71eff3a97f2697bd8bd18cc8fc4b2ae752994ce830b"
+      "text_chars": 2415,
+      "content_hash": "1cef2e1c03fdfd73dff91b217de294c8d0d950b19ebd1049b44755df8c3f4ee6"
     },
     {
       "url": "https://www.jalan.net/theme/PointUpCampaign_202611_02/",
@@ -197,7 +200,49 @@
       "content_hash": "2807a6174b691bf879558459efa61ab8a42d2f81d1f88378c66be33f5fdf725b"
     },
     {
-      "url": "https://www.jalan.net/theme/coupon/kikaku-jot-tokubi",
+      "url": "https://www.jalan.net/theme/coupon/kikaku-jot-high-tokubi/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "じゃらんのお得な10日間から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://www.jalan.net/theme/otoku_10days/",
+      "discovered_urls": [],
+      "text_chars": 2433,
+      "content_hash": "763c52695dcbff9075a1fe60f40e15cb1fe0cd38843a9e79d882200ba238f933"
+    },
+    {
+      "url": "https://www.jalan.net/theme/coupon/kikaku-jot-high/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "じゃらんのお得な10日間から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://www.jalan.net/theme/otoku_10days/",
+      "discovered_urls": [],
+      "text_chars": 2433,
+      "content_hash": "763c52695dcbff9075a1fe60f40e15cb1fe0cd38843a9e79d882200ba238f933"
+    },
+    {
+      "url": "https://www.jalan.net/theme/coupon/kikaku-jot-timesale/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "じゃらんのお得な10日間から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://www.jalan.net/theme/otoku_10days/",
+      "discovered_urls": [],
+      "text_chars": 2433,
+      "content_hash": "763c52695dcbff9075a1fe60f40e15cb1fe0cd38843a9e79d882200ba238f933"
+    },
+    {
+      "url": "https://www.jalan.net/theme/coupon/kikaku-jot-tokubi/",
       "ok": true,
       "status_code": 200,
       "fetch_method": "html",
@@ -225,10 +270,10 @@
       "content_hash": "763c52695dcbff9075a1fe60f40e15cb1fe0cd38843a9e79d882200ba238f933"
     }
   ],
-  "queued_hash": "48e3b8c0c4c809bb5ca1baa584c405912143d396c407d1646119cc1b3cffac37",
-  "queued_candidate_id": "jalan-48e3b8c0c4c809bb",
-  "queued_at": "2026-12-17T16:06:01.302950+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "3578208f1aa301dde47678174c30aa6ebf3ea4feaf3347d6f77328443fc0c2ba",
+  "queued_candidate_id": "jalan-3578208f1aa301dd",
+  "queued_at": "2026-12-20T16:06:03.969095+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-10T09:11:40.505292+09:00",
   "last_audit_candidate_id": "jalan-e297c59b7df3124a",
   "processed_hash": "e297c59b7df3124a441fc4afa72ed34c5b2b5b7289116a8d68ba8f8d8154af6f",
