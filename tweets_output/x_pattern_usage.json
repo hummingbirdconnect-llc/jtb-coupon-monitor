@@ -11158,5 +11158,77 @@
   "pattern": "target_call",
   "ota": "tripcom",
   "title": "GO THAILAND"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "yakushimafan",
+  "tree": 1,
+  "pattern": "target_call",
+  "ota": "jtb",
+  "title": "全国の東急ホテルズ＆リゾーツで使える割引クーポン"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "yakushimafan",
+  "tree": 2,
+  "pattern": "question",
+  "ota": "jtb",
+  "title": "【早期100日前までの予約限定】＜1～3月出発＞先どり！航空機（往復JALまたはANA限定）利用の国内ツアーで使える割引"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "yakushimafan",
+  "tree": 3,
+  "pattern": "casual_aside",
+  "ota": "rurubu_travel",
+  "title": "全国のリッチモンドホテルズで使えるクーポン（最大10,000円引き）"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "welltrip",
+  "tree": 1,
+  "pattern": "question",
+  "ota": "jtb",
+  "title": "全国の東急ホテルズ＆リゾーツで使える割引クーポン"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "welltrip",
+  "tree": 2,
+  "pattern": "countdown",
+  "ota": "jtb",
+  "title": "【早期100日前までの予約限定】＜1～3月出発＞先どり！航空機（往復JALまたはANA限定）利用の国内ツアーで使える割引"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "welltrip",
+  "tree": 3,
+  "pattern": "target_call",
+  "ota": "ikkyu",
+  "title": "THE LAKOTAN 先着10名様限定 50,000円OFFクーポン"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "tripbooking",
+  "tree": 1,
+  "pattern": "target_call",
+  "ota": "agoda",
+  "title": "今だけ値下がり - 最大15% OFF"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "tripbooking",
+  "tree": 2,
+  "pattern": "loss_aversion",
+  "ota": "tripcom",
+  "title": "もっと！国内旅！"
+ },
+ {
+  "date": "2026-12-21",
+  "site": "tripbooking",
+  "tree": 3,
+  "pattern": "last_check",
+  "ota": "tripcom",
+  "title": "GO THAILAND"
  }
 ]
