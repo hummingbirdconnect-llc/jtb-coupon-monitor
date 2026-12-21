@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-21T16:07:18.362481+09:00",
-  "completed_at": "2026-12-21T16:07:28.306046+09:00",
-  "official_fetched_at": "2026-12-21T16:07:28.306054+09:00",
+  "started_at": "2026-12-22T06:23:56.964533+09:00",
+  "completed_at": "2026-12-22T06:24:04.357764+09:00",
+  "official_fetched_at": "2026-12-22T06:24:04.357771+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -39,8 +39,8 @@
       "discovered_urls": [
         "https://event.travel.rakuten.co.jp/special/supersale/"
       ],
-      "text_chars": 8481,
-      "content_hash": "822bd732727b00dcc8b837c2f7a1d26c05aab42681533d3d5cc521859e5fd683"
+      "text_chars": 8502,
+      "content_hash": "b29be97b00e86f87d7e5000bfbcd2555ef28da9c3791c56ae6ba1565a7d163b0"
     },
     {
       "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
@@ -137,8 +137,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 14934,
-      "content_hash": "25ec3d81fa70b3d7cd54cfc7b6ebec6606664412e2211f4f74983f1474bb3812"
+      "text_chars": 14933,
+      "content_hash": "137ce01e3a6aab2ee5a00ef3f9e3d17a63ad1c0c860330aaeb02418e8f788391"
     },
     {
       "url": "https://travel.rakuten.co.jp/select/mobile/",
@@ -211,12 +211,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "2cea09786677def071bd9064ae3dddd9343e378270ee8256b0d9a864c0208c8e",
+  "content_hash": "b81c1b5d183c40e7601c2160750740018611b3e872ff9869abbe4c5f8e931479",
   "data_date": "2026-12-10",
   "latest_file": "coupons_2026-12-10.json",
   "coupon_count": 48,
-  "audit_candidate_id": "rakuten_travel-2cea09786677def0",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-2cea09786677def0.json",
+  "audit_candidate_id": "rakuten_travel-b81c1b5d183c40e7",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-b81c1b5d183c40e7.json",
   "error": "",
   "freshness_status": "stale"
 }

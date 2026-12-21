@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "2cea09786677def071bd9064ae3dddd9343e378270ee8256b0d9a864c0208c8e",
-  "last_checked_at": "2026-12-21T16:07:28.309271+09:00",
+  "observed_hash": "b81c1b5d183c40e7601c2160750740018611b3e872ff9869abbe4c5f8e931479",
+  "last_checked_at": "2026-12-22T06:24:04.361182+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -36,8 +36,8 @@
       "discovered_urls": [
         "https://event.travel.rakuten.co.jp/special/supersale/"
       ],
-      "text_chars": 8481,
-      "content_hash": "822bd732727b00dcc8b837c2f7a1d26c05aab42681533d3d5cc521859e5fd683"
+      "text_chars": 8502,
+      "content_hash": "b29be97b00e86f87d7e5000bfbcd2555ef28da9c3791c56ae6ba1565a7d163b0"
     },
     {
       "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
@@ -134,8 +134,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 14934,
-      "content_hash": "25ec3d81fa70b3d7cd54cfc7b6ebec6606664412e2211f4f74983f1474bb3812"
+      "text_chars": 14933,
+      "content_hash": "137ce01e3a6aab2ee5a00ef3f9e3d17a63ad1c0c860330aaeb02418e8f788391"
     },
     {
       "url": "https://travel.rakuten.co.jp/select/mobile/",
@@ -194,9 +194,9 @@
       "content_hash": "1babcf5904c72c9f2d558a834224686bc4f4ad93ef224240fb6b1fa38f8e3836"
     }
   ],
-  "queued_hash": "2cea09786677def071bd9064ae3dddd9343e378270ee8256b0d9a864c0208c8e",
-  "queued_candidate_id": "rakuten_travel-2cea09786677def0",
-  "queued_at": "2026-12-21T16:07:28.314173+09:00",
+  "queued_hash": "b81c1b5d183c40e7601c2160750740018611b3e872ff9869abbe4c5f8e931479",
+  "queued_candidate_id": "rakuten_travel-b81c1b5d183c40e7",
+  "queued_at": "2026-12-22T06:24:04.366337+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-10T09:11:40.509278+09:00",
   "last_audit_candidate_id": "rakuten_travel-31a3986a5daefd68",
