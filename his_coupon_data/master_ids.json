@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T06:04:13.500740+09:00",
+  "last_updated": "2026-12-22T07:25:54.812752+09:00",
   "ids": {
     "6a038f7faee9": {
       "category": "海外航空券・AirZ（海外航空券＋ホテル）",
@@ -583,7 +583,6 @@
         "tohoku",
         "koshinetsu",
         "chugoku",
-        "shikoku",
         "kyushu",
         "okinawa"
       ],
@@ -592,7 +591,6 @@
         "東北版",
         "甲信越（新潟）版",
         "中国版",
-        "四国版",
         "九州版",
         "沖縄版"
       ]
@@ -985,12 +983,10 @@
       "title": "【初夢フェア】HIS Travel eSIM（eSIM）20％引き",
       "discount": "20%引き",
       "region_codes": [
-        "chugoku",
-        "shikoku"
+        "chugoku"
       ],
       "region_labels": [
-        "中国版",
-        "四国版"
+        "中国版"
       ]
     },
     "856adc6730d5-503e65": {
@@ -1004,10 +1000,32 @@
         "中国版"
       ]
     },
-    "856adc6730d5-4bd6d7": {
+    "8535cf0183bd-3f74e4": {
+      "category": "海外eSIM",
+      "title": "【初夢フェア】HIS Travel eSIM（eSIM）20％引き",
+      "discount": "20%引き",
+      "region_codes": [
+        "shikoku"
+      ],
+      "region_labels": [
+        "四国版"
+      ]
+    },
+    "856adc6730d5-2f9fbc": {
       "category": "国内ツアー",
       "title": "【初夢フェア】早めの予約がお得！5月以降出発1グループ5,000円引き",
       "discount": "5,000円引き",
+      "region_codes": [
+        "shikoku"
+      ],
+      "region_labels": [
+        "四国版"
+      ]
+    },
+    "2291e0cd6211-7d206a": {
+      "category": "沖縄ツアー",
+      "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
+      "discount": "最大5,000円引き",
       "region_codes": [
         "shikoku"
       ],
