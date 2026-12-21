@@ -4,7 +4,7 @@
   {
    "site": "welltrip",
    "name": "ウェルトリップ",
-   "checked_at": "2026-12-21T07:21:30+09:00",
+   "checked_at": "2026-12-21T15:49:40+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -79,7 +79,7 @@
      "post_id": 1456,
      "title": "アソビューのクーポンまとめ【2026年12月】今使える割引と一番お得な使い方",
      "url": "https://travel.hb-connect.co.jp/asoview-coupon/",
-     "modified": "2026-12-20T12:32:19+09:00",
+     "modified": "2026-12-21T15:38:28+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-20T12:32:19+09:00",
@@ -95,9 +95,9 @@
     },
     {
      "post_id": 1461,
-     "title": "アソビューのLINEクーポンはギフト専用｜取得手順と使えない時の対処法",
+     "title": "アソビューのLINEクーポンコードはギフト専用？取得手順と使えない時の対処法",
      "url": "https://travel.hb-connect.co.jp/asoview-line-coupon/",
-     "modified": "2026-12-01T20:03:44+09:00",
+     "modified": "2026-12-21T15:38:38+09:00",
      "history": {
       "result": "以前に確認した変更",
       "changed_at": "2026-05-24T09:38:02+09:00",
@@ -344,13 +344,13 @@
      "post_id": 4954,
      "title": "HISクーポンコード一覧【2026年12月】誰でも使える海外・国内割引",
      "url": "https://travel.hb-connect.co.jp/his-couponcode/",
-     "modified": "2026-12-20T12:31:57+09:00",
+     "modified": "2026-12-21T13:29:38+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-18T19:33:47+09:00",
+      "changed_at": "2026-12-21T13:29:38+09:00",
       "fields": [
-       "割引・利用金額",
-       "配布枚数"
+       "予約・利用期間",
+       "割引・利用金額"
       ]
      },
      "job": {
@@ -434,16 +434,16 @@
      "post_id": 5632,
      "title": "【2026年12月】クラブツーリズムのクーポン・割引一覧｜WEBクーポン・PASS・使い方",
      "url": "https://travel.hb-connect.co.jp/club-tourism-coupon/",
-     "modified": "2026-12-20T12:32:37+09:00",
+     "modified": "2026-12-21T10:18:00+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-14T20:22:27+09:00",
+      "changed_at": "2026-12-21T10:18:00+09:00",
       "fields": [
        "予約・利用期間",
        "割引・利用金額"
       ]
      },
-     "draft_at": "2026-12-20T12:37:05+09:00"
+     "draft_at": "2026-12-20T11:36:16+09:00"
     },
     {
      "post_id": 5777,
@@ -577,7 +577,7 @@
      "post_id": 7955,
      "title": "Trip.com（トリップドットコム）クーポンコード・セール一覧｜初回・LINE・航空券とホテルの割引",
      "url": "https://travel.hb-connect.co.jp/trip-com-coupon/",
-     "modified": "2026-12-15T11:05:19+09:00",
+     "modified": "2026-12-21T15:32:23+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-13T13:56:09+09:00",
@@ -585,7 +585,8 @@
        "クーポンコード",
        "割引・利用金額"
       ]
-     }
+     },
+     "draft_at": "2026-12-21T15:47:59+09:00"
     },
     {
      "post_id": 7973,
@@ -678,7 +679,7 @@
      "post_id": 8323,
      "title": "阪急交通社クーポン・割引一覧【2026年12月最新】福たび2027・誕生日・1,000pt特典まで",
      "url": "https://travel.hb-connect.co.jp/hankyu-travel-coupon/",
-     "modified": "2026-12-20T11:22:07+09:00",
+     "modified": "2026-12-21T11:33:15+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-20T11:22:07+09:00",
@@ -795,18 +796,18 @@
     },
     {
      "post_id": 10303,
-     "title": "HISの沖縄クーポン・キャンペーン｜LeaLea eクーポンとは？使い方も解説",
+     "title": "HIS沖縄クーポンコード一覧｜ツアー・ホテル割引キャンペーンとLeaLeaの違い",
      "url": "https://travel.hb-connect.co.jp/his-okinawa-coupon/",
-     "modified": "2026-12-20T11:46:59+09:00",
+     "modified": "2026-12-21T09:52:58+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-20T11:46:58+09:00",
+      "changed_at": "2026-12-21T09:52:58+09:00",
       "fields": [
        "予約・利用期間",
-       "割引・利用金額",
-       "配布枚数"
+       "割引・利用金額"
       ]
-     }
+     },
+     "draft_at": "2026-12-21T09:28:27+09:00"
     },
     {
      "post_id": 10412,
@@ -1069,7 +1070,7 @@
   {
    "site": "yakushimafan",
    "name": "屋久島ファン",
-   "checked_at": "2026-12-21T07:21:30+09:00",
+   "checked_at": "2026-12-21T15:49:40+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -1180,7 +1181,7 @@
      "post_id": 53731,
      "title": "Yahoo!トラベル最新クーポンまとめ｜3,000円クーポンコードの出し方も解説",
      "url": "https://yakushima.fun/yahoo-coupon/",
-     "modified": "2026-12-20T03:11:39+09:00",
+     "modified": "2026-12-21T14:07:59+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-19T19:41:23+09:00",
@@ -1524,12 +1525,12 @@
      "post_id": 86902,
      "title": "一休.comクーポン・クーポンコード・セール一覧",
      "url": "https://yakushima.fun/first-ikyu/",
-     "modified": "2026-12-19T17:22:27+09:00",
+     "modified": "2026-12-21T10:04:00+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-19T17:16:35+09:00",
+      "changed_at": "2026-12-21T09:31:00+09:00",
       "fields": [
-       "予約・利用期間"
+       "割引・利用金額"
       ]
      },
      "draft_at": "2026-11-17T12:14:55+09:00"
@@ -1609,6 +1610,15 @@
        "予約・利用期間",
        "割引・利用金額"
       ]
+     }
+    },
+    {
+     "post_id": 100102,
+     "title": "「今すぐ使える」Yahoo!トラベルのクーポン【2026年12月】",
+     "url": "https://yakushima.fun/yahoo-travel-coupon/",
+     "modified": "2026-12-21T14:03:24+09:00",
+     "history": {
+      "result": "調べた履歴に条件差なし"
      }
     },
     {
