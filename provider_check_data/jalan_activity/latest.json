@@ -2,9 +2,9 @@
   "provider_id": "jalan_activity",
   "provider_label": "じゃらん遊び体験",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-19T15:30:19.856793+09:00",
-  "completed_at": "2026-12-19T15:30:20.977691+09:00",
-  "official_fetched_at": "2026-12-19T15:30:20.977701+09:00",
+  "started_at": "2026-12-21T10:30:10.632884+09:00",
+  "completed_at": "2026-12-21T10:30:11.525000+09:00",
+  "official_fetched_at": "2026-12-21T10:30:11.525007+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/activity/theme/otoku_10days/",
@@ -18,7 +18,7 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 650,
-      "content_hash": "370f0755cdbee0137dcc29473e42263aebf60cd043bcf4b10e725cd9ce058a88"
+      "content_hash": "eef7632fc6fda7c071e443b8d862c5e83346118d5d3a375e2a9c636a0b0d9c3d"
     },
     {
       "url": "https://www.jalan.net/activity/theme/specialweek/",
@@ -59,16 +59,18 @@
   "count_scope_label": "クーポン",
   "count_scope_detail": "",
   "ai_used": false,
-  "codex_audit_required": false,
+  "codex_audit_required": true,
   "wp_review_eligible": false,
-  "status": "unchanged",
-  "change_kind": "unchanged",
+  "status": "audit_pending",
+  "change_kind": "update",
+  "content_hash": "cd16c4f8ed5789daa95db615f4b17531b6852d50c387167d3ab701d520ea3b7e",
   "data_date": "2026-12-06",
   "latest_file": "coupons_2026-12-06.json",
   "coupon_count": 2,
-  "content_hash": "6505f40c1330125c89b2e8ed4f7394209f228b3935258eb56575fbb7729cd1b6",
+  "audit_candidate_id": "jalan_activity-cd16c4f8ed5789da",
+  "audit_candidate_path": "codex_audit_queue/jalan_activity/jalan_activity-cd16c4f8ed5789da.json",
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2026-12-19T15:30:20.977691+09:00"
+  "deep_dive_at": "2026-12-21T10:30:11.525000+09:00"
 }
