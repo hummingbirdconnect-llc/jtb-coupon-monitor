@@ -1,6 +1,6 @@
 {
   "source_url": "https://www.his-j.com/campaign/shisaku/",
-  "official_checked_at": "2026-12-22T07:19:17+09:00",
+  "official_checked_at": "2026-12-22T15:45:30+09:00",
   "official_area": "全11地域版",
   "coverage_status": "complete",
   "region_count": 11,
@@ -17,8 +17,8 @@
         "国内旅行": 13
       },
       "visible_count": 21,
-      "total_dom_count": 44,
-      "hidden_dom_count": 23
+      "total_dom_count": 49,
+      "hidden_dom_count": 28
     },
     {
       "code": "hokkaido",
@@ -30,8 +30,8 @@
         "国内旅行": 12
       },
       "visible_count": 19,
-      "total_dom_count": 44,
-      "hidden_dom_count": 25
+      "total_dom_count": 49,
+      "hidden_dom_count": 30
     },
     {
       "code": "tohoku",
@@ -43,8 +43,8 @@
         "国内旅行": 13
       },
       "visible_count": 38,
-      "total_dom_count": 44,
-      "hidden_dom_count": 6
+      "total_dom_count": 49,
+      "hidden_dom_count": 11
     },
     {
       "code": "koshinetsu",
@@ -56,8 +56,8 @@
         "国内旅行": 13
       },
       "visible_count": 38,
-      "total_dom_count": 44,
-      "hidden_dom_count": 6
+      "total_dom_count": 49,
+      "hidden_dom_count": 11
     },
     {
       "code": "chubu",
@@ -69,8 +69,8 @@
         "国内旅行": 12
       },
       "visible_count": 19,
-      "total_dom_count": 44,
-      "hidden_dom_count": 25
+      "total_dom_count": 49,
+      "hidden_dom_count": 30
     },
     {
       "code": "hokuriku",
@@ -82,8 +82,8 @@
         "国内旅行": 12
       },
       "visible_count": 19,
-      "total_dom_count": 44,
-      "hidden_dom_count": 25
+      "total_dom_count": 49,
+      "hidden_dom_count": 30
     },
     {
       "code": "kansai",
@@ -91,12 +91,12 @@
       "official_area": "関西版",
       "switch_url": "https://www.his-j.com/Default.aspx?param=6",
       "tab_counts": {
-        "海外旅行": 7,
-        "国内旅行": 12
+        "海外旅行": 11,
+        "国内旅行": 13
       },
-      "visible_count": 19,
-      "total_dom_count": 44,
-      "hidden_dom_count": 25
+      "visible_count": 23,
+      "total_dom_count": 49,
+      "hidden_dom_count": 26
     },
     {
       "code": "chugoku",
@@ -108,8 +108,8 @@
         "国内旅行": 12
       },
       "visible_count": 19,
-      "total_dom_count": 44,
-      "hidden_dom_count": 25
+      "total_dom_count": 49,
+      "hidden_dom_count": 30
     },
     {
       "code": "shikoku",
@@ -121,8 +121,8 @@
         "国内旅行": 13
       },
       "visible_count": 38,
-      "total_dom_count": 44,
-      "hidden_dom_count": 6
+      "total_dom_count": 49,
+      "hidden_dom_count": 11
     },
     {
       "code": "kyushu",
@@ -134,8 +134,8 @@
         "国内旅行": 12
       },
       "visible_count": 20,
-      "total_dom_count": 44,
-      "hidden_dom_count": 24
+      "total_dom_count": 49,
+      "hidden_dom_count": 29
     },
     {
       "code": "okinawa",
@@ -147,20 +147,20 @@
         "国内旅行": 12
       },
       "visible_count": 19,
-      "total_dom_count": 44,
-      "hidden_dom_count": 25
+      "total_dom_count": 49,
+      "hidden_dom_count": 30
     }
   ],
   "tab_counts": {
-    "海外旅行": 133,
-    "国内旅行": 136
+    "海外旅行": 137,
+    "国内旅行": 137
   },
-  "visible_count": 61,
-  "regional_visible_count": 269,
-  "total_dom_count": 484,
-  "hidden_dom_count": 215,
-  "capture_count": 61,
+  "visible_count": 63,
+  "regional_visible_count": 273,
+  "total_dom_count": 539,
+  "hidden_dom_count": 266,
+  "capture_count": 63,
   "capture_method": "deduplicated_individual_element_screenshot",
-  "derived_image_count": 61,
+  "derived_image_count": 63,
   "evidence_directory": "evidence/his"
 }
