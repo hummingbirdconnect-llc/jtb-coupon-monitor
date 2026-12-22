@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T07:42:31.286579+09:00",
+  "last_updated": "2026-12-22T16:05:07.537269+09:00",
   "ids": {
     "2612jtb_fukucpnew": {
       "category": "国内",
@@ -76,7 +76,7 @@
       "title": "全国の東急ホテルズ＆リゾーツで使える割引クーポン",
       "discount": "最大8,000円引",
       "area": "全国",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "2612tokyu": {
       "category": "国内",
@@ -174,7 +174,7 @@
       "title": "北海道へ！【道南エリア～大沼・函館湯の川・松前～】おすすめ旅館・ホテル限定割引クーポン",
       "discount": "最大10,000円引",
       "area": "北海道",
-      "stock_status": "配布中"
+      "stock_status": "配布終了"
     },
     "2609iwate": {
       "category": "国内",
@@ -239,6 +239,13 @@
       "area": "栃木県",
       "stock_status": "配布中"
     },
+    "2612nasu": {
+      "category": "国内",
+      "title": "那須のおすすめ施設で使える割引クーポン",
+      "discount": "最大3,000円引",
+      "area": "栃木県",
+      "stock_status": "配布中"
+    },
     "2608candeohotels": {
       "category": "国内",
       "title": "カンデオホテルズのおすすめ施設で使える割引クーポン",
@@ -300,6 +307,13 @@
       "title": "【中部８県】おすすめの旅館・ホテルで使える国内ツアー割引クーポン",
       "discount": "最大5,000円引",
       "area": "長野県・岐阜県・静岡県・愛知県・三重県・富山県・石川県・福井県",
+      "stock_status": "配布中"
+    },
+    "2612kinen": {
+      "category": "国内",
+      "title": "記念日プラン【祝福】（誕生日、記念日、賀寿のお祝いに！）に使える割引クーポン",
+      "discount": "10,000円引",
+      "area": "長野県・岐阜県・静岡県・愛知県・三重県・富山県",
       "stock_status": "配布中"
     },
     "2608notoairport": {
@@ -475,7 +489,7 @@
       "title": "鹿児島ふっこう応援割",
       "discount": "最大60％引",
       "area": "鹿児島県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2607jalka": {
       "category": "国内",
@@ -889,20 +903,6 @@
       "discount": "最大40,000円引",
       "area": "全方面",
       "stock_status": "配布中"
-    },
-    "2607yng2": {
-      "category": "海外",
-      "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜9月-12月出発＞（20代）",
-      "discount": "最大28,000円引",
-      "area": "全方面",
-      "stock_status": "配布終了"
-    },
-    "2607yng": {
-      "category": "海外",
-      "title": "【U-29旅応援！】　海外ツアールックJTBMySTYLEどこでも使えるクーポン＜9月-12月出発＞（10代）",
-      "discount": "最大28,000円引",
-      "area": "全方面",
-      "stock_status": "配布終了"
     },
     "2511aut": {
       "category": "海外",

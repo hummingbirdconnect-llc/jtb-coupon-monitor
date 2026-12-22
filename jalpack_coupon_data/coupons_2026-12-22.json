@@ -324,6 +324,49 @@
     }
   },
   {
+    "id": "jalpack-furusato-30fe13a1dedb",
+    "provider": "jalpack",
+    "provider_label": "JALパック",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "jal-pack-coupon",
+    "category": "ふるさと応援",
+    "title": "JALふるさと応援割 名物グルメから白銀の景色まで！冬の宮城・山形を旅しよう！",
+    "discount": "5,000円助成（1名様）",
+    "area": "東北・北陸・関東",
+    "type": "JALダイナミックパッケージ",
+    "product_type": "JALダイナミックパッケージ",
+    "booking_period": "",
+    "travel_period": "2026年12月23日～2027年3月8日",
+    "coupon_codes": [],
+    "conditions": [
+      "掲載地域: 東北・北陸・関東",
+      "●往復新千歳空港ー仙台空港または伊丹空港－仙台空港をご利用かつ、 宮城県または山形県内の宿泊施設に1泊以上ご宿泊される方 ※乗り継ぎでご利用または他地域の宿泊予約を含む場合は対象外となります。"
+    ],
+    "source_url": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/miyagi-yamagata/",
+    "source_type": "official_html",
+    "fetch_method": "chrome",
+    "last_checked": "2026-12-22",
+    "confidence": "high",
+    "display_type": "yellow_list",
+    "placement_hint": "ふるさと応援割の一覧",
+    "stock_status": "配布中",
+    "detail_url": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/miyagi-yamagata/",
+    "detail_data": {
+      "discount": "5,000円助成（1名様）",
+      "conditions": [
+        "掲載地域: 東北・北陸・関東",
+        "●往復新千歳空港ー仙台空港または伊丹空港－仙台空港をご利用かつ、 宮城県または山形県内の宿泊施設に1泊以上ご宿泊される方 ※乗り継ぎでご利用または他地域の宿泊予約を含む場合は対象外となります。"
+      ],
+      "booking_period": "",
+      "stay_period": "2026年12月23日～2027年3月8日",
+      "coupon_codes": [],
+      "notes": []
+    },
+    "source_page": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/thu.html"
+  },
+  {
     "id": "jalpack-furusato-7a9b3751b2fa",
     "provider": "jalpack",
     "provider_label": "JALパック",
@@ -408,6 +451,49 @@
       "notes": []
     },
     "source_page": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/thu.html"
+  },
+  {
+    "id": "jalpack-furusato-6ec0408cd882",
+    "provider": "jalpack",
+    "provider_label": "JALパック",
+    "site_targets": [
+      "welltrip"
+    ],
+    "article_slug": "jal-pack-coupon",
+    "category": "ふるさと応援",
+    "title": "JALふるさと応援割 仙台からお出かけ！ 大阪",
+    "discount": "5,000円助成（1名様）",
+    "area": "関西・南紀・中部・甲信越",
+    "type": "JALダイナミックパッケージ",
+    "product_type": "JALダイナミックパッケージ",
+    "booking_period": "",
+    "travel_period": "2026年12月23日～2027年3月8日",
+    "coupon_codes": [],
+    "conditions": [
+      "掲載地域: 関西・南紀・中部・甲信越",
+      "●往復仙台空港－大阪（伊丹）空港の直行便をご利用のお客さま ※乗り継ぎでご利用の場合は対象外となります。"
+    ],
+    "source_url": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/sendai-hokkaido-osaka/index02.html",
+    "source_type": "official_html",
+    "fetch_method": "chrome",
+    "last_checked": "2026-12-22",
+    "confidence": "high",
+    "display_type": "yellow_list",
+    "placement_hint": "ふるさと応援割の一覧",
+    "stock_status": "配布中",
+    "detail_url": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/sendai-hokkaido-osaka/index02.html",
+    "detail_data": {
+      "discount": "5,000円助成（1名様）",
+      "conditions": [
+        "掲載地域: 関西・南紀・中部・甲信越",
+        "●往復仙台空港－大阪（伊丹）空港の直行便をご利用のお客さま ※乗り継ぎでご利用の場合は対象外となります。"
+      ],
+      "booking_period": "",
+      "stay_period": "2026年12月23日～2027年3月8日",
+      "coupon_codes": [],
+      "notes": []
+    },
+    "source_page": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/kas.html"
   },
   {
     "id": "jalpack-furusato-50a9e8bd4cd6",
@@ -920,49 +1006,6 @@
       ],
       "booking_period": "",
       "stay_period": "2026年4月17日～2027年2月27日出発 ※2月28日帰着分まで",
-      "coupon_codes": [],
-      "notes": []
-    },
-    "source_page": "https://www.jal.co.jp/jp/ja/domtour/furusato_ouen/kyu.html"
-  },
-  {
-    "id": "jalpack-furusato-463775c21899",
-    "provider": "jalpack",
-    "provider_label": "JALパック",
-    "site_targets": [
-      "welltrip"
-    ],
-    "article_slug": "jal-pack-coupon",
-    "category": "ふるさと応援",
-    "title": "JALふるさと応援割 奄美群島しまめぐり割",
-    "discount": "最大20,000円助成（1名様）",
-    "area": "九州・沖縄",
-    "type": "JALダイナミックパッケージ",
-    "product_type": "JALダイナミックパッケージ",
-    "booking_period": "",
-    "travel_period": "2026年6月28日～2027年2月12日出発 ※2027年2月25日帰着分まで",
-    "coupon_codes": [],
-    "conditions": [
-      "掲載地域: 九州・沖縄",
-      "●1島めぐり：「喜界島、徳之島、沖永良部島、与論島の中で1泊以上宿泊」されるお客さまで旅行代金がお一人様40,000円以上 ●2島以上めぐり：「奄美大島、喜界島、徳之島、沖永良部島、与論島の中から往路/復路で異なる空港をご利用」かつ「奄美群島内に1泊以上宿泊」されるお客さまで旅行代金がお一人様45,000円以上"
-    ],
-    "source_url": "https://www.jal.co.jp/jp/ja/domtour/jaldp/amami-shimameguri/index.html",
-    "source_type": "official_html",
-    "fetch_method": "chrome",
-    "last_checked": "2026-12-22",
-    "confidence": "high",
-    "display_type": "yellow_list",
-    "placement_hint": "ふるさと応援割の一覧",
-    "stock_status": "配布中",
-    "detail_url": "https://www.jal.co.jp/jp/ja/domtour/jaldp/amami-shimameguri/index.html",
-    "detail_data": {
-      "discount": "最大20,000円助成（1名様）",
-      "conditions": [
-        "掲載地域: 九州・沖縄",
-        "●1島めぐり：「喜界島、徳之島、沖永良部島、与論島の中で1泊以上宿泊」されるお客さまで旅行代金がお一人様40,000円以上 ●2島以上めぐり：「奄美大島、喜界島、徳之島、沖永良部島、与論島の中から往路/復路で異なる空港をご利用」かつ「奄美群島内に1泊以上宿泊」されるお客さまで旅行代金がお一人様45,000円以上"
-      ],
-      "booking_period": "",
-      "stay_period": "2026年6月28日～2027年2月12日出発 ※2027年2月25日帰着分まで",
       "coupon_codes": [],
       "notes": []
     },

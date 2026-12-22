@@ -1,13 +1,5 @@
 [
   {
-    "date": "2026-09-19",
-    "type": "ステータス変更 配布終了→配布中",
-    "id": "jalpack-domestic-timesale",
-    "category": "公式クーポン",
-    "title": "期間限定タイムセールクーポン（国内）",
-    "discount": "最大30,000円割引"
-  },
-  {
     "date": "2026-10-09",
     "type": "ステータス変更 配布中→配布終了",
     "id": "jalpack-domestic-timesale",
@@ -206,5 +198,29 @@
     "category": "ふるさと応援",
     "title": "JALふるさと応援割 青森・三沢から羽田へひとっ飛び！関東を満喫しよう",
     "discount": "15,000円助成（1名様）"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "新規",
+    "id": "jalpack-furusato-30fe13a1dedb",
+    "category": "ふるさと応援",
+    "title": "JALふるさと応援割 名物グルメから白銀の景色まで！冬の宮城・山形を旅しよう！",
+    "discount": "5,000円助成（1名様）"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "新規",
+    "id": "jalpack-furusato-6ec0408cd882",
+    "category": "ふるさと応援",
+    "title": "JALふるさと応援割 仙台からお出かけ！ 大阪",
+    "discount": "5,000円助成（1名様）"
+  },
+  {
+    "date": "2026-12-22",
+    "type": "消失",
+    "id": "jalpack-furusato-463775c21899",
+    "category": "ふるさと応援",
+    "title": "JALふるさと応援割 奄美群島しまめぐり割",
+    "discount": "最大20,000円助成（1名様）"
   }
 ]
