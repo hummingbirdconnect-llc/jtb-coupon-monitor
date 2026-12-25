@@ -23,7 +23,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-17_web080620.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-26T06:24:10.519699+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -47,7 +47,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/jalan/hints_2026-11-18_web080624.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:23:56.963184+09:00"
+      "last_check_seen": "2026-12-26T06:24:04.394615+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -58,7 +58,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-26T06:24:10.519699+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -69,7 +69,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20_web080631.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-26T06:24:10.519699+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -80,7 +80,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-26T06:24:10.519699+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -91,7 +91,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22_web080626.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-26T06:24:10.519699+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -102,7 +102,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-09.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-26T06:24:10.519699+09:00"
     },
     {
       "provider_id": "asoview",
@@ -122,10 +122,12 @@
       "title": "箱根強羅温泉　コージーイン　箱根の山 〔強羅旅〕おつかれさま〜！！２０２６年。",
       "added_on": "2026-12-12",
       "expires_on": "2026-12-22",
-      "active": true,
+      "active": false,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-12.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-22T06:24:04.361182+09:00",
+      "deactivated_on": "2026-12-26",
+      "deactivated_reason": "期限切れ"
     },
     {
       "provider_id": "rakuten_travel",
@@ -136,7 +138,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-13.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-22T06:24:04.361182+09:00"
+      "last_check_seen": "2026-12-26T06:24:10.519699+09:00"
     }
   ]
 }
