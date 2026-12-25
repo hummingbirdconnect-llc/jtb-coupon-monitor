@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "b81c1b5d183c40e7601c2160750740018611b3e872ff9869abbe4c5f8e931479",
-  "last_checked_at": "2026-12-22T16:07:09.651856+09:00",
+  "observed_hash": "ca81d1a57d7afd1cfe171953f2e7bde350d9e8dc68869daf52c55cea7d21ef9f",
+  "last_checked_at": "2026-12-26T06:24:10.519699+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -36,8 +36,8 @@
       "discovered_urls": [
         "https://event.travel.rakuten.co.jp/special/supersale/"
       ],
-      "text_chars": 8502,
-      "content_hash": "b29be97b00e86f87d7e5000bfbcd2555ef28da9c3791c56ae6ba1565a7d163b0"
+      "text_chars": 8536,
+      "content_hash": "ef98b830f75b9cd76b9dd42ba68c07d3c53e5f5069389b28edcd27f7b43692ab"
     },
     {
       "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
@@ -124,20 +124,6 @@
       "content_hash": "de7e8d68e580239338fbbc5f5cf7eb895fb73fd7cd381c0e294cd1769eb24cd7"
     },
     {
-      "url": "https://coupon.travel.rakuten.co.jp/coupon/word/2026/japan_0-0-0-4-4-1",
-      "ok": true,
-      "status_code": 200,
-      "fetch_method": "html",
-      "error": "",
-      "purpose": "候補から追加: 箱根強羅温泉　コージーイン　箱根の山 〔強羅旅〕おつかれさま〜！！２０２６年。",
-      "source_role": "hint_added",
-      "include_in_audit": true,
-      "discovered_from": "",
-      "discovered_urls": [],
-      "text_chars": 14933,
-      "content_hash": "137ce01e3a6aab2ee5a00ef3f9e3d17a63ad1c0c860330aaeb02418e8f788391"
-    },
-    {
       "url": "https://travel.rakuten.co.jp/select/mobile/",
       "ok": true,
       "status_code": 200,
@@ -194,9 +180,9 @@
       "content_hash": "1babcf5904c72c9f2d558a834224686bc4f4ad93ef224240fb6b1fa38f8e3836"
     }
   ],
-  "queued_hash": "b81c1b5d183c40e7601c2160750740018611b3e872ff9869abbe4c5f8e931479",
-  "queued_candidate_id": "rakuten_travel-b81c1b5d183c40e7",
-  "queued_at": "2026-12-22T06:24:04.366337+09:00",
+  "queued_hash": "ca81d1a57d7afd1cfe171953f2e7bde350d9e8dc68869daf52c55cea7d21ef9f",
+  "queued_candidate_id": "rakuten_travel-ca81d1a57d7afd1c",
+  "queued_at": "2026-12-26T06:24:10.525081+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-10T09:11:40.509278+09:00",
   "last_audit_candidate_id": "rakuten_travel-31a3986a5daefd68",

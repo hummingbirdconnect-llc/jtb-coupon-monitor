@@ -2,9 +2,9 @@
   "provider_id": "jalan",
   "provider_label": "じゃらん",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-22T16:06:44.606250+09:00",
-  "completed_at": "2026-12-22T16:07:00.290367+09:00",
-  "official_fetched_at": "2026-12-22T16:07:00.290373+09:00",
+  "started_at": "2026-12-26T06:23:52.897872+09:00",
+  "completed_at": "2026-12-26T06:24:04.392663+09:00",
+  "official_fetched_at": "2026-12-26T06:24:04.392670+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -34,8 +34,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 1795,
-      "content_hash": "fcaff3f177b7489fb9b99da26ee49bc9c6aece034f921206c2b4a2783f363ed3"
+      "text_chars": 1870,
+      "content_hash": "4e1357c3ae897e3802de4c61ff385cd4a789fdd1f1242af3589a0295e2b8bad3"
     },
     {
       "url": "https://www.jalan.net/theme/furusato_coupon/",
@@ -90,13 +90,11 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [
-        "https://www.jalan.net/theme/coupon/kikaku-specialweek-high-tokubi",
-        "https://www.jalan.net/theme/coupon/kikaku-specialweek-high/",
         "https://www.jalan.net/theme/coupon/kikaku-specialweek-tokubi/",
         "https://www.jalan.net/theme/coupon/kikaku_specialweek/"
       ],
-      "text_chars": 2986,
-      "content_hash": "add0366852c7770fb2b6d9cd14d861b59410b332b7a4e316f5c1317feac8e67e"
+      "text_chars": 3997,
+      "content_hash": "ae91bb37ba7ba7d92c1ce70ed9b6393e19beeb6f4e3af5493f66ba0e3738dd1c"
     },
     {
       "url": "https://www.jalan.net/theme/otoku_10days/",
@@ -145,34 +143,6 @@
       "discovered_urls": [],
       "text_chars": 438,
       "content_hash": "a90bf41861a3f4b0f85909045416161ec238b6236411c0b2227c18e6f801b1d6"
-    },
-    {
-      "url": "https://www.jalan.net/theme/coupon/kikaku-specialweek-high-tokubi",
-      "ok": true,
-      "status_code": 200,
-      "fetch_method": "html",
-      "error": "",
-      "purpose": "じゃらんスペシャルウィークから発見",
-      "source_role": "representative_discovered",
-      "include_in_audit": true,
-      "discovered_from": "https://www.jalan.net/theme/specialweek/",
-      "discovered_urls": [],
-      "text_chars": 2459,
-      "content_hash": "2807a6174b691bf879558459efa61ab8a42d2f81d1f88378c66be33f5fdf725b"
-    },
-    {
-      "url": "https://www.jalan.net/theme/coupon/kikaku-specialweek-high/",
-      "ok": true,
-      "status_code": 200,
-      "fetch_method": "html",
-      "error": "",
-      "purpose": "じゃらんスペシャルウィークから発見",
-      "source_role": "representative_discovered",
-      "include_in_audit": true,
-      "discovered_from": "https://www.jalan.net/theme/specialweek/",
-      "discovered_urls": [],
-      "text_chars": 2459,
-      "content_hash": "2807a6174b691bf879558459efa61ab8a42d2f81d1f88378c66be33f5fdf725b"
     },
     {
       "url": "https://www.jalan.net/theme/coupon/kikaku-specialweek-tokubi/",
@@ -276,8 +246,8 @@
   "failed_source_count": 0,
   "configured_source_count": 8,
   "hint_source_count": 1,
-  "discovered_source_count": 10,
-  "audit_source_count": 17,
+  "discovered_source_count": 8,
+  "audit_source_count": 15,
   "manual_source_count": 7,
   "coverage_scope": "curated_representative",
   "count_scope_label": "代表クーポン",
@@ -287,12 +257,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "3578208f1aa301dde47678174c30aa6ebf3ea4feaf3347d6f77328443fc0c2ba",
+  "content_hash": "0971a7f3439ce514db7f2ef6bfc0188676d278248fa820dffb79a4df5a9b1f1b",
   "data_date": "2026-12-10",
   "latest_file": "coupons_2026-12-10.json",
   "coupon_count": 23,
-  "audit_candidate_id": "jalan-3578208f1aa301dd",
-  "audit_candidate_path": "codex_audit_queue/jalan/jalan-3578208f1aa301dd.json",
+  "audit_candidate_id": "jalan-0971a7f3439ce514",
+  "audit_candidate_path": "codex_audit_queue/jalan/jalan-0971a7f3439ce514.json",
   "error": "",
   "freshness_status": "stale"
 }
