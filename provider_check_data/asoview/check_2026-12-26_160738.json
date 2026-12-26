@@ -1,0 +1,62 @@
+{
+  "provider_id": "asoview",
+  "provider_label": "アソビュー",
+  "check_type": "official_page_candidate",
+  "started_at": "2026-12-26T16:07:30.944108+09:00",
+  "completed_at": "2026-12-26T16:07:38.417137+09:00",
+  "official_fetched_at": "2026-12-26T16:07:38.417144+09:00",
+  "source_results": [
+    {
+      "url": "https://www.asoview.com/coupon/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "playwright",
+      "error": "",
+      "purpose": "公式クーポン一覧",
+      "source_role": "official_source",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [
+        "https://www.asoview.com/coupon/login"
+      ],
+      "text_chars": 1215,
+      "content_hash": "ab9c0a434d01030333be297ed19fa17fa3a794b83018f4725859c1da07742904"
+    },
+    {
+      "url": "https://www.asoview.com/coupon/login",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "playwright",
+      "error": "",
+      "purpose": "公式クーポン一覧から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://www.asoview.com/coupon/",
+      "discovered_urls": [],
+      "text_chars": 290,
+      "content_hash": "6bb02621d63904ae7c43f6644803c22b1ee728d4280df02637ff8ffaa9d10624"
+    }
+  ],
+  "failed_source_count": 0,
+  "configured_source_count": 1,
+  "hint_source_count": 0,
+  "discovered_source_count": 1,
+  "audit_source_count": 2,
+  "manual_source_count": 0,
+  "coverage_scope": "all_confirmed_deals",
+  "count_scope_label": "クーポン",
+  "count_scope_detail": "",
+  "ai_used": false,
+  "codex_audit_required": true,
+  "wp_review_eligible": false,
+  "status": "audit_pending",
+  "change_kind": "update",
+  "content_hash": "518d66e335221a308bdb94c84614259d35deca69cb37bdd082968a1660e73d2c",
+  "data_date": "2026-12-11",
+  "latest_file": "coupons_2026-12-11.json",
+  "coupon_count": 23,
+  "audit_candidate_id": "asoview-518d66e335221a30",
+  "audit_candidate_path": "codex_audit_queue/asoview/asoview-518d66e335221a30.json",
+  "error": "",
+  "freshness_status": "stale"
+}
