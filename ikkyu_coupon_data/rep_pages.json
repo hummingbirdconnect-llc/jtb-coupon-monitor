@@ -1,12 +1,20 @@
 {
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-26",
   "note": "本人が開いた代表ページから読んだ行。rep_to_rows.py が作る",
   "items": [
     {
       "kind": "セール",
-      "title": "一休の日セール！人気宿スペシャル",
+      "title": "一休.com - ホテル予約・旅館予約",
       "discount": "",
-      "period": "2026/12/1（火）12:00 から 2026/12/9（水）12:00 まで",
+      "period": "12/27（日）正午まで",
+      "url": "https://www.ikyu.com/campaign",
+      "evidence": "本人が開いたページから読んだ開催期間"
+    },
+    {
+      "kind": "セール",
+      "title": "一休の日セール！新春スペシャル",
+      "discount": "",
+      "period": "2027/1/1（金）12:00 から 2027/1/9（土）12:00 まで",
       "url": "https://www.ikyu.com/special/timesale_ikyu_sale/search",
       "evidence": "本人が開いたページから読んだ開催期間"
     },
@@ -14,7 +22,7 @@
       "kind": "セール",
       "title": "一休の日セール！ホテル・リゾートスペシャル",
       "discount": "",
-      "period": "2026/12/9（水）12:00 から 2026/12/19（土）12:00 まで",
+      "period": "2027/1/9（土）12:00 から 2027/1/19（火）12:00 まで",
       "url": "https://www.ikyu.com/special/timesale_ikyu_hr/search",
       "evidence": "本人が開いたページから読んだ開催期間"
     },
@@ -43,7 +51,5 @@
       "evidence": "期間の文に年が無いので、期間切れの自動の除外は効かない"
     }
   ],
-  "skipped": [
-    "ikkyu-campaign: 保存なし"
-  ]
+  "skipped": []
 }
