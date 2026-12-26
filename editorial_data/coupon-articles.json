@@ -4,7 +4,7 @@
   {
    "site": "welltrip",
    "name": "ウェルトリップ",
-   "checked_at": "2026-12-26T09:31:46+09:00",
+   "checked_at": "2026-12-26T15:49:34+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -38,12 +38,13 @@
      "post_id": 700,
      "title": "楽天トラベル クーポン一覧｜配布中の10,000円割引の条件も解説！",
      "url": "https://travel.hb-connect.co.jp/rakuten-travel-coupon/",
-     "modified": "2026-12-20T12:32:06+09:00",
+     "modified": "2026-12-26T15:22:13+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-13T10:29:25+09:00",
+      "changed_at": "2026-12-26T15:22:13+09:00",
       "fields": [
-       "割引・利用金額"
+       "予約・利用期間",
+       "配布枚数"
       ]
      },
      "job": {
@@ -79,10 +80,10 @@
      "post_id": 1456,
      "title": "アソビューのクーポンまとめ【2026年12月】今使える割引と一番お得な使い方",
      "url": "https://travel.hb-connect.co.jp/asoview-coupon/",
-     "modified": "2026-12-21T15:38:28+09:00",
+     "modified": "2026-12-26T15:17:27+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-20T12:32:19+09:00",
+      "changed_at": "2026-12-26T15:17:27+09:00",
       "fields": [
        "割引・利用金額"
       ]
@@ -111,10 +112,10 @@
      "post_id": 1710,
      "title": "ゆめやどクーポンはどれがお得？公式割引・クーポンナンバーの選び方",
      "url": "https://travel.hb-connect.co.jp/yumeyado-coupons/",
-     "modified": "2026-12-24T10:37:38+09:00",
+     "modified": "2026-12-26T15:15:52+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-24T10:37:37+09:00",
+      "changed_at": "2026-12-26T15:15:52+09:00",
       "fields": [
        "予約・利用期間",
        "割引・利用金額"
@@ -125,10 +126,10 @@
      "post_id": 1784,
      "title": "アクティビティジャパンのクーポン・クーポンコード一覧と使い方",
      "url": "https://travel.hb-connect.co.jp/activityjapan-coupon/",
-     "modified": "2026-12-02T09:51:45+09:00",
+     "modified": "2026-12-26T10:39:44+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-02T09:44:59+09:00",
+      "changed_at": "2026-12-26T10:39:44+09:00",
       "fields": [
        "予約・利用期間",
        "割引・利用金額"
@@ -161,7 +162,7 @@
      "post_id": 1806,
      "title": "じゃらん遊び最新クーポン一覧｜シークレットの入手方法も解説",
      "url": "https://travel.hb-connect.co.jp/jalan-activity-coupons/",
-     "modified": "2026-12-20T12:31:12+09:00",
+     "modified": "2026-12-26T15:15:32+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-20T12:31:12+09:00",
@@ -175,10 +176,10 @@
      "post_id": 2228,
      "title": "スカイパックツアーズ クーポン一覧｜たす旅で使える割引と予約前の確認点",
      "url": "https://travel.hb-connect.co.jp/skypaktours-coupon/",
-     "modified": "2026-12-20T12:31:21+09:00",
+     "modified": "2026-12-26T15:16:07+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-20T12:31:21+09:00",
+      "changed_at": "2026-12-26T15:16:07+09:00",
       "fields": [
        "予約・利用期間",
        "割引・利用金額"
@@ -199,15 +200,13 @@
      "post_id": 2235,
      "title": "【2026年12月】東武トップツアーズのクーポン一覧｜取得方法・使い方を画像で解説",
      "url": "https://travel.hb-connect.co.jp/tobutoptours-coupon/",
-     "modified": "2026-12-10T11:48:11+09:00",
+     "modified": "2026-12-26T15:22:05+09:00",
      "history": {
-      "result": "以前に確認した変更",
-      "changed_at": "2026-11-16T19:20:06+09:00",
+      "result": "変更を確認",
+      "changed_at": "2026-12-26T15:22:05+09:00",
       "fields": [
-       "予約・利用期間",
        "割引・利用金額"
-      ],
-      "latest_check": "調べた履歴に条件差なし"
+      ]
      },
      "job": {
       "published_run": "2026-11-18 朝",
@@ -263,7 +262,7 @@
      "post_id": 2502,
      "title": "一休.comクーポン・クーポンコード一覧｜今すぐ使える宿泊割引と入手先",
      "url": "https://travel.hb-connect.co.jp/ikyu-coupon/",
-     "modified": "2026-12-11T17:48:42+09:00",
+     "modified": "2026-12-26T15:17:47+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-11T16:38:34+09:00",
@@ -281,7 +280,7 @@
      "post_id": 2845,
      "title": "【2026年12月】一休.comのセールはいつ？タイムセールの仕組み・半額ホテルを解説",
      "url": "https://travel.hb-connect.co.jp/ikyu-coupon-sale/",
-     "modified": "2026-12-09T20:27:19+09:00",
+     "modified": "2026-12-26T15:14:24+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-10-18T14:49:21+09:00",
@@ -309,13 +308,12 @@
      "post_id": 3382,
      "title": "近畿日本ツーリストのクーポン・割引コード一覧【2026最新キャンペーン】",
      "url": "https://travel.hb-connect.co.jp/knt-coupon/",
-     "modified": "2026-12-18T19:35:36+09:00",
+     "modified": "2026-12-26T15:16:42+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-18T19:35:36+09:00",
+      "changed_at": "2026-12-26T15:16:42+09:00",
       "fields": [
-       "予約・利用期間",
-       "割引・利用金額"
+       "予約・利用期間"
       ]
      },
      "job": {
@@ -328,7 +326,7 @@
      "post_id": 3680,
      "title": "JR東海ツアーズの割引クーポン最新一覧｜使い方・取得方法もご案内！",
      "url": "https://travel.hb-connect.co.jp/jr-tokai-tours-coupon/",
-     "modified": "2026-12-19T16:32:02+09:00",
+     "modified": "2026-12-26T15:18:29+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-02T09:21:57+09:00",
@@ -344,12 +342,11 @@
      "post_id": 4954,
      "title": "HISクーポンコード一覧【2026年12月】誰でも使える海外・国内割引",
      "url": "https://travel.hb-connect.co.jp/his-couponcode/",
-     "modified": "2026-12-21T13:29:38+09:00",
+     "modified": "2026-12-26T15:21:54+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-21T13:29:38+09:00",
+      "changed_at": "2026-12-26T15:21:54+09:00",
       "fields": [
-       "予約・利用期間",
        "割引・利用金額"
       ]
      },
@@ -363,12 +360,14 @@
      "post_id": 4959,
      "title": "JTBクーポンコード一覧｜今使える割引とLINE・初回・5％OFFの配布状況",
      "url": "https://travel.hb-connect.co.jp/jtb-coupon/",
-     "modified": "2026-12-24T09:35:27+09:00",
+     "modified": "2026-12-26T15:03:35+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-20T12:34:02+09:00",
+      "changed_at": "2026-12-26T15:03:35+09:00",
       "fields": [
-       "割引・利用金額"
+       "クーポンコード",
+       "割引・利用金額",
+       "配布枚数"
       ]
      },
      "job": {
@@ -382,7 +381,7 @@
      "post_id": 4961,
      "title": "JALパッククーポンまとめ｜割引一覧と使い方・受け取り方を整理",
      "url": "https://travel.hb-connect.co.jp/jal-pack-coupon/",
-     "modified": "2026-12-20T12:33:48+09:00",
+     "modified": "2026-12-26T15:19:06+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-12T19:29:00+09:00",
@@ -402,7 +401,7 @@
      "post_id": 4974,
      "title": "じゃらん最新クーポン一覧と使い方",
      "url": "https://travel.hb-connect.co.jp/jalan-coupon/",
-     "modified": "2026-12-20T12:33:27+09:00",
+     "modified": "2026-12-26T15:21:46+09:00",
      "history": {
       "result": "変更を確認",
       "changed_at": "2026-12-20T12:33:27+09:00",
@@ -449,13 +448,12 @@
      "post_id": 5777,
      "title": "JTBの新幹線に使える割引クーポンコード一覧｜日帰りツアーは対象？",
      "url": "https://travel.hb-connect.co.jp/jtb-shinkansen-coupon/",
-     "modified": "2026-12-24T10:26:08+09:00",
+     "modified": "2026-12-26T15:03:22+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-24T10:26:06+09:00",
+      "changed_at": "2026-12-26T15:03:22+09:00",
       "fields": [
-       "予約・利用期間",
-       "割引・利用金額"
+       "予約・利用期間"
       ]
      },
      "draft_at": "2026-12-20T11:36:26+09:00"
@@ -473,15 +471,13 @@
      "post_id": 7025,
      "title": "Yahoo!トラベルクーポン一覧と8桁クーポンコード一覧",
      "url": "https://travel.hb-connect.co.jp/yahootravel-coupon/",
-     "modified": "2026-12-19T16:02:11+09:00",
+     "modified": "2026-12-26T15:17:15+09:00",
      "history": {
-      "result": "以前に確認した変更",
-      "changed_at": "2026-12-09T13:04:41+09:00",
+      "result": "変更を確認",
+      "changed_at": "2026-12-26T15:17:15+09:00",
       "fields": [
-       "予約・利用期間",
-       "割引・利用金額"
-      ],
-      "latest_check": "調べた履歴に条件差なし"
+       "予約・利用期間"
+      ]
      },
      "job": {
       "last_run": "2026-11-20 朝",
@@ -605,11 +601,12 @@
      "post_id": 7982,
      "title": "NEWT（ニュート）クーポンコード一覧【2026年12月最新】初回8%OFF・セール・カード優待まで",
      "url": "https://travel.hb-connect.co.jp/newt-coupon/",
-     "modified": "2026-12-18T21:05:17+09:00",
+     "modified": "2026-12-26T15:17:59+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-14T07:19:58+09:00",
+      "changed_at": "2026-12-26T15:17:59+09:00",
       "fields": [
+       "予約・利用期間",
        "割引・利用金額"
       ]
      },
@@ -664,11 +661,12 @@
      "post_id": 8311,
      "title": "日本旅行のクーポン・割引まとめ｜JR＋宿泊・LINE・誕生日特典の確認順",
      "url": "https://travel.hb-connect.co.jp/nippon-travel-agency-coupon/",
-     "modified": "2026-12-19T06:44:47+09:00",
+     "modified": "2026-12-26T15:16:25+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-01T12:55:44+09:00",
+      "changed_at": "2026-12-26T15:16:25+09:00",
       "fields": [
+       "予約・利用期間",
        "割引・利用金額"
       ]
      }
@@ -732,7 +730,7 @@
      "post_id": 8401,
      "title": "じゃらんパッククーポン最大8万円はいつ？使い方・併用と安くなるタイミング",
      "url": "https://travel.hb-connect.co.jp/jalan-pack-coupon/",
-     "modified": "2026-12-02T15:14:21+09:00",
+     "modified": "2026-12-26T15:18:17+09:00",
      "history": {
       "result": "調べた履歴に条件差なし"
      }
@@ -1069,7 +1067,7 @@
   {
    "site": "yakushimafan",
    "name": "屋久島ファン",
-   "checked_at": "2026-12-26T09:31:46+09:00",
+   "checked_at": "2026-12-26T15:49:34+09:00",
    "status": "取得済み",
    "drafts_checked": true,
    "articles": [
@@ -1121,12 +1119,14 @@
      "post_id": 53063,
      "title": "今すぐ使える！J-TRIP（ジェイトリップ）クーポン・セール・キャンペーン情報一覧！",
      "url": "https://yakushima.fun/j-trip-campaign/",
-     "modified": "2026-12-20T07:08:01+09:00",
+     "modified": "2026-12-26T10:47:04+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-09T09:10:21+09:00",
+      "changed_at": "2026-12-26T10:47:01+09:00",
       "fields": [
-       "予約・利用期間"
+       "クーポンコード",
+       "予約・利用期間",
+       "割引・利用金額"
       ]
      }
     },
@@ -1134,12 +1134,11 @@
      "post_id": 53330,
      "title": "HISクーポンコード一覧｜誰でも使える割引と限定特典【海外・国内】",
      "url": "https://yakushima.fun/his-coupon/",
-     "modified": "2026-12-23T08:24:34+09:00",
+     "modified": "2026-12-26T15:49:01+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-23T08:21:21+09:00",
+      "changed_at": "2026-12-26T15:47:14+09:00",
       "fields": [
-       "予約・利用期間",
        "割引・利用金額"
       ]
      },
@@ -1148,7 +1147,7 @@
       "run_result": "公開本文の変更なし",
       "draft_run": "2026-11-18 朝"
      },
-     "draft_at": "2026-12-26T07:10:46+09:00"
+     "draft_at": "2026-12-26T14:51:55+09:00"
     },
     {
      "post_id": 53372,
@@ -1212,12 +1211,11 @@
      "post_id": 54116,
      "title": "【2026年12月】アクティビティジャパンは4桁or12桁のクーポンコードが必要！詳しくご紹介",
      "url": "https://yakushima.fun/activityjapan/",
-     "modified": "2026-12-14T07:07:35+09:00",
+     "modified": "2026-12-26T14:46:28+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-10-14T16:51:43+09:00",
+      "changed_at": "2026-12-26T14:46:28+09:00",
       "fields": [
-       "予約・利用期間",
        "割引・利用金額"
       ]
      }
@@ -1537,7 +1535,7 @@
        "割引・利用金額"
       ]
      },
-     "draft_at": "2026-11-17T12:14:55+09:00"
+     "draft_at": "2026-12-26T10:56:29+09:00"
     },
     {
      "post_id": 89664,
@@ -1557,12 +1555,13 @@
      "post_id": 91242,
      "title": "【2026年最新】スカイマークセール次回がいつかを過去の実績から予想！｜いま得・たす得・クーポン活用術",
      "url": "https://yakushima.fun/skymark-sale/",
-     "modified": "2026-12-20T07:13:07+09:00",
+     "modified": "2026-12-26T10:39:21+09:00",
      "history": {
       "result": "変更を確認",
-      "changed_at": "2026-12-20T07:13:07+09:00",
+      "changed_at": "2026-12-26T10:39:21+09:00",
       "fields": [
-       "割引・利用金額"
+       "割引・利用金額",
+       "配布枚数"
       ]
      }
     },

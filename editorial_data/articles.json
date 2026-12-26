@@ -83,11 +83,6 @@
   "status": "照合済み",
   "matches": [
    {
-    "key": "asoview/asoview-f6e70cb0f9362237",
-    "title": "ナイトペアチケットで使える100円OFFクーポン",
-    "basis": "名称一致"
-   },
-   {
     "key": "asoview/asoview-d38367ec80fe7777",
     "title": "【第2弾】やまぐちのアソビ新発見割2026 30%OFFクーポン",
     "basis": "名称一致"
@@ -132,6 +127,18 @@
     "title": "【初夢フェア】オンライン予約限定！1グループ3,000円引き",
     "basis": "コード一致",
     "code": "fd26wbpqggcgzcjp"
+   },
+   {
+    "key": "his/0db0395fb438",
+    "title": "期間限定！お年玉クーポン1グループ最大30,000円引き",
+    "basis": "コード一致",
+    "code": "dam1teshmdqccjny"
+   },
+   {
+    "key": "his/806659115d07",
+    "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スペインツアー1名様につき5,000円引き",
+    "basis": "コード一致",
+    "code": "dcq7lpvuxxcgqjpx"
    },
    {
     "key": "his/1dab1173543d",
@@ -242,10 +249,22 @@
     "code": "7s6b7ptg7jf7b3f2"
    },
    {
+    "key": "his/4ae293f2c7c9-2685b3",
+    "title": "【初夢フェア】初夢フェア対象コース限定1名様につき10,000円引き",
+    "basis": "コード一致",
+    "code": "kixaqemwgzcaerfa"
+   },
+   {
     "key": "his/ad0e43f7999c-f6eeb9",
     "title": "海外インプレッソ割引クーポンお1人様あたり5,000円引き",
     "basis": "コード一致",
     "code": "fuk1thflvgzncebg"
+   },
+   {
+    "key": "his/246bca9e65c9-973cd1",
+    "title": "今年もおつかれです！春休み出発に使えるご褒美クーポン1グループ10％引き",
+    "basis": "コード一致",
+    "code": "8ffuu875zalju8cc"
    }
   ],
   "post_id": 4954
@@ -1038,25 +1057,13 @@
     "key": "jtb/2609kyushunagasaki",
     "title": "九州ふっこう応援割 ながさきキャンペーン",
     "basis": "コード一致",
-    "code": "zsngs"
+    "code": "ztngs"
    },
    {
     "key": "jtb/2610nagasakimarriott",
     "title": "長崎マリオットホテルのスイートルームで使える割引クーポン",
     "basis": "コード一致",
     "code": "nagam"
-   },
-   {
-    "key": "jtb/2609kyushukumamoto",
-    "title": "熊本ふっこう応援割",
-    "basis": "コード一致",
-    "code": "zskmm"
-   },
-   {
-    "key": "jtb/2609kyushumiyazaki",
-    "title": "九州ふっこう応援割 みやざきキャンペーン",
-    "basis": "コード一致",
-    "code": "ztmyz"
    },
    {
     "key": "jtb/2612miyazaki",
@@ -1082,6 +1089,11 @@
   "date": "2026-12-26",
   "status": "照合済み",
   "matches": [
+   {
+    "key": "knt/yado-sp-chiba-kcp-770143",
+    "title": "お得に千葉へ泊まろう！割引キャンペーン",
+    "basis": "名称一致"
+   },
    {
     "key": "knt/yado-sp-nara-kcp-b91c6e",
     "title": "奈良県を楽しもうキャンペーン",
@@ -1199,6 +1211,12 @@
     "code": "fd26wbpqggcgzcjp"
    },
    {
+    "key": "his/0db0395fb438",
+    "title": "期間限定！お年玉クーポン1グループ最大30,000円引き",
+    "basis": "コード一致",
+    "code": "dam1teshmdqccjny"
+   },
+   {
     "key": "his/806659115d07",
     "title": "オンライン配信「旅情報LIVE」視聴者限定！添乗員同行スペインツアー1名様につき5,000円引き",
     "basis": "コード一致",
@@ -1209,12 +1227,6 @@
     "title": "オンライン配信「旅情報LIVE」視聴者限定！スリランカツアー1名様につき5,000円引き",
     "basis": "コード一致",
     "code": "dcr1rmqzykbdnsxs"
-   },
-   {
-    "key": "his/a35860d1e2ee",
-    "title": "学生旅行応援！4名様以上のグループがお得！1グループ最大20,000円引き",
-    "basis": "コード一致",
-    "code": "gcp4psglyjxgevcf"
    },
    {
     "key": "his/a26275e8edd5",
@@ -1287,6 +1299,12 @@
     "title": "海外インプレッソ割引クーポンお1人様あたり5,000円引き",
     "basis": "コード一致",
     "code": "fuk1thflvgzncebg"
+   },
+   {
+    "key": "his/246bca9e65c9-973cd1",
+    "title": "今年もおつかれです！春休み出発に使えるご褒美クーポン1グループ10％引き",
+    "basis": "コード一致",
+    "code": "8ffuu875zalju8cc"
    },
    {
     "key": "his/lead-51d4cbe2bb89ad5a0256",
