@@ -15,7 +15,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2612jtb_fukucpnew/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 2143,
+    "stock_remaining": 2142,
     "stock_total": 3400,
     "stock_tiers": [
       {
@@ -35,7 +35,7 @@
         "discount_amount": 1000,
         "minimum_charge": 20000,
         "coupon_count": 3000,
-        "stock_count": 2143,
+        "stock_count": 2142,
         "sold_out": false,
         "reserve_from": "2026-12-17T10:00:00+09:00",
         "reserve_to": "2027-02-01T00:00:00+09:00",
@@ -436,7 +436,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2612thkcp2/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 13957,
+    "stock_remaining": 13955,
     "stock_total": 20000,
     "stock_tiers": [
       {
@@ -444,7 +444,7 @@
         "discount_amount": 5000,
         "minimum_charge": 150000,
         "coupon_count": 5000,
-        "stock_count": 3672,
+        "stock_count": 3671,
         "sold_out": false,
         "reserve_from": "2026-11-25T00:00:00+09:00",
         "reserve_to": "2027-01-15T00:00:00+09:00",
@@ -468,7 +468,7 @@
         "discount_amount": 1500,
         "minimum_charge": 50000,
         "coupon_count": 10000,
-        "stock_count": 6860,
+        "stock_count": 6859,
         "sold_out": false,
         "reserve_from": "2026-11-25T00:00:00+09:00",
         "reserve_to": "2027-01-15T00:00:00+09:00",
@@ -656,7 +656,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2609young/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 601,
+    "stock_remaining": 600,
     "stock_total": 2333,
     "stock_tiers": [
       {
@@ -664,7 +664,7 @@
         "discount_amount": 3000,
         "minimum_charge": 70000,
         "coupon_count": 2333,
-        "stock_count": 601,
+        "stock_count": 600,
         "sold_out": false,
         "reserve_from": "2026-09-25T10:00:00+09:00",
         "reserve_to": "2027-01-18T00:00:00+09:00",
@@ -742,7 +742,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611airhayawari/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 2813,
+    "stock_remaining": 2812,
     "stock_total": 4000,
     "stock_tiers": [
       {
@@ -750,7 +750,7 @@
         "discount_amount": 5000,
         "minimum_charge": 0,
         "coupon_count": 4000,
-        "stock_count": 2813,
+        "stock_count": 2812,
         "sold_out": false,
         "reserve_from": "2026-11-19T10:00:00+09:00",
         "reserve_to": "2027-04-01T00:00:00+09:00",
@@ -2146,7 +2146,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611monterey/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 769,
+    "stock_remaining": 768,
     "stock_total": 863,
     "stock_tiers": [
       {
@@ -2178,7 +2178,7 @@
         "discount_amount": 3000,
         "minimum_charge": 30000,
         "coupon_count": 620,
-        "stock_count": 576,
+        "stock_count": 575,
         "sold_out": false,
         "reserve_from": "2026-11-27T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
@@ -2585,7 +2585,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2612hokka/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 179,
+    "stock_remaining": 178,
     "stock_total": 310,
     "stock_tiers": [
       {
@@ -2605,7 +2605,7 @@
         "discount_amount": 3000,
         "minimum_charge": 20000,
         "coupon_count": 300,
-        "stock_count": 179,
+        "stock_count": 178,
         "sold_out": false,
         "reserve_from": "2026-11-06T00:00:00+09:00",
         "reserve_to": "2027-04-29T00:00:00+09:00",
@@ -3226,7 +3226,7 @@
     "stock_status": "配布中",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2612iwate/page.asp",
     "stock_end_reason": "",
-    "stock_remaining": 10,
+    "stock_remaining": 9,
     "stock_total": 1249,
     "stock_tiers": [
       {
@@ -3294,8 +3294,8 @@
         "discount_amount": 50,
         "minimum_charge": 0,
         "coupon_count": 260,
-        "stock_count": 1,
-        "sold_out": false,
+        "stock_count": 0,
+        "sold_out": true,
         "reserve_from": "2026-12-01T10:00:00+09:00",
         "reserve_to": "2027-02-27T00:00:00+09:00",
         "closed_by_period": false,
@@ -6416,10 +6416,10 @@
     "booking_period": "2026/11/24(火) ～ 2027/2/28(日)",
     "stay_period": "2026/12/1(火) ～ 2027/2/28(日)",
     "store_available": true,
-    "stock_status": "配布中",
+    "stock_status": "配布終了",
     "detail_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/detail/2611hyogo/page.asp",
-    "stock_end_reason": "",
-    "stock_remaining": 1,
+    "stock_end_reason": "品切れ",
+    "stock_remaining": 0,
     "stock_total": 452,
     "stock_tiers": [
       {
@@ -6427,8 +6427,8 @@
         "discount_amount": 15,
         "minimum_charge": 10000,
         "coupon_count": 452,
-        "stock_count": 1,
-        "sold_out": false,
+        "stock_count": 0,
+        "sold_out": true,
         "reserve_from": "2026-11-24T10:00:00+09:00",
         "reserve_to": "2027-03-01T00:00:00+09:00",
         "closed_by_period": false,
