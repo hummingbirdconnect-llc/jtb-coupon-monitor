@@ -2,9 +2,9 @@
   "provider_id": "asoview",
   "provider_label": "アソビュー",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-28T07:40:56.102736+09:00",
-  "completed_at": "2026-12-28T07:41:02.562900+09:00",
-  "official_fetched_at": "2026-12-28T07:41:02.562907+09:00",
+  "started_at": "2026-12-28T07:44:49.852144+09:00",
+  "completed_at": "2026-12-28T07:44:58.741916+09:00",
+  "official_fetched_at": "2026-12-28T07:44:58.741923+09:00",
   "source_results": [
     {
       "url": "https://www.asoview.com/coupon/",
@@ -23,6 +23,20 @@
       "content_hash": "b7b7e57c156178d3ba7c815cb32f70f7c450cff264deab6c8ba29b39459b77ba"
     },
     {
+      "url": "https://www.asoview.com/note/6064/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 【最大5%UP】お出かけ応援！ポイントをお得にチャージして、お出かけを思いっきり楽しもう！",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 3395,
+      "content_hash": "265dac38d55ec21d1accceea14b7c2b5b2efc50a0667e9b588e7baab03d753da"
+    },
+    {
       "url": "https://www.asoview.com/coupon/login",
       "ok": true,
       "status_code": 200,
@@ -38,10 +52,10 @@
     }
   ],
   "failed_source_count": 0,
-  "configured_source_count": 1,
-  "hint_source_count": 0,
+  "configured_source_count": 2,
+  "hint_source_count": 1,
   "discovered_source_count": 1,
-  "audit_source_count": 2,
+  "audit_source_count": 3,
   "manual_source_count": 0,
   "coverage_scope": "all_confirmed_deals",
   "count_scope_label": "クーポン",
@@ -51,12 +65,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "23c170599b8cffac84904e8eec05c334981da0173872d694c1799a1b53abb5bb",
+  "content_hash": "d016297250cdf1f43e37d8d8cf0e9584d517ad411673f4f6cc4e3778cf7dfd3a",
   "data_date": "2026-12-11",
   "latest_file": "coupons_2026-12-11.json",
   "coupon_count": 23,
-  "audit_candidate_id": "asoview-23c170599b8cffac",
-  "audit_candidate_path": "codex_audit_queue/asoview/asoview-23c170599b8cffac.json",
+  "audit_candidate_id": "asoview-d016297250cdf1f4",
+  "audit_candidate_path": "codex_audit_queue/asoview/asoview-d016297250cdf1f4.json",
   "error": "",
   "freshness_status": "stale"
 }
