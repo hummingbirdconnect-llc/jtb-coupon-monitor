@@ -1,13 +1,13 @@
 {
   "provider_id": "jalan",
   "observed_hash": "0971a7f3439ce514db7f2ef6bfc0188676d278248fa820dffb79a4df5a9b1f1b",
-  "last_checked_at": "2026-12-27T16:07:37.363293+09:00",
+  "last_checked_at": "2026-12-28T06:25:07.279299+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
       "ok": true,
       "status_code": 200,
-      "fetch_method": "playwright",
+      "fetch_method": "html",
       "error": "",
       "purpose": "じゃらんクーポン入口・代表ページ発見",
       "source_role": "discovery_hub",
@@ -17,8 +17,8 @@
         "https://www.jalan.net/theme/furusato_coupon2016/",
         "https://www.jalan.net/dp/theme/jp_coupon/"
       ],
-      "text_chars": 1149,
-      "content_hash": "1d177b3f95fb9726594aae39a15017242a9d1804df3f692b7bb99a767bcd29aa"
+      "text_chars": 1073,
+      "content_hash": "fc464c11a168e5d58c78b8107a6cfc2622f4a78af636ff6e7101a9b83089ace5"
     },
     {
       "url": "https://www.jalan.net/theme/jalancouponfes/",
