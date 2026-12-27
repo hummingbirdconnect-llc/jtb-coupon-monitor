@@ -1072,12 +1072,6 @@
     "code": "yamag"
    },
    {
-    "key": "jtb/2609kyushunagasaki",
-    "title": "九州ふっこう応援割 ながさきキャンペーン",
-    "basis": "コード一致",
-    "code": "ztngs"
-   },
-   {
     "key": "jtb/2610nagasakimarriott",
     "title": "長崎マリオットホテルのスイートルームで使える割引クーポン",
     "basis": "コード一致",
@@ -1564,6 +1558,12 @@
     "code": "tochi"
    },
    {
+    "key": "jtb/2612nasu",
+    "title": "那須のおすすめ施設で使える割引クーポン",
+    "basis": "コード一致",
+    "code": "nasuc"
+   },
+   {
     "key": "jtb/2608candeohotels",
     "title": "カンデオホテルズのおすすめ施設で使える割引クーポン",
     "basis": "コード一致",
@@ -1613,6 +1613,12 @@
     "key": "jtb/2612chubu",
     "title": "【中部８県】おすすめの旅館・ホテルで使える国内ツアー割引クーポン",
     "basis": "名称一致"
+   },
+   {
+    "key": "jtb/2612kinen",
+    "title": "記念日プラン【祝福】（誕生日、記念日、賀寿のお祝いに！）に使える割引クーポン",
+    "basis": "コード一致",
+    "code": "kinen"
    },
    {
     "key": "jtb/2608notoairport",
@@ -1705,34 +1711,10 @@
     "code": "sagak"
    },
    {
-    "key": "jtb/2609kyushusaga",
-    "title": "九州ふっこう応援割 さがキャンペーン",
-    "basis": "コード一致",
-    "code": "zssga"
-   },
-   {
-    "key": "jtb/2609kyushunagasaki",
-    "title": "九州ふっこう応援割 ながさきキャンペーン",
-    "basis": "コード一致",
-    "code": "zsngs"
-   },
-   {
     "key": "jtb/2610nagasakimarriott",
     "title": "長崎マリオットホテルのスイートルームで使える割引クーポン",
     "basis": "コード一致",
     "code": "nagam"
-   },
-   {
-    "key": "jtb/2609kyushukumamoto",
-    "title": "熊本ふっこう応援割",
-    "basis": "コード一致",
-    "code": "zskmm"
-   },
-   {
-    "key": "jtb/2609kyushumiyazaki",
-    "title": "九州ふっこう応援割 みやざきキャンペーン",
-    "basis": "コード一致",
-    "code": "ztmyz"
    },
    {
     "key": "jtb/2612miyazaki",
@@ -1774,6 +1756,12 @@
     "key": "jtb/2612thkcp",
     "title": "＜年末年始・3連休も使える＞3月までの国内ツアー割引クーポン",
     "basis": "名称一致"
+   },
+   {
+    "key": "jtb/2612fkh",
+    "title": "【福春】海外航空券+ホテルどこでも使える割引クーポン",
+    "basis": "コード一致",
+    "code": "2612c1"
    },
    {
     "key": "jtb/2612fh",
