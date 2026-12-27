@@ -23,7 +23,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-17_web080620.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:57.379620+09:00"
+      "last_check_seen": "2026-12-28T07:40:56.101473+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -47,7 +47,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/jalan/hints_2026-11-18_web080624.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:48.713677+09:00"
+      "last_check_seen": "2026-12-28T07:40:51.324109+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -58,7 +58,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:57.379620+09:00"
+      "last_check_seen": "2026-12-28T07:40:56.101473+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -69,7 +69,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20_web080631.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:57.379620+09:00"
+      "last_check_seen": "2026-12-28T07:40:56.101473+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -80,7 +80,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:57.379620+09:00"
+      "last_check_seen": "2026-12-28T07:40:56.101473+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -91,7 +91,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22_web080626.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:57.379620+09:00"
+      "last_check_seen": "2026-12-28T07:40:56.101473+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -102,7 +102,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-09.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:57.379620+09:00"
+      "last_check_seen": "2026-12-28T07:40:56.101473+09:00"
     },
     {
       "provider_id": "asoview",
@@ -138,7 +138,27 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-13.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-27T06:24:57.379620+09:00"
+      "last_check_seen": "2026-12-28T07:40:56.101473+09:00"
+    },
+    {
+      "provider_id": "asoview",
+      "url": "https://www.asoview.com/note/6064/",
+      "title": "【最大5%UP】お出かけ応援！ポイントをお得にチャージして、お出かけを思いっきり楽しもう！",
+      "added_on": "2026-12-28",
+      "expires_on": "2027-01-03",
+      "active": true,
+      "from_hint_file": "discovery_hints/asoview/hints_2026-12-28.json",
+      "fail_streak": 0
+    },
+    {
+      "provider_id": "rakuten_travel",
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____11_7-0-5-19",
+      "title": "伊勢神宮のお膝元 鳥羽 胡蝶蘭【楽トク】GOGOクーポン2000円★全プラン",
+      "added_on": "2026-12-28",
+      "expires_on": "2027-02-11",
+      "active": true,
+      "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-28.json",
+      "fail_streak": 0
     }
   ]
 }
