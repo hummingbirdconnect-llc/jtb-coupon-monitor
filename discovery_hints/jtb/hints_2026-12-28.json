@@ -1,0 +1,60 @@
+{
+  "provider_id": "jtb",
+  "provider_label": "JTB",
+  "generated_at": "2026-12-28T07:43:47.257095+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 142,
+  "registered_url_count": 143,
+  "candidates": [
+    {
+      "title": "【中部８県】おすすめの旅館・ホテルで使える国内ツアー割引クーポン",
+      "kind": "coupon",
+      "found_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/",
+      "official_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/",
+      "official_domain_match": true,
+      "evidence": "公式一覧で名称、最大5,000円引と予約・旅行期間を確認。12月開始。",
+      "observed_date": "2026-12-28",
+      "discount": "最大5,000円引",
+      "period": "予約対象期間：2026/12/17(木) ～ 2027/2/27(土) 出発対象期間：2026/12/18(金) ～ 2027/2/28(日) ツアー",
+      "confidence": "high",
+      "status": "known_title",
+      "matched_title": "【中部８県】おすすめの旅館・ホテルで使える国内ツアー割引クーポン"
+    },
+    {
+      "title": "記念日プラン【祝福】（誕生日、記念日、賀寿のお祝いに！）に使える割引クーポン",
+      "kind": "coupon",
+      "found_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/",
+      "official_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/",
+      "official_domain_match": true,
+      "evidence": "公式一覧で名称、10,000円引と予約・旅行期間を確認。12月開始。",
+      "observed_date": "2026-12-28",
+      "discount": "10,000円引",
+      "period": "予約対象期間：2026/12/22(火) ～ 2027/3/25(木) 宿泊対象期間：2026/12/22(火) ～ 2027/3/25(木) 宿泊",
+      "confidence": "high",
+      "status": "known_title",
+      "matched_title": "記念日プラン【祝福】（誕生日、記念日、賀寿のお祝いに！）に使える割引クーポン"
+    },
+    {
+      "title": "晴れの国おかやま！岡山県のおすすめ施設で使える割引クーポン",
+      "kind": "coupon",
+      "found_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/",
+      "official_url": "https://www.jtb.co.jp/myjtb/campaign/coupon/",
+      "official_domain_match": true,
+      "evidence": "公式一覧で名称、最大20,000円引と予約・旅行期間を確認。12月開始。",
+      "observed_date": "2026-12-28",
+      "discount": "最大20,000円引",
+      "period": "予約対象期間：2026/12/18(金) ～ 2027/2/28(日) 宿泊対象期間：2026/12/18(金) ～ 2027/2/28(日)",
+      "confidence": "high",
+      "status": "known_title",
+      "matched_title": "晴れの国おかやま！岡山県のおすすめ施設で使える割引クーポン"
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 3,
+  "hints_file": "discovery_hints/jtb/hints_2026-12-28.json"
+}

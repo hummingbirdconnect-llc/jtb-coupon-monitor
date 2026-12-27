@@ -1,0 +1,32 @@
+{
+  "provider_id": "orion_tour",
+  "provider_label": "オリオンツアー",
+  "generated_at": "2026-12-28T07:43:47.257095+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 4,
+  "registered_url_count": 1,
+  "candidates": [
+    {
+      "title": "【夏先どり】7月～9月出発のご予約で使える最大15,000円割引クーポン",
+      "kind": "coupon",
+      "found_url": "https://www.orion-tour.co.jp/air/fair/feature/50th/",
+      "official_url": "https://www.orion-tour.co.jp/air/fair/feature/50th/",
+      "official_domain_match": true,
+      "evidence": "12月14日配布開始。JAL利用国内ツアーが対象。予約期間・出発期間・最大15,000円割引を公式確認。",
+      "observed_date": "2026-12-28",
+      "discount": "最大15,000円割引",
+      "period": "予約対象期間：2026年12月14日(月)～2027年2月28日(日)／出発対象期間：2027年7月1日(木)～2027年9月30日(木)",
+      "confidence": "high",
+      "status": "new",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 1,
+  "candidate_count": 1,
+  "hints_file": "discovery_hints/orion_tour/hints_2026-12-28.json"
+}

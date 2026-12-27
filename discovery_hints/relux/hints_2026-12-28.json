@@ -1,0 +1,32 @@
+{
+  "provider_id": "relux",
+  "provider_label": "Relux",
+  "generated_at": "2026-12-28T07:43:47.257095+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 7,
+  "registered_url_count": 3,
+  "candidates": [
+    {
+      "title": "【グランドメルキュール / メルキュール限定】3,000円OFFクーポン",
+      "kind": "coupon",
+      "found_url": "https://www.rlx.jp/promo/mercure2608_3000/",
+      "official_url": "https://www.rlx.jp/promo/mercure2608_3000/",
+      "official_domain_match": true,
+      "evidence": "公式公開ページで3,000円割引と予約・チェックアウト期限を確認。対象施設限定。",
+      "observed_date": "2026-12-28",
+      "discount": "宿泊代金3,000円割引",
+      "period": "予約期間：2026年12月31日（Thu）まで／チェックアウト期限：2027年01月01日（金）まで",
+      "confidence": "high",
+      "status": "new",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 1,
+  "candidate_count": 1,
+  "hints_file": "discovery_hints/relux/hints_2026-12-28.json"
+}

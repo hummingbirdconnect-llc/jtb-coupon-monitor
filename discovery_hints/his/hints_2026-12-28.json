@@ -1,0 +1,46 @@
+{
+  "provider_id": "his",
+  "provider_label": "HIS",
+  "generated_at": "2026-12-28T07:43:47.257095+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 46,
+  "registered_url_count": 1,
+  "candidates": [
+    {
+      "title": "【初夢フェア】オンライン旅行相談ご利用で1グループ3,000円引き（海外）、1,000円引き（国内）",
+      "kind": "coupon",
+      "found_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_domain_match": true,
+      "evidence": "監視データ 2026-12-28: 関西発 オンライン旅行相談。1,000円引き（国内）。関西発国内CIAO・国内ダイナミックパッケージ対象。",
+      "observed_date": "2026-12-28",
+      "discount": "1,000円引き（国内）",
+      "period": "予約：2026年12月17日(木)11:00～2027年2月8日(月)23:59／旅行：2026年12月21日(月)～2027年12月31日(金)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    },
+    {
+      "title": "今年もおつかれです！春休み出発に使えるご褒美クーポン1グループ10％引き",
+      "kind": "coupon",
+      "found_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_domain_match": true,
+      "evidence": "監視データ 2026-12-28: 九州発 国内ツアー。10%引き。12月26日開始。九州発国内Ciao対象。",
+      "observed_date": "2026-12-28",
+      "discount": "10%引き",
+      "period": "予約：2026年12月26日(土)10:00～2027年1月3日(日)23:59／旅行：2027年3月20日(土)～2027年4月18日(日)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 2,
+  "hints_file": "discovery_hints/his/hints_2026-12-28.json"
+}

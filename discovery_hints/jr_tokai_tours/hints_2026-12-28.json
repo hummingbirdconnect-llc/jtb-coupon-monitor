@@ -1,0 +1,46 @@
+{
+  "provider_id": "jr_tokai_tours",
+  "provider_label": "JR東海ツアーズ",
+  "generated_at": "2026-12-28T07:43:47.257095+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 22,
+  "registered_url_count": 10,
+  "candidates": [
+    {
+      "title": "相鉄ホテルズ（東京・神奈川エリア） 割引クーポン",
+      "kind": "coupon",
+      "found_url": "https://travel.jr-central.co.jp/plan/tokushu/coupon/",
+      "official_url": "https://travel.jr-central.co.jp/plan/tokushu/coupon/",
+      "official_domain_match": true,
+      "evidence": "12月22日予約開始。相鉄ホテルズ対象施設のJR＋宿泊。割引額、予約期間、出発期間を確認。",
+      "observed_date": "2026-12-28",
+      "discount": "①2,500円割引／②～⑫1,000円割引（1予約あたり）",
+      "period": "予約可能期間：2026/12/22(火)～2027/3/28(日)23:30／出発対象期間：2027/1/1(金)～3/31(水)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    },
+    {
+      "title": "相鉄ホテルズ（愛知・京都・大阪エリア） 割引クーポン",
+      "kind": "coupon",
+      "found_url": "https://travel.jr-central.co.jp/plan/tokushu/coupon/",
+      "official_url": "https://travel.jr-central.co.jp/plan/tokushu/coupon/",
+      "official_domain_match": true,
+      "evidence": "12月22日予約開始。相鉄ホテルズ対象施設のJR＋宿泊。割引額、予約期間、出発期間を確認。",
+      "observed_date": "2026-12-28",
+      "discount": "①②2,000円割引／③～⑦1,000円割引（1予約あたり）",
+      "period": "予約可能期間：2026/12/22(火)～2027/3/28(日)23:30／出発対象期間：2027/1/1(金)～3/31(水)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 2,
+  "hints_file": "discovery_hints/jr_tokai_tours/hints_2026-12-28.json"
+}

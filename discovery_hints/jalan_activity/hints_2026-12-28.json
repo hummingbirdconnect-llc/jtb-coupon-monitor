@@ -1,0 +1,17 @@
+{
+  "provider_id": "jalan_activity",
+  "provider_label": "じゃらん遊び体験",
+  "generated_at": "2026-12-28T07:43:47.257095+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "公開本文または保存済み根拠で必要項目を確認できず。",
+  "known_title_count": 2,
+  "registered_url_count": 3,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/jalan_activity/hints_2026-12-28.json"
+}
