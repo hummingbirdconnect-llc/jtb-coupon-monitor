@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T07:38:52.304380+09:00",
+  "last_updated": "2026-12-28T16:03:40.325042+09:00",
   "ids": {
     "2612jtb_fukucpnew": {
       "category": "国内",
@@ -70,13 +70,6 @@
       "discount": "最大8,000円引",
       "area": "全国",
       "stock_status": "配布中"
-    },
-    "2607tokyu": {
-      "category": "国内",
-      "title": "全国の東急ホテルズ＆リゾーツで使える割引クーポン",
-      "discount": "最大8,000円引",
-      "area": "全国",
-      "stock_status": "配布終了"
     },
     "2612tokyu": {
       "category": "国内",
@@ -174,14 +167,7 @@
       "title": "北海道へ！【道南エリア～大沼・函館湯の川・松前～】おすすめ旅館・ホテル限定割引クーポン",
       "discount": "最大10,000円引",
       "area": "北海道",
-      "stock_status": "配布終了"
-    },
-    "2609iwate": {
-      "category": "国内",
-      "title": "おでんせ！いわて旅割キャンペーン＜第２弾＞",
-      "discount": "最大50％引",
-      "area": "岩手県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2612iwate": {
       "category": "国内",
@@ -316,6 +302,13 @@
       "area": "長野県・岐阜県・静岡県・愛知県・三重県・富山県",
       "stock_status": "配布中"
     },
+    "2612himi": {
+      "category": "国内",
+      "title": "氷見旅行割キャンペーン",
+      "discount": "最大10,000円引",
+      "area": "富山県",
+      "stock_status": "配布中"
+    },
     "2608notoairport": {
       "category": "国内",
       "title": "【往復ANA便】能登空港利用で使える国内ツアー割引クーポン",
@@ -435,20 +428,6 @@
       "area": "福岡県・佐賀県・長崎県・熊本県・大分県・宮崎県・鹿児島県",
       "stock_status": "配布中"
     },
-    "2609kyushusaga": {
-      "category": "国内",
-      "title": "九州ふっこう応援割 さがキャンペーン",
-      "discount": "最大50％引",
-      "area": "佐賀県",
-      "stock_status": "配布終了"
-    },
-    "2609kyushunagasaki": {
-      "category": "国内",
-      "title": "九州ふっこう応援割 ながさきキャンペーン",
-      "discount": "最大50％引",
-      "area": "長崎県",
-      "stock_status": "配布終了"
-    },
     "2610nagasakimarriott": {
       "category": "国内",
       "title": "長崎マリオットホテルのスイートルームで使える割引クーポン",
@@ -456,25 +435,11 @@
       "area": "長崎県",
       "stock_status": "配布中"
     },
-    "2609kyushukumamoto": {
-      "category": "国内",
-      "title": "熊本ふっこう応援割",
-      "discount": "最大60％引",
-      "area": "熊本県",
-      "stock_status": "配布終了"
-    },
     "2612kyushukumamoto": {
       "category": "国内",
       "title": "熊本ふっこう応援割＜第2弾＞",
       "discount": "最大60％引",
       "area": "熊本県",
-      "stock_status": "配布終了"
-    },
-    "2609kyushumiyazaki": {
-      "category": "国内",
-      "title": "九州ふっこう応援割 みやざきキャンペーン",
-      "discount": "最大50％引",
-      "area": "宮崎県",
       "stock_status": "配布終了"
     },
     "2612miyazaki": {
@@ -489,7 +454,7 @@
       "title": "鹿児島ふっこう応援割",
       "discount": "最大60％引",
       "area": "鹿児島県",
-      "stock_status": "配布終了"
+      "stock_status": "配布中"
     },
     "2607jalka": {
       "category": "国内",
@@ -608,13 +573,6 @@
       "title": "【早期75日前までの予約限定】秋旅から冬旅も先どり！＜10～1月出発＞航空機（往復JALまたはANA限定）利用の国内ツアーで使える割引クーポン",
       "discount": "3,000円引",
       "area": "全国",
-      "stock_status": "配布終了"
-    },
-    "2610orientalhorels": {
-      "category": "国内",
-      "title": "<10～12月出発>オリエンタルホテルズ＆リゾーツ７施設で使える割引クーポン",
-      "discount": "最大8,000円引",
-      "area": "千葉県・大阪府・兵庫県・沖縄県",
       "stock_status": "配布終了"
     },
     "2608kyoritsu": {
