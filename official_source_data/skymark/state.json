@@ -32,14 +32,14 @@
       "content_hash": "962e5dcf7730272543f280b732ef579970fec556f64d2a9d1c7cca0f25bba4ef"
     }
   ],
-  "queued_hash": "e236a92c8f3c718506011062995c58ce62853b918523998aa38890894b628975",
-  "queued_candidate_id": "skymark-e236a92c8f3c7185",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2026-12-15T06:45:16.086625+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2026-12-05T09:10:15.992989+09:00",
-  "last_audit_candidate_id": "skymark-7b5728f448caf18a",
-  "processed_hash": "7b5728f448caf18af644715a7f5e66710c354b9c00a9c0191f83660d638f3857",
-  "last_processed_at": "2026-12-05T09:10:15.992989+09:00",
+  "last_audit_status": "processed",
+  "last_audited_at": "2026-12-28T11:49:47.175360+09:00",
+  "last_audit_candidate_id": "skymark-e236a92c8f3c7185",
+  "processed_hash": "e236a92c8f3c718506011062995c58ce62853b918523998aa38890894b628975",
+  "last_processed_at": "2026-12-28T11:49:47.175360+09:00",
   "last_changed_at": "2026-12-02T15:26:01.054606+09:00",
   "latest_file": "coupons_2026-12-02.json",
   "semantic_hash": "3ce89abf97a9169bf0f424d84987d9f236a2f14351b9c0f0e9726e6a38022dd2"

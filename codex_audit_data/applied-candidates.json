@@ -1140,6 +1140,55 @@
       "recommendation": "draft",
       "applied_at": "2026-12-11T09:11:09.336965+09:00",
       "result_path": "codex_audit_results/tobu_top_tours/tobu_top_tours-4a6c7a792d02a97d.json"
+    },
+    "asoview-d016297250cdf1f4": {
+      "provider_id": "asoview",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-12-28T11:49:47.169667+09:00",
+      "result_path": "codex_audit_results/asoview/asoview-d016297250cdf1f4.json"
+    },
+    "hankyu_travel-bfe49dc0ae2a4254": {
+      "provider_id": "hankyu_travel",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-12-28T11:49:47.170524+09:00",
+      "result_path": "codex_audit_results/hankyu_travel/hankyu_travel-bfe49dc0ae2a4254.json"
+    },
+    "jalan-0971a7f3439ce514": {
+      "provider_id": "jalan",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-12-28T11:49:47.172292+09:00",
+      "result_path": "codex_audit_results/jalan/jalan-0971a7f3439ce514.json"
+    },
+    "jalan_activity-cd16c4f8ed5789da": {
+      "provider_id": "jalan_activity",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-12-28T11:49:47.172739+09:00",
+      "result_path": "codex_audit_results/jalan_activity/jalan_activity-cd16c4f8ed5789da.json"
+    },
+    "rakuten_travel-d47cc361bed54f1d": {
+      "provider_id": "rakuten_travel",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-12-28T11:49:47.175111+09:00",
+      "result_path": "codex_audit_results/rakuten_travel/rakuten_travel-d47cc361bed54f1d.json"
+    },
+    "skymark-e236a92c8f3c7185": {
+      "provider_id": "skymark",
+      "status": "processed",
+      "recommendation": "ignore",
+      "applied_at": "2026-12-28T11:49:47.175419+09:00",
+      "result_path": "codex_audit_results/skymark/skymark-e236a92c8f3c7185.json"
+    },
+    "tobu_top_tours-17f31635a180c79c": {
+      "provider_id": "tobu_top_tours",
+      "status": "processed",
+      "recommendation": "draft",
+      "applied_at": "2026-12-28T11:49:47.176097+09:00",
+      "result_path": "codex_audit_results/tobu_top_tours/tobu_top_tours-17f31635a180c79c.json"
     }
   }
 }
