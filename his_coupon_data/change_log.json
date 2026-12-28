@@ -1,117 +1,5 @@
 [
   {
-    "date": "2026-09-28",
-    "type": "🆕 新規",
-    "id": "2291e0cd6211-409af3",
-    "category": "沖縄ツアー",
-    "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
-    "discount": "最大5,000円引き",
-    "region_codes": [
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ]
-  },
-  {
-    "date": "2026-09-28",
-    "type": "🆕 新規",
-    "id": "2291e0cd6211-f20746",
-    "category": "沖縄ツアー",
-    "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
-    "discount": "最大5,000円引き",
-    "region_codes": [
-      "chubu",
-      "hokuriku"
-    ],
-    "region_labels": [
-      "中部版",
-      "北陸版"
-    ]
-  },
-  {
-    "date": "2026-09-28",
-    "type": "🆕 新規",
-    "id": "2291e0cd6211-f9230f",
-    "category": "沖縄ツアー",
-    "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
-    "discount": "最大5,000円引き",
-    "region_codes": [
-      "kansai"
-    ],
-    "region_labels": [
-      "関西版"
-    ]
-  },
-  {
-    "date": "2026-09-28",
-    "type": "❌ 消失",
-    "id": "2291e0cd6211-132b8e",
-    "category": "沖縄ツアー",
-    "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
-    "discount": "最大5,000円引き",
-    "region_codes": [
-      "chubu",
-      "hokuriku"
-    ],
-    "region_labels": [
-      "中部版",
-      "北陸版"
-    ]
-  },
-  {
-    "date": "2026-09-28",
-    "type": "❌ 消失",
-    "id": "2291e0cd6211-61a9df",
-    "category": "沖縄ツアー",
-    "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
-    "discount": "最大5,000円引き",
-    "region_codes": [
-      "kansai"
-    ],
-    "region_labels": [
-      "関西版"
-    ]
-  },
-  {
-    "date": "2026-09-28",
-    "type": "❌ 消失",
-    "id": "2291e0cd6211-83fcd8",
-    "category": "沖縄ツアー",
-    "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
-    "discount": "最大5,000円引き",
-    "region_codes": [
-      "hokkaido",
-      "tohoku",
-      "koshinetsu",
-      "chugoku",
-      "shikoku",
-      "kyushu",
-      "okinawa"
-    ],
-    "region_labels": [
-      "北海道版",
-      "東北版",
-      "甲信越（新潟）版",
-      "中国版",
-      "四国版",
-      "九州版",
-      "沖縄版"
-    ]
-  },
-  {
     "date": "2026-10-01",
     "type": "❌ 消失",
     "id": "73b9e6727c2b",
@@ -9417,6 +9305,198 @@
     ],
     "region_labels": [
       "九州版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "051687b70756",
+    "category": "佐賀ツアー",
+    "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+    "discount": "最大20%引き",
+    "region_codes": [
+      "kanto"
+    ],
+    "region_labels": [
+      "首都圏版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "051687b70756-3042c4",
+    "category": "佐賀ツアー",
+    "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+    "discount": "最大20%引き",
+    "region_codes": [
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "051687b70756-6d3186",
+    "category": "佐賀ツアー",
+    "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+    "discount": "最大20%引き",
+    "region_codes": [
+      "chugoku",
+      "shikoku"
+    ],
+    "region_labels": [
+      "中国版",
+      "四国版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "051687b70756-6e9c36",
+    "category": "佐賀ツアー",
+    "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+    "discount": "最大20%引き",
+    "region_codes": [
+      "chubu",
+      "hokuriku"
+    ],
+    "region_labels": [
+      "中部版",
+      "北陸版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "051687b70756-70456f",
+    "category": "佐賀ツアー",
+    "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+    "discount": "最大20%引き",
+    "region_codes": [
+      "hokkaido"
+    ],
+    "region_labels": [
+      "北海道版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "051687b70756-7c8f97",
+    "category": "佐賀ツアー",
+    "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+    "discount": "最大20%引き",
+    "region_codes": [
+      "kansai"
+    ],
+    "region_labels": [
+      "関西版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "051687b70756-da9b01",
+    "category": "佐賀ツアー",
+    "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+    "discount": "最大20%引き",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "5694ccca9364-99756e",
+    "category": "東北発 添乗員同行ヨーロッパツアー",
+    "title": "東北発 海外添乗員同行ヨーロッパツアーをご予約で1グループあたり10,000円引き",
+    "discount": "10,000円引き",
+    "region_codes": [
+      "tohoku",
+      "koshinetsu",
+      "shikoku"
+    ],
+    "region_labels": [
+      "東北版",
+      "甲信越（新潟）版",
+      "四国版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "b6ef70a3fbf2",
+    "category": "国内航空券＋ホテル",
+    "title": "【初夢フェア】1,000枚限定！1名様につき2,027円引き",
+    "discount": "2,027円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "🆕 新規",
+    "id": "c6327ff5ced4",
+    "category": "国内航空券＋ホテル",
+    "title": "【初夢フェア】2,027枚限定！JAL利用がお得！1グループ10,000円引き",
+    "discount": "10,000円引き",
+    "region_codes": [
+      "kanto",
+      "hokkaido",
+      "tohoku",
+      "koshinetsu",
+      "chubu",
+      "hokuriku",
+      "kansai",
+      "chugoku",
+      "shikoku",
+      "kyushu",
+      "okinawa"
+    ],
+    "region_labels": [
+      "首都圏版",
+      "北海道版",
+      "東北版",
+      "甲信越（新潟）版",
+      "中部版",
+      "北陸版",
+      "関西版",
+      "中国版",
+      "四国版",
+      "九州版",
+      "沖縄版"
     ]
   }
 ]

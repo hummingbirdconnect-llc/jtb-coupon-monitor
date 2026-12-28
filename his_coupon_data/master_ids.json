@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T07:29:18.444618+09:00",
+  "last_updated": "2026-12-28T15:49:42.762265+09:00",
   "ids": {
     "6a038f7faee9": {
       "category": "海外航空券・AirZ（海外航空券＋ホテル）",
@@ -293,6 +293,68 @@
         "沖縄版"
       ]
     },
+    "c6327ff5ced4": {
+      "category": "国内航空券＋ホテル",
+      "title": "【初夢フェア】2,027枚限定！JAL利用がお得！1グループ10,000円引き",
+      "discount": "10,000円引き",
+      "region_codes": [
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
+      ],
+      "region_labels": [
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
+      ]
+    },
+    "b6ef70a3fbf2": {
+      "category": "国内航空券＋ホテル",
+      "title": "【初夢フェア】1,000枚限定！1名様につき2,027円引き",
+      "discount": "2,027円引き",
+      "region_codes": [
+        "kanto",
+        "hokkaido",
+        "tohoku",
+        "koshinetsu",
+        "chubu",
+        "hokuriku",
+        "kansai",
+        "chugoku",
+        "shikoku",
+        "kyushu",
+        "okinawa"
+      ],
+      "region_labels": [
+        "首都圏版",
+        "北海道版",
+        "東北版",
+        "甲信越（新潟）版",
+        "中部版",
+        "北陸版",
+        "関西版",
+        "中国版",
+        "四国版",
+        "九州版",
+        "沖縄版"
+      ]
+    },
     "0470d46189a7": {
       "category": "国内航空券＋ホテル",
       "title": "【初夢フェア】オリックスレンタカー同時予約で1グループ2,027円引き",
@@ -501,6 +563,17 @@
         "首都圏版"
       ]
     },
+    "051687b70756": {
+      "category": "佐賀ツアー",
+      "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+      "discount": "最大20%引き",
+      "region_codes": [
+        "kanto"
+      ],
+      "region_labels": [
+        "首都圏版"
+      ]
+    },
     "dca1b1ed227f": {
       "category": "国内旅行",
       "title": "学生旅行応援！早めの予約がお得！1グループ最大5,000円引き",
@@ -639,6 +712,17 @@
         "沖縄版"
       ]
     },
+    "051687b70756-70456f": {
+      "category": "佐賀ツアー",
+      "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+      "discount": "最大20%引き",
+      "region_codes": [
+        "hokkaido"
+      ],
+      "region_labels": [
+        "北海道版"
+      ]
+    },
     "8535cf0183bd-9ed15f": {
       "category": "海外eSIM",
       "title": "【初夢フェア】HIS Travel eSIM（eSIM）20％引き",
@@ -650,6 +734,21 @@
       "region_labels": [
         "東北版",
         "甲信越（新潟）版"
+      ]
+    },
+    "5694ccca9364-99756e": {
+      "category": "東北発 添乗員同行ヨーロッパツアー",
+      "title": "東北発 海外添乗員同行ヨーロッパツアーをご予約で1グループあたり10,000円引き",
+      "discount": "10,000円引き",
+      "region_codes": [
+        "tohoku",
+        "koshinetsu",
+        "shikoku"
+      ],
+      "region_labels": [
+        "東北版",
+        "甲信越（新潟）版",
+        "四国版"
       ]
     },
     "792cd90ac264-0b30b1": {
@@ -920,6 +1019,19 @@
         "甲信越（新潟）版"
       ]
     },
+    "051687b70756-da9b01": {
+      "category": "佐賀ツアー",
+      "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+      "discount": "最大20%引き",
+      "region_codes": [
+        "tohoku",
+        "koshinetsu"
+      ],
+      "region_labels": [
+        "東北版",
+        "甲信越（新潟）版"
+      ]
+    },
     "ae0ca4be18e6-0bee43": {
       "category": "【東北・新潟発着】国内ツアー",
       "title": "初夢フェア 国内ウルトラクーポン東北・新潟発着国内ツアーが最大10,000円引き",
@@ -965,6 +1077,19 @@
       "category": "沖縄ツアー",
       "title": "沖縄に行ったらヨロンへ行こう！キャンペーン1名様につき最大5,000円引き",
       "discount": "最大5,000円引き",
+      "region_codes": [
+        "chubu",
+        "hokuriku"
+      ],
+      "region_labels": [
+        "中部版",
+        "北陸版"
+      ]
+    },
+    "051687b70756-6e9c36": {
+      "category": "佐賀ツアー",
+      "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+      "discount": "最大20%引き",
       "region_codes": [
         "chubu",
         "hokuriku"
@@ -1051,6 +1176,17 @@
         "関西版"
       ]
     },
+    "051687b70756-7c8f97": {
+      "category": "佐賀ツアー",
+      "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+      "discount": "最大20%引き",
+      "region_codes": [
+        "kansai"
+      ],
+      "region_labels": [
+        "関西版"
+      ]
+    },
     "8535cf0183bd-4f5ff2": {
       "category": "海外eSIM",
       "title": "【初夢フェア】HIS Travel eSIM（eSIM）20％引き",
@@ -1073,6 +1209,19 @@
       ],
       "region_labels": [
         "中国版"
+      ]
+    },
+    "051687b70756-6d3186": {
+      "category": "佐賀ツアー",
+      "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+      "discount": "最大20%引き",
+      "region_codes": [
+        "chugoku",
+        "shikoku"
+      ],
+      "region_labels": [
+        "中国版",
+        "四国版"
       ]
     },
     "856adc6730d5-76bcb7": {
@@ -1117,6 +1266,19 @@
       ],
       "region_labels": [
         "九州版"
+      ]
+    },
+    "051687b70756-3042c4": {
+      "category": "佐賀ツアー",
+      "title": "もっと佐賀旅キャンペーン1名様につき最大20％引き",
+      "discount": "最大20%引き",
+      "region_codes": [
+        "kyushu",
+        "okinawa"
+      ],
+      "region_labels": [
+        "九州版",
+        "沖縄版"
       ]
     },
     "246bca9e65c9-973cd1": {
