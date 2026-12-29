@@ -1,0 +1,17 @@
+{
+  "provider_id": "yahoo_travel",
+  "provider_label": "Yahoo!トラベル",
+  "generated_at": "2026-12-30T07:40:50.226100+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "公式ページ取得禁止。最新監視データ2026-12-19は7日超のため利用不可。",
+  "known_title_count": 242,
+  "registered_url_count": 7,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-30.json"
+}
