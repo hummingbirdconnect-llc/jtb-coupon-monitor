@@ -23,7 +23,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-17_web080620.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -47,7 +47,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/jalan/hints_2026-11-18_web080624.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:23:55.649914+09:00"
+      "last_check_seen": "2026-12-30T06:23:42.836172+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -58,7 +58,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -69,7 +69,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20_web080631.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -80,7 +80,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -91,7 +91,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22_web080626.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -102,7 +102,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-09.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
     },
     {
       "provider_id": "asoview",
@@ -138,7 +138,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-13.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
     },
     {
       "provider_id": "asoview",
@@ -149,7 +149,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/asoview/hints_2026-12-28.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:23.456507+09:00"
+      "last_check_seen": "2026-12-30T06:24:00.507166+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -160,7 +160,17 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-28.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-29T06:24:15.628912+09:00"
+      "last_check_seen": "2026-12-30T06:23:53.387859+09:00"
+    },
+    {
+      "provider_id": "rakuten_travel",
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
+      "title": "京王プラザホテル札幌 【新春SALE限定】★5％OFFクーポン",
+      "added_on": "2026-12-30",
+      "expires_on": "2027-02-13",
+      "active": true,
+      "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-30.json",
+      "fail_streak": 0
     }
   ]
 }
