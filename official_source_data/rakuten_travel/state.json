@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "e87a23957891a7991ffb415778f763de07d59fc48d5339206a49b55a23361566",
-  "last_checked_at": "2026-12-30T07:47:34.814164+09:00",
+  "observed_hash": "f775e32e77850d1dc63880a92527529dd22fa587cd1138783cb400342936434f",
+  "last_checked_at": "2026-12-30T07:48:59.772525+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -150,6 +150,20 @@
       "content_hash": "0577dbb2633ad4bb0c14b09ae5fd98add8d628f235860be308250344ba2dfff5"
     },
     {
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 京王プラザホテル札幌 【新春SALE限定】★5％OFFクーポン",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 22393,
+      "content_hash": "4974672a0c13f554e6b66b7511c041d9a840e43e3a563a6434008549e70bb431"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
       "ok": true,
       "status_code": 200,
@@ -192,9 +206,9 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "e87a23957891a7991ffb415778f763de07d59fc48d5339206a49b55a23361566",
-  "queued_candidate_id": "rakuten_travel-e87a23957891a799",
-  "queued_at": "2026-12-30T07:47:34.817784+09:00",
+  "queued_hash": "f775e32e77850d1dc63880a92527529dd22fa587cd1138783cb400342936434f",
+  "queued_candidate_id": "rakuten_travel-f775e32e77850d1d",
+  "queued_at": "2026-12-30T07:48:59.779288+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-29T09:11:01.259664+09:00",
   "last_audit_candidate_id": "rakuten_travel-69a7a6611eb80c96",
