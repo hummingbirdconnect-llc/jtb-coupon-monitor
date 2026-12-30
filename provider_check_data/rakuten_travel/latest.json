@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-30T07:48:45.569909+09:00",
-  "completed_at": "2026-12-30T07:48:59.767780+09:00",
-  "official_fetched_at": "2026-12-30T07:48:59.767787+09:00",
+  "started_at": "2026-12-30T16:04:16.504408+09:00",
+  "completed_at": "2026-12-30T16:04:25.014205+09:00",
+  "official_fetched_at": "2026-12-30T16:04:25.014212+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -149,8 +149,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 28724,
-      "content_hash": "0577dbb2633ad4bb0c14b09ae5fd98add8d628f235860be308250344ba2dfff5"
+      "text_chars": 25354,
+      "content_hash": "0cba78c4705f559054aabdbba46c2caa0128d00dce2d88e1c01522f4b5513823"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -163,8 +163,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 22393,
-      "content_hash": "4974672a0c13f554e6b66b7511c041d9a840e43e3a563a6434008549e70bb431"
+      "text_chars": 21667,
+      "content_hash": "e59d5556adbbcfcb518cc9cb3b2309e8536ccfbd17ece8fd216f525eb317c190"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
@@ -223,12 +223,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "f775e32e77850d1dc63880a92527529dd22fa587cd1138783cb400342936434f",
+  "content_hash": "ff4a6dafa5649148d4fd63c97f6c4f4a6a47503d644a8521e67a4a11faf821f5",
   "data_date": "2026-12-29",
   "latest_file": "coupons_2026-12-29.json",
   "coupon_count": 58,
-  "audit_candidate_id": "rakuten_travel-f775e32e77850d1d",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-f775e32e77850d1d.json",
+  "audit_candidate_id": "rakuten_travel-ff4a6dafa5649148",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-ff4a6dafa5649148.json",
   "error": "",
   "freshness_status": "fresh"
 }

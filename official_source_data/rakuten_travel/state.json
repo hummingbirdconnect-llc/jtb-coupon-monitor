@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "f775e32e77850d1dc63880a92527529dd22fa587cd1138783cb400342936434f",
-  "last_checked_at": "2026-12-30T07:48:59.772525+09:00",
+  "observed_hash": "ff4a6dafa5649148d4fd63c97f6c4f4a6a47503d644a8521e67a4a11faf821f5",
+  "last_checked_at": "2026-12-30T16:04:25.017938+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -146,8 +146,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 28724,
-      "content_hash": "0577dbb2633ad4bb0c14b09ae5fd98add8d628f235860be308250344ba2dfff5"
+      "text_chars": 25354,
+      "content_hash": "0cba78c4705f559054aabdbba46c2caa0128d00dce2d88e1c01522f4b5513823"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -160,8 +160,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 22393,
-      "content_hash": "4974672a0c13f554e6b66b7511c041d9a840e43e3a563a6434008549e70bb431"
+      "text_chars": 21667,
+      "content_hash": "e59d5556adbbcfcb518cc9cb3b2309e8536ccfbd17ece8fd216f525eb317c190"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
@@ -206,10 +206,10 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2026-12-30T07:48:59.779288+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "ff4a6dafa5649148d4fd63c97f6c4f4a6a47503d644a8521e67a4a11faf821f5",
+  "queued_candidate_id": "rakuten_travel-ff4a6dafa5649148",
+  "queued_at": "2026-12-30T16:04:25.023716+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2026-12-30T09:10:35.130516+09:00",
   "last_audit_candidate_id": "rakuten_travel-f775e32e77850d1d",
   "processed_hash": "f775e32e77850d1dc63880a92527529dd22fa587cd1138783cb400342936434f",
