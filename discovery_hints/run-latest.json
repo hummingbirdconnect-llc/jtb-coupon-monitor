@@ -1,28 +1,28 @@
 {
-  "completed_at": "2026-12-30T07:40:50.226100+09:00",
+  "completed_at": "2026-12-31T07:43:16.020640+09:00",
   "scope": "codex-auto",
   "provider_count": 13,
-  "error_count": 5,
-  "candidate_count": 13,
-  "new_count": 3,
+  "error_count": 3,
+  "candidate_count": 28,
+  "new_count": 5,
   "results": [
     {
       "provider_id": "his",
       "provider_label": "HIS",
       "status": "ok",
-      "error": "国内航空券の追加候補ページは403。再取得せず。",
-      "candidate_count": 2,
+      "error": "",
+      "candidate_count": 3,
       "new_count": 0,
-      "hints_file": "discovery_hints/his/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/his/hints_2026-12-31.json"
     },
     {
       "provider_id": "jtb",
       "provider_label": "JTB",
       "status": "ok",
       "error": "",
-      "candidate_count": 3,
+      "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/jtb/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/jtb/hints_2026-12-31.json"
     },
     {
       "provider_id": "knt",
@@ -31,16 +31,16 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/knt/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/knt/hints_2026-12-31.json"
     },
     {
       "provider_id": "jalpack",
       "provider_label": "JALパック",
       "status": "error",
-      "error": "熊本の追加候補ページは403。再取得せず。",
+      "error": "新候補の詳細ページが403。既存監視データには新候補なし",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalpack/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/jalpack/hints_2026-12-31.json"
     },
     {
       "provider_id": "jalan",
@@ -49,34 +49,34 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/jalan/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/jalan/hints_2026-12-31.json"
     },
     {
       "provider_id": "rakuten_travel",
       "provider_label": "楽天トラベル",
       "status": "ok",
       "error": "",
-      "candidate_count": 3,
-      "new_count": 3,
-      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-30.json"
+      "candidate_count": 5,
+      "new_count": 5,
+      "hints_file": "discovery_hints/rakuten_travel/hints_2026-12-31.json"
     },
     {
       "provider_id": "ikkyu",
       "provider_label": "一休",
-      "status": "error",
-      "error": "公式ページ取得禁止。最新監視データ2026-12-19は7日超のため利用不可。",
-      "candidate_count": 0,
+      "status": "ok",
+      "error": "",
+      "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/ikkyu/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/ikkyu/hints_2026-12-31.json"
     },
     {
       "provider_id": "yahoo_travel",
       "provider_label": "Yahoo!トラベル",
-      "status": "error",
-      "error": "公式ページ取得禁止。最新監視データ2026-12-19は7日超のため利用不可。",
-      "candidate_count": 0,
+      "status": "ok",
+      "error": "",
+      "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/yahoo_travel/hints_2026-12-31.json"
     },
     {
       "provider_id": "asoview",
@@ -85,7 +85,7 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/asoview/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/asoview/hints_2026-12-31.json"
     },
     {
       "provider_id": "tobu_top_tours",
@@ -94,16 +94,16 @@
       "error": "",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/tobu_top_tours/hints_2026-12-31.json"
     },
     {
       "provider_id": "booking",
       "provider_label": "Booking.com",
       "status": "error",
-      "error": "公式ページHTTP 202。本文取得不可。",
+      "error": "HTTP 202・JavaScriptによるロボット確認で停止",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/booking/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/booking/hints_2026-12-31.json"
     },
     {
       "provider_id": "rurubu_travel",
@@ -112,16 +112,16 @@
       "error": "",
       "candidate_count": 5,
       "new_count": 0,
-      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/rurubu_travel/hints_2026-12-31.json"
     },
     {
       "provider_id": "klook",
       "provider_label": "Klook",
       "status": "error",
-      "error": "公式候補ページ403。再取得せず。",
+      "error": "新候補の詳細ページが403。公開一覧は海外向けのみ",
       "candidate_count": 0,
       "new_count": 0,
-      "hints_file": "discovery_hints/klook/hints_2026-12-30.json"
+      "hints_file": "discovery_hints/klook/hints_2026-12-31.json"
     }
   ]
 }
