@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-31T07:41:01.542769+09:00",
-  "completed_at": "2026-12-31T07:41:15.213488+09:00",
-  "official_fetched_at": "2026-12-31T07:41:15.213495+09:00",
+  "started_at": "2026-12-31T07:44:17.401548+09:00",
+  "completed_at": "2026-12-31T07:44:30.064161+09:00",
+  "official_fetched_at": "2026-12-31T07:44:30.064168+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -167,6 +167,20 @@
       "content_hash": "f8d20b10d328ea09a0e92f99efaeba867b3d3fe14f1295e158f3d72296f9df28"
     },
     {
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: ザ・セレクトン福島 【期間限定】当館で使える1000円引きクーポン",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 21351,
+      "content_hash": "7d327c888bbccec71e71e7c366131a09bd3a293456823c46881e73e410e68094"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
       "ok": true,
       "status_code": 200,
@@ -210,10 +224,10 @@
     }
   ],
   "failed_source_count": 0,
-  "configured_source_count": 11,
-  "hint_source_count": 9,
+  "configured_source_count": 12,
+  "hint_source_count": 10,
   "discovered_source_count": 3,
-  "audit_source_count": 13,
+  "audit_source_count": 14,
   "manual_source_count": 0,
   "coverage_scope": "all_confirmed_deals",
   "count_scope_label": "クーポン",
@@ -223,12 +237,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "1b73921ecf6fce3741d1a46c6f06bd61c773179b3298547fb27347d227c2effb",
+  "content_hash": "35918d2d430aef41659d411a5be934abde66d02ff30223c77d7bf493e0e134cf",
   "data_date": "2026-12-29",
   "latest_file": "coupons_2026-12-29.json",
   "coupon_count": 58,
-  "audit_candidate_id": "rakuten_travel-1b73921ecf6fce37",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-1b73921ecf6fce37.json",
+  "audit_candidate_id": "rakuten_travel-35918d2d430aef41",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-35918d2d430aef41.json",
   "error": "",
   "freshness_status": "stale"
 }

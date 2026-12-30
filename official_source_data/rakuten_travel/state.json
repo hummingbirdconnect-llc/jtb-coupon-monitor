@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "1b73921ecf6fce3741d1a46c6f06bd61c773179b3298547fb27347d227c2effb",
-  "last_checked_at": "2026-12-31T07:41:15.218160+09:00",
+  "observed_hash": "35918d2d430aef41659d411a5be934abde66d02ff30223c77d7bf493e0e134cf",
+  "last_checked_at": "2026-12-31T07:44:30.069940+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -164,6 +164,20 @@
       "content_hash": "f8d20b10d328ea09a0e92f99efaeba867b3d3fe14f1295e158f3d72296f9df28"
     },
     {
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: ザ・セレクトン福島 【期間限定】当館で使える1000円引きクーポン",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 21351,
+      "content_hash": "7d327c888bbccec71e71e7c366131a09bd3a293456823c46881e73e410e68094"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
       "ok": true,
       "status_code": 200,
@@ -206,9 +220,9 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "1b73921ecf6fce3741d1a46c6f06bd61c773179b3298547fb27347d227c2effb",
-  "queued_candidate_id": "rakuten_travel-1b73921ecf6fce37",
-  "queued_at": "2026-12-31T06:23:48.535387+09:00",
+  "queued_hash": "35918d2d430aef41659d411a5be934abde66d02ff30223c77d7bf493e0e134cf",
+  "queued_candidate_id": "rakuten_travel-35918d2d430aef41",
+  "queued_at": "2026-12-31T07:44:30.078147+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-30T09:10:35.130516+09:00",
   "last_audit_candidate_id": "rakuten_travel-f775e32e77850d1d",
