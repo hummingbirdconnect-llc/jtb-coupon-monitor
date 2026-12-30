@@ -206,14 +206,14 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "f775e32e77850d1dc63880a92527529dd22fa587cd1138783cb400342936434f",
-  "queued_candidate_id": "rakuten_travel-f775e32e77850d1d",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2026-12-30T07:48:59.779288+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2026-12-29T09:11:01.259664+09:00",
-  "last_audit_candidate_id": "rakuten_travel-69a7a6611eb80c96",
-  "processed_hash": "69a7a6611eb80c961fad0cc184823c58d52112cb604b8fce9c217c974d9553c6",
-  "last_processed_at": "2026-12-29T09:11:01.259664+09:00",
+  "last_audit_status": "processed",
+  "last_audited_at": "2026-12-30T09:10:35.130516+09:00",
+  "last_audit_candidate_id": "rakuten_travel-f775e32e77850d1d",
+  "processed_hash": "f775e32e77850d1dc63880a92527529dd22fa587cd1138783cb400342936434f",
+  "last_processed_at": "2026-12-30T09:10:35.130516+09:00",
   "last_changed_at": "2026-12-29T09:11:01.259664+09:00",
   "latest_file": "coupons_2026-12-29.json",
   "semantic_hash": "5aca4eb8042ea68ebeba2d90c1f13042937e89918296f39c8971520b9cf1b845"

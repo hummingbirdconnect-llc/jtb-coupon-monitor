@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "candidate_id": "rakuten_travel-f775e32e77850d1d",
+  "provider_id": "rakuten_travel",
+  "page_summary": "RaCoupon公式一覧のイチオシクーポン10件、クーポン祭、5と0のつく日、アプリ初予約10%OFF、楽天カード会員クーポン、サービス初めて利用（最大5,000ポイント・1,500円OFF）、楽天モバイル超得祭（品川プリンス10%OFF・グランドプリンス新高輪20%OFF）、ダイヤモンド・プラチナ優待、および終了表示のスーパーSALE・BLACK FRIDAY・楽天モバイル特典を確認。",
+  "change_summary": "取得テキスト末尾の切り詰め位置の差（matsuri/・select/mobile/・service_debut/ の重複末尾）と個別宿検索結果一覧（coupon/search/）の更新・ページ追加のみで、掲載中の coupons_2026-12-29.json の代表クーポン・キャンペーン情報に意味のある変化なし。",
+  "recommendation": "ignore",
+  "priority": 20,
+  "uncertainty_reasons": [],
+  "audit_notes": "coupon/search/japan_0-0-____11_7-0-5-19 と coupon/search/japan_0-0-_____1-0-2-6 は個別宿の検索結果一覧ページ（全1,410〜1,411件中の一部ページ）のため個別宿クーポン全件は網羅せず代表一覧・公式企画のみ反映する運用とし、代表一覧および公式企画の内容は前回確定内容（coupons_2026-12-29.json）と同一のため ignore とした。",
+  "deals": []
+}
