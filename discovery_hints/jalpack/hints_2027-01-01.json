@@ -1,0 +1,17 @@
+{
+  "provider_id": "jalpack",
+  "provider_label": "JALパック",
+  "generated_at": "2027-01-01T07:41:18.999567+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "error",
+  "error": "新規候補の公式ページが403。監視データで補完できず。",
+  "known_title_count": 22,
+  "registered_url_count": 23,
+  "candidates": [],
+  "new_count": 0,
+  "candidate_count": 0,
+  "hints_file": "discovery_hints/jalpack/hints_2027-01-01.json"
+}

@@ -1,0 +1,60 @@
+{
+  "provider_id": "his",
+  "provider_label": "HIS",
+  "generated_at": "2027-01-01T07:41:18.999567+09:00",
+  "search_days": 14,
+  "model": "codex",
+  "source": "codex_web_search+x_findings",
+  "verification": "official_page_checked",
+  "status": "ok",
+  "error": "",
+  "known_title_count": 48,
+  "registered_url_count": 1,
+  "candidates": [
+    {
+      "title": "初夢フェア 国内ウルトラクーポン東北・新潟発着国内ツアーが最大10,000円引き",
+      "kind": "coupon",
+      "found_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_domain_match": true,
+      "evidence": "監視データ 2027-01-01: 最大10,000円引き。東北・新潟発着の対象国内ツアー。",
+      "observed_date": "2027-01-01",
+      "discount": "最大10,000円引き",
+      "period": "予約: 2026年12月17日(木)09:00～2027年1月13日(水)23:59 / 旅行: 2027年1月1日(金・祝)～9月30日(木)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    },
+    {
+      "title": "今年もおつかれです！春休み出発に使えるご褒美クーポン1グループ10％引き",
+      "kind": "coupon",
+      "found_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_domain_match": true,
+      "evidence": "監視データ 2027-01-01: 10%引き。九州発の対象国内ツアー。",
+      "observed_date": "2027-01-01",
+      "discount": "10%引き",
+      "period": "予約: 2026年12月26日(土)10:00～2027年1月3日(日)23:59 / 旅行: 2027年3月20日(土)～2027年4月18日(日)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    },
+    {
+      "title": "【初夢フェア】オンライン旅行相談ご利用で1グループ3,000円引き（海外）、1,000円引き（国内）",
+      "kind": "coupon",
+      "found_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_url": "https://www.his-j.com/campaign/shisaku/",
+      "official_domain_match": true,
+      "evidence": "監視データ 2027-01-01: 1,000円引き（国内）。関西発の国内商品が対象。オンライン旅行相談を利用。海外割引は対象外。",
+      "observed_date": "2027-01-01",
+      "discount": "1,000円引き（国内）",
+      "period": "予約: 2026年12月17日(木)11:00～2027年2月8日(月)23:59 / 旅行: 2026年12月21日(月)～2027年12月31日(金)",
+      "confidence": "high",
+      "status": "known_url",
+      "matched_title": ""
+    }
+  ],
+  "new_count": 0,
+  "candidate_count": 3,
+  "hints_file": "discovery_hints/his/hints_2027-01-01.json"
+}
