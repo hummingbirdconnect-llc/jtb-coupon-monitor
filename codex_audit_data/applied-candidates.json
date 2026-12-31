@@ -1231,6 +1231,20 @@
       "recommendation": "ignore",
       "applied_at": "2026-12-30T09:10:35.134411+09:00",
       "result_path": "codex_audit_results/tobu_top_tours/tobu_top_tours-867503dcfd74f72d.json"
+    },
+    "asoview-dd05bf286d360a40": {
+      "provider_id": "asoview",
+      "status": "processed",
+      "recommendation": "ignore",
+      "applied_at": "2026-12-31T09:09:29.529744+09:00",
+      "result_path": "codex_audit_results/asoview/asoview-dd05bf286d360a40.json"
+    },
+    "rakuten_travel-35918d2d430aef41": {
+      "provider_id": "rakuten_travel",
+      "status": "processed",
+      "recommendation": "ignore",
+      "applied_at": "2026-12-31T09:09:29.543004+09:00",
+      "result_path": "codex_audit_results/rakuten_travel/rakuten_travel-35918d2d430aef41.json"
     }
   }
 }

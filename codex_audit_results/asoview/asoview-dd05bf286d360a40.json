@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "candidate_id": "asoview-dd05bf286d360a40",
+  "provider_id": "asoview",
+  "page_summary": "アソビュー公式クーポン一覧の11券と、ポイントチャージ増量キャンペーン（最大5%UP、2026年12月12日〜2027年1月3日）を確認。",
+  "change_summary": "note/6064/ の末尾JSON-LDのキー順（author/publisherの順）のみ変化。クーポン一覧およびポイントチャージ増量キャンペーンの名称・割引内容・期間・条件は掲載中の coupons_2026-12-28.json と同一で意味のある変化なし。",
+  "recommendation": "ignore",
+  "priority": 20,
+  "uncertainty_reasons": [],
+  "audit_notes": "クーポン・キャンペーン情報に意味のある変化なし。https://www.asoview.com/coupon/login はログイン画面のみ。",
+  "deals": []
+}
