@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-31T16:05:34.668592+09:00",
-  "completed_at": "2026-12-31T16:05:46.007150+09:00",
-  "official_fetched_at": "2026-12-31T16:05:46.007155+09:00",
+  "started_at": "2027-01-01T06:23:25.944722+09:00",
+  "completed_at": "2027-01-01T06:23:38.142386+09:00",
+  "official_fetched_at": "2027-01-01T06:23:38.142393+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -149,8 +149,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 26042,
-      "content_hash": "afbd992b81ccab77ad3e96fa6274317aa0e13aea6dda5a43463d524b0290bb1a"
+      "text_chars": 19288,
+      "content_hash": "712ec330398eb86740166682b3d3f83e3c56cf4b75401064220b9884d6a769ff"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -163,8 +163,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 18824,
-      "content_hash": "1fb4e72779bfee4ea56753c0e8550d48b440c844d66912be9953f25098ef5007"
+      "text_chars": 21923,
+      "content_hash": "e8328fe8d4d87a5adb318c60ee1e3a397a0a009b132c42d173cf38ede70b672d"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -177,8 +177,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 20027,
-      "content_hash": "b73d03e32ab45a29240ceb07e47bf9e29d8a995cd2d17e187156a4850a0d505e"
+      "text_chars": 20467,
+      "content_hash": "e54919bc57cce0906f27bb6cd2a44c3fdd49f765a547545374c3cc4d2cef6706"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
@@ -237,12 +237,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "1d48fa1dd56252a392cbe37f6885e1e872f14d1983cc10cfda503a31481417b8",
+  "content_hash": "3d377152c5d1fef215bcffb54b095951a7931196a449b3eb091188dee01db05d",
   "data_date": "2026-12-29",
   "latest_file": "coupons_2026-12-29.json",
   "coupon_count": 58,
-  "audit_candidate_id": "rakuten_travel-1d48fa1dd56252a3",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-1d48fa1dd56252a3.json",
+  "audit_candidate_id": "rakuten_travel-3d377152c5d1fef2",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-3d377152c5d1fef2.json",
   "error": "",
   "freshness_status": "stale"
 }

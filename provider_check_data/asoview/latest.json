@@ -2,9 +2,9 @@
   "provider_id": "asoview",
   "provider_label": "アソビュー",
   "check_type": "official_page_candidate",
-  "started_at": "2026-12-31T16:05:46.015634+09:00",
-  "completed_at": "2026-12-31T16:05:53.348240+09:00",
-  "official_fetched_at": "2026-12-31T16:05:53.348245+09:00",
+  "started_at": "2027-01-01T06:23:38.156664+09:00",
+  "completed_at": "2027-01-01T06:23:46.046048+09:00",
+  "official_fetched_at": "2027-01-01T06:23:46.046053+09:00",
   "source_results": [
     {
       "url": "https://www.asoview.com/coupon/",
@@ -19,8 +19,8 @@
       "discovered_urls": [
         "https://www.asoview.com/coupon/login"
       ],
-      "text_chars": 984,
-      "content_hash": "b7b7e57c156178d3ba7c815cb32f70f7c450cff264deab6c8ba29b39459b77ba"
+      "text_chars": 727,
+      "content_hash": "a21cdaf700527f5233ade2552c133a5040bc3192f307180ff3adf704edb3d999"
     },
     {
       "url": "https://www.asoview.com/note/6064/",
@@ -33,8 +33,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 3395,
-      "content_hash": "e3b88aa5174b7ec41c656cd7a4c0f1a1b135fcbb1d3f6a09f5483b190e9086ae"
+      "text_chars": 3173,
+      "content_hash": "a7dc3400ca1c6c11a9975fae8edf48cdebdbb260ef122f0c9e346a663360ac40"
     },
     {
       "url": "https://www.asoview.com/coupon/login",
@@ -65,12 +65,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "575f0aa9b45e0a4bbf791e1307019e8fb9f031ac8bcc6c32c41a3c88a8059a9e",
+  "content_hash": "511cbb12cd5fc81fa8b93d71f7b055195faed65b4cb4970c1d903bfca36ab3c9",
   "data_date": "2026-12-28",
   "latest_file": "coupons_2026-12-28.json",
   "coupon_count": 28,
-  "audit_candidate_id": "asoview-575f0aa9b45e0a4b",
-  "audit_candidate_path": "codex_audit_queue/asoview/asoview-575f0aa9b45e0a4b.json",
+  "audit_candidate_id": "asoview-511cbb12cd5fc81f",
+  "audit_candidate_path": "codex_audit_queue/asoview/asoview-511cbb12cd5fc81f.json",
   "error": "",
   "freshness_status": "stale"
 }

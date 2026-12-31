@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "1d48fa1dd56252a392cbe37f6885e1e872f14d1983cc10cfda503a31481417b8",
-  "last_checked_at": "2026-12-31T16:05:46.010167+09:00",
+  "observed_hash": "3d377152c5d1fef215bcffb54b095951a7931196a449b3eb091188dee01db05d",
+  "last_checked_at": "2027-01-01T06:23:38.147510+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -146,8 +146,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 26042,
-      "content_hash": "afbd992b81ccab77ad3e96fa6274317aa0e13aea6dda5a43463d524b0290bb1a"
+      "text_chars": 19288,
+      "content_hash": "712ec330398eb86740166682b3d3f83e3c56cf4b75401064220b9884d6a769ff"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -160,8 +160,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 18824,
-      "content_hash": "1fb4e72779bfee4ea56753c0e8550d48b440c844d66912be9953f25098ef5007"
+      "text_chars": 21923,
+      "content_hash": "e8328fe8d4d87a5adb318c60ee1e3a397a0a009b132c42d173cf38ede70b672d"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -174,8 +174,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 20027,
-      "content_hash": "b73d03e32ab45a29240ceb07e47bf9e29d8a995cd2d17e187156a4850a0d505e"
+      "text_chars": 20467,
+      "content_hash": "e54919bc57cce0906f27bb6cd2a44c3fdd49f765a547545374c3cc4d2cef6706"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
@@ -220,9 +220,9 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "1d48fa1dd56252a392cbe37f6885e1e872f14d1983cc10cfda503a31481417b8",
-  "queued_candidate_id": "rakuten_travel-1d48fa1dd56252a3",
-  "queued_at": "2026-12-31T16:05:46.014648+09:00",
+  "queued_hash": "3d377152c5d1fef215bcffb54b095951a7931196a449b3eb091188dee01db05d",
+  "queued_candidate_id": "rakuten_travel-3d377152c5d1fef2",
+  "queued_at": "2027-01-01T06:23:38.155077+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-31T09:09:29.541110+09:00",
   "last_audit_candidate_id": "rakuten_travel-35918d2d430aef41",
