@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "1451c60f56b535cf50a9a4c9f43488f48c2d12912f999c61c1abcb6820d1958a",
-  "last_checked_at": "2027-01-01T07:42:39.581090+09:00",
+  "observed_hash": "d343410588c1f47d0304350fe2c2a122c800f312ba240564cbad0d103f8b9e7e",
+  "last_checked_at": "2027-01-01T07:44:05.165286+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -178,6 +178,20 @@
       "content_hash": "6c4846f0c4a8580804a73249132c7c09f2b765cf25d8a2edffeb0c958d9b87d3"
     },
     {
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: ★新春初売り・新生活応援★いつでも使える500円割引クーポン",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 3463,
+      "content_hash": "cf6b728e11d15c6f195bf29365c0616f8b6d459268cd93403f661113bca1b5ab"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
       "ok": true,
       "status_code": 200,
@@ -220,9 +234,9 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "1451c60f56b535cf50a9a4c9f43488f48c2d12912f999c61c1abcb6820d1958a",
-  "queued_candidate_id": "rakuten_travel-1451c60f56b535cf",
-  "queued_at": "2027-01-01T07:42:39.588463+09:00",
+  "queued_hash": "d343410588c1f47d0304350fe2c2a122c800f312ba240564cbad0d103f8b9e7e",
+  "queued_candidate_id": "rakuten_travel-d343410588c1f47d",
+  "queued_at": "2027-01-01T07:44:05.171618+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-31T09:09:29.541110+09:00",
   "last_audit_candidate_id": "rakuten_travel-35918d2d430aef41",
