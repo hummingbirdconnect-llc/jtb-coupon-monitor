@@ -23,7 +23,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-17_web080620.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -47,7 +47,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/jalan/hints_2026-11-18_web080624.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:01.541357+09:00"
+      "last_check_seen": "2027-01-01T06:23:25.940701+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -58,7 +58,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -69,7 +69,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20_web080631.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -80,7 +80,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -91,7 +91,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22_web080626.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -102,7 +102,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-09.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "asoview",
@@ -138,7 +138,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-13.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "asoview",
@@ -149,7 +149,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/asoview/hints_2026-12-28.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:22.899641+09:00"
+      "last_check_seen": "2027-01-01T06:23:46.046797+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -160,7 +160,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-28.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -171,7 +171,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-30.json",
       "fail_streak": 0,
-      "last_check_seen": "2026-12-31T07:41:15.218160+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -181,6 +181,27 @@
       "expires_on": "2027-02-01",
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-31.json",
+      "fail_streak": 0,
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+    },
+    {
+      "provider_id": "asoview",
+      "url": "https://www.asoview.com/note/8222/",
+      "title": "【初めてのペイディで20%還元！】あと払いペイディでお得なキャンペーン実施中",
+      "added_on": "2027-01-01",
+      "expires_on": "2027-01-12",
+      "active": true,
+      "from_hint_file": "discovery_hints/asoview/hints_2027-01-01.json",
+      "fail_streak": 0
+    },
+    {
+      "provider_id": "rakuten_travel",
+      "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
+      "title": "★新春初売り・新生活応援★いつでも使える500円割引クーポン",
+      "added_on": "2027-01-01",
+      "expires_on": "2027-02-15",
+      "active": true,
+      "from_hint_file": "discovery_hints/rakuten_travel/hints_2027-01-01.json",
       "fail_streak": 0
     }
   ]
