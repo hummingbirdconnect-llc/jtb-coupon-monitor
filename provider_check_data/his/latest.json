@@ -3,14 +3,14 @@
   "provider_label": "HIS",
   "check_type": "official_monitor",
   "status": "success",
-  "started_at": "2027-01-01T15:45:32.641260+09:00",
-  "completed_at": "2027-01-01T15:50:09.409767+09:00",
-  "official_fetched_at": "2027-01-01T15:50:09.409767+09:00",
+  "started_at": "2027-01-02T06:00:37.710530+09:00",
+  "completed_at": "2027-01-02T06:04:35.201879+09:00",
+  "official_fetched_at": "2027-01-02T06:04:35.201879+09:00",
   "needs_review": false,
-  "data_date": "2027-01-01",
+  "data_date": "2027-01-02",
   "freshness_status": "fresh",
   "coupon_count": 73,
-  "latest_file": "coupons_2027-01-01.json",
+  "latest_file": "coupons_2027-01-02.json",
   "ai_used": false,
   "wp_review_eligible": false,
   "error": "",
@@ -22,5 +22,5 @@
   "primary_region_code": "kanto",
   "primary_region_coupon_count": 24,
   "deep_dive": true,
-  "deep_dive_at": "2027-01-01T15:50:09.409767+09:00"
+  "deep_dive_at": "2027-01-02T06:04:35.201879+09:00"
 }
