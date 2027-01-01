@@ -20,10 +20,12 @@
       "title": "お得なクーポン祭",
       "added_on": "2026-11-17",
       "expires_on": "2027-01-01",
-      "active": true,
+      "active": false,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-17_web080620.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-01T06:23:38.147510+09:00",
+      "deactivated_on": "2027-01-02",
+      "deactivated_reason": "期限切れ"
     },
     {
       "provider_id": "rakuten_travel",
@@ -44,10 +46,12 @@
       "title": "早ければ早いほどお得！ポイントアップ特典",
       "added_on": "2026-11-18",
       "expires_on": "2027-01-01",
-      "active": true,
+      "active": false,
       "from_hint_file": "discovery_hints/jalan/hints_2026-11-18_web080624.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:25.940701+09:00"
+      "last_check_seen": "2027-01-01T06:23:25.940701+09:00",
+      "deactivated_on": "2027-01-02",
+      "deactivated_reason": "期限切れ"
     },
     {
       "provider_id": "rakuten_travel",
@@ -58,7 +62,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -69,7 +73,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-20_web080631.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -80,7 +84,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -91,7 +95,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-11-22_web080626.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -102,7 +106,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-09.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "asoview",
@@ -138,7 +142,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-13.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "asoview",
@@ -149,7 +153,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/asoview/hints_2026-12-28.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:46.046797+09:00"
+      "last_check_seen": "2027-01-02T06:22:31.967433+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -160,7 +164,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-28.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -171,7 +175,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-30.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -182,7 +186,7 @@
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2026-12-31.json",
       "fail_streak": 0,
-      "last_check_seen": "2027-01-01T06:23:38.147510+09:00"
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
     },
     {
       "provider_id": "asoview",
@@ -192,7 +196,8 @@
       "expires_on": "2027-01-12",
       "active": true,
       "from_hint_file": "discovery_hints/asoview/hints_2027-01-01.json",
-      "fail_streak": 0
+      "fail_streak": 0,
+      "last_check_seen": "2027-01-02T06:22:31.967433+09:00"
     },
     {
       "provider_id": "rakuten_travel",
@@ -202,6 +207,17 @@
       "expires_on": "2027-02-15",
       "active": true,
       "from_hint_file": "discovery_hints/rakuten_travel/hints_2027-01-01.json",
+      "fail_streak": 0,
+      "last_check_seen": "2027-01-02T06:22:24.516765+09:00"
+    },
+    {
+      "provider_id": "rakuten_travel",
+      "url": "https://travel.rakuten.co.jp/superdeal/special/newyear2027/",
+      "title": "楽天スーパーDEAL 新春SALE 楽天モバイルご利用者限定ポイント＋2%",
+      "added_on": "2027-01-02",
+      "expires_on": "2027-01-20",
+      "active": true,
+      "from_hint_file": "discovery_hints/rakuten_travel/hints_2027-01-02.json",
       "fail_streak": 0
     }
   ]
