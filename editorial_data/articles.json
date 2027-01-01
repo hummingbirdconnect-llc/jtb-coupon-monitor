@@ -935,11 +935,6 @@
     "basis": "名称一致"
    },
    {
-    "key": "jtb/lead-14eb4f5929f5cfb6bb92",
-    "title": "近鉄・都ホテルズのおすすめ施設で使える割引クーポン",
-    "basis": "名称一致"
-   },
-   {
     "key": "jtb/lead-a4169f0c63d62d06a25f",
     "title": "【11～12月限定】一期一会の美食体験　熱海シェフ・イン・レジデンス 宿泊プランで使える割引クーポン",
     "basis": "名称一致"
@@ -1117,11 +1112,6 @@
   "date": "2027-01-01",
   "status": "照合済み",
   "matches": [
-   {
-    "key": "knt/yado-sp-chiba-kcp-770143",
-    "title": "お得に千葉へ泊まろう！割引キャンペーン",
-    "basis": "名称一致"
-   },
    {
     "key": "knt/yado-sp-nara-kcp-b91c6e",
     "title": "奈良県を楽しもうキャンペーン",
@@ -1455,12 +1445,6 @@
     "basis": "名称一致"
    },
    {
-    "key": "jtb/2607ihghotels",
-    "title": "IHG One Rewards × JTBトラベルメンバー パートナーシッププランで使える割引クーポン",
-    "basis": "コード一致",
-    "code": "ihgcp"
-   },
-   {
     "key": "jtb/2611monterey",
     "title": "ホテルモントレグループ20ホテルで使える割引クーポン",
     "basis": "コード一致",
@@ -1562,12 +1546,6 @@
     "basis": "名称一致"
    },
    {
-    "key": "jtb/2609hankyu",
-    "title": "【10～12月宿泊】「阪急阪神ホテルズ」東京レム５施設と第一ホテル東京で使える！割引クーポン",
-    "basis": "コード一致",
-    "code": "remmc"
-   },
-   {
     "key": "jtb/2608hachijo",
     "title": "心をほどく、青の離島へ　八丈島で使える割引クーポン",
     "basis": "コード一致",
@@ -1619,12 +1597,6 @@
     "title": "【京の味覚を愉しむ】おすすめ施設で使える割引クーポン",
     "basis": "コード一致",
     "code": "kyotm"
-   },
-   {
-    "key": "jtb/2608hankyu",
-    "title": "【9～12月宿泊限定】「阪急阪神ホテルズ」大阪・京都４施設で使える！割引クーポン",
-    "basis": "コード一致",
-    "code": "hanky"
    },
    {
     "key": "jtb/2611usjcp",
@@ -1976,16 +1948,6 @@
    {
     "key": "jtb/lead-f49bff18560cbd27bf35",
     "title": "海外航空券+ホテル割引クーポン【日本航空(JAL)対象】",
-    "basis": "名称一致"
-   },
-   {
-    "key": "jtb/lead-f2ee79c9cf631edaf38b",
-    "title": "【新潟県民限定】にいがた Go To トラベル（第二弾）",
-    "basis": "名称一致"
-   },
-   {
-    "key": "jtb/lead-7b4f50642d1d3aa7e434",
-    "title": "【9～11月宿泊限定】「阪急阪神ホテルズ」大阪・京都４施設で使える！割引クーポン",
     "basis": "名称一致"
    },
    {
@@ -2642,11 +2604,6 @@
     "code": "mtfk26dc100"
    },
    {
-    "key": "rurubu_travel/lead-3913f6b1dd390d087cb1",
-    "title": "全国のリッチモンドホテルズで使えるクーポン（最大10,000円引き）",
-    "basis": "名称一致"
-   },
-   {
     "key": "rurubu_travel/lead-bf37b87cea25086f74d0",
     "title": "熊本ふっこう応援割 第2弾",
     "basis": "名称一致"
@@ -2660,13 +2617,7 @@
   "url": "https://yakushima.fun/yahoo-coupon/",
   "date": "2027-01-01",
   "status": "照合済み",
-  "matches": [
-   {
-    "key": "yahoo_travel/lead-bc2aa9ee72cd34a86bc0",
-    "title": "ヤフーパックJAL限定クーポン",
-    "basis": "名称一致"
-   }
-  ],
+  "matches": [],
   "post_id": 53731
  },
  {
