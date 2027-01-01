@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2027-01-02T07:42:18.682857+09:00",
-  "completed_at": "2027-01-02T07:42:26.345871+09:00",
-  "official_fetched_at": "2027-01-02T07:42:26.345877+09:00",
+  "started_at": "2027-01-02T07:43:25.707407+09:00",
+  "completed_at": "2027-01-02T07:43:37.453260+09:00",
+  "official_fetched_at": "2027-01-02T07:43:37.453267+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -181,6 +181,20 @@
       "content_hash": "cf6b728e11d15c6f195bf29365c0616f8b6d459268cd93403f661113bca1b5ab"
     },
     {
+      "url": "https://travel.rakuten.co.jp/superdeal/special/newyear2027/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 楽天スーパーDEAL 新春SALE 楽天モバイルご利用者限定ポイント＋2%",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 7237,
+      "content_hash": "139f5a67d7ab32db311e792f2bb2709eeb8ec0a4e12e3107cb4130d7ead1a647"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
       "ok": true,
       "status_code": 200,
@@ -238,10 +252,10 @@
     }
   ],
   "failed_source_count": 0,
-  "configured_source_count": 12,
-  "hint_source_count": 10,
+  "configured_source_count": 13,
+  "hint_source_count": 11,
   "discovered_source_count": 4,
-  "audit_source_count": 15,
+  "audit_source_count": 16,
   "manual_source_count": 0,
   "coverage_scope": "all_confirmed_deals",
   "count_scope_label": "クーポン",
@@ -251,12 +265,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "be2f869517daa72246919a2d180fc1b58c8d9b0002b4688561db2558a36c55e0",
+  "content_hash": "f67e1a335436ae32a8e5792f169e89cfc9db9e27d1aa9e9139736557818824b6",
   "data_date": "2027-01-01",
   "latest_file": "coupons_2027-01-01.json",
   "coupon_count": 65,
-  "audit_candidate_id": "rakuten_travel-be2f869517daa722",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-be2f869517daa722.json",
+  "audit_candidate_id": "rakuten_travel-f67e1a335436ae32",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-f67e1a335436ae32.json",
   "error": "",
   "freshness_status": "fresh"
 }

@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "be2f869517daa72246919a2d180fc1b58c8d9b0002b4688561db2558a36c55e0",
-  "last_checked_at": "2027-01-02T07:42:26.350242+09:00",
+  "observed_hash": "f67e1a335436ae32a8e5792f169e89cfc9db9e27d1aa9e9139736557818824b6",
+  "last_checked_at": "2027-01-02T07:43:37.456899+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -178,6 +178,20 @@
       "content_hash": "cf6b728e11d15c6f195bf29365c0616f8b6d459268cd93403f661113bca1b5ab"
     },
     {
+      "url": "https://travel.rakuten.co.jp/superdeal/special/newyear2027/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 楽天スーパーDEAL 新春SALE 楽天モバイルご利用者限定ポイント＋2%",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 7237,
+      "content_hash": "139f5a67d7ab32db311e792f2bb2709eeb8ec0a4e12e3107cb4130d7ead1a647"
+    },
+    {
       "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
       "ok": true,
       "status_code": 200,
@@ -234,9 +248,9 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "be2f869517daa72246919a2d180fc1b58c8d9b0002b4688561db2558a36c55e0",
-  "queued_candidate_id": "rakuten_travel-be2f869517daa722",
-  "queued_at": "2027-01-02T06:22:24.521244+09:00",
+  "queued_hash": "f67e1a335436ae32a8e5792f169e89cfc9db9e27d1aa9e9139736557818824b6",
+  "queued_candidate_id": "rakuten_travel-f67e1a335436ae32",
+  "queued_at": "2027-01-02T07:43:37.461989+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2027-01-01T09:11:19.286211+09:00",
   "last_audit_candidate_id": "rakuten_travel-d343410588c1f47d",
