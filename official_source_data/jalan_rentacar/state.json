@@ -1,7 +1,7 @@
 {
   "provider_id": "jalan_rentacar",
-  "observed_hash": "b35ac748e709822706a3fdc10704c399d71f3256a0b0238eefa6c4a38260bf3b",
-  "last_checked_at": "2027-01-01T15:30:26.819077+09:00",
+  "observed_hash": "b17ef008f315d977dd690800284013a1ed0cc260c53ebcd6ff2eeb99e1309908",
+  "last_checked_at": "2027-01-02T05:45:13.543833+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/rentacar/coupons/",
@@ -35,7 +35,7 @@
       "discovered_from": "https://www.jalan.net/rentacar/coupons/",
       "discovered_urls": [],
       "text_chars": 4355,
-      "content_hash": "6ac2c459f7ba6289357c1a624b2a78105a6a6f2f7028d85e32705e0852ea4450"
+      "content_hash": "3c28b3e1b31bb0dc115a69743defb5b04ed246df6b91540bd788411db463a9ec"
     },
     {
       "url": "https://www.jalan.net/rentacar/themes/abc/",
@@ -94,9 +94,9 @@
       "content_hash": "36cb08eaca727cd1afcdb32012ab8f4016b2034bbd0eea3e1697016aae41a58d"
     }
   ],
-  "queued_hash": "b35ac748e709822706a3fdc10704c399d71f3256a0b0238eefa6c4a38260bf3b",
-  "queued_candidate_id": "jalan_rentacar-b35ac748e7098227",
-  "queued_at": "2027-01-01T15:30:26.821846+09:00",
+  "queued_hash": "b17ef008f315d977dd690800284013a1ed0cc260c53ebcd6ff2eeb99e1309908",
+  "queued_candidate_id": "jalan_rentacar-b17ef008f315d977",
+  "queued_at": "2027-01-02T05:45:13.546067+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2026-12-02T18:05:26.295642+09:00",
   "last_audit_candidate_id": "jalan_rentacar-6df0d5937966926d",

@@ -2,9 +2,9 @@
   "provider_id": "jalan_rentacar",
   "provider_label": "じゃらんレンタカー",
   "check_type": "official_page_candidate",
-  "started_at": "2027-01-01T15:30:20.360569+09:00",
-  "completed_at": "2027-01-01T15:30:26.815848+09:00",
-  "official_fetched_at": "2027-01-01T15:30:26.815854+09:00",
+  "started_at": "2027-01-02T05:45:10.729210+09:00",
+  "completed_at": "2027-01-02T05:45:13.540877+09:00",
+  "official_fetched_at": "2027-01-02T05:45:13.540883+09:00",
   "source_results": [
     {
       "url": "https://www.jalan.net/rentacar/coupons/",
@@ -38,7 +38,7 @@
       "discovered_from": "https://www.jalan.net/rentacar/coupons/",
       "discovered_urls": [],
       "text_chars": 4355,
-      "content_hash": "6ac2c459f7ba6289357c1a624b2a78105a6a6f2f7028d85e32705e0852ea4450"
+      "content_hash": "3c28b3e1b31bb0dc115a69743defb5b04ed246df6b91540bd788411db463a9ec"
     },
     {
       "url": "https://www.jalan.net/rentacar/themes/abc/",
@@ -111,14 +111,14 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "b35ac748e709822706a3fdc10704c399d71f3256a0b0238eefa6c4a38260bf3b",
+  "content_hash": "b17ef008f315d977dd690800284013a1ed0cc260c53ebcd6ff2eeb99e1309908",
   "data_date": "2026-12-02",
   "latest_file": "coupons_2026-12-02.json",
   "coupon_count": 20,
-  "audit_candidate_id": "jalan_rentacar-b35ac748e7098227",
-  "audit_candidate_path": "codex_audit_queue/jalan_rentacar/jalan_rentacar-b35ac748e7098227.json",
+  "audit_candidate_id": "jalan_rentacar-b17ef008f315d977",
+  "audit_candidate_path": "codex_audit_queue/jalan_rentacar/jalan_rentacar-b17ef008f315d977.json",
   "error": "",
-  "freshness_status": "fresh",
+  "freshness_status": "stale",
   "deep_dive": true,
-  "deep_dive_at": "2027-01-01T15:30:26.815848+09:00"
+  "deep_dive_at": "2027-01-02T05:45:13.540877+09:00"
 }

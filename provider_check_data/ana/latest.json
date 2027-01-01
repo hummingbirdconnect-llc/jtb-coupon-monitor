@@ -2,9 +2,9 @@
   "provider_id": "ana",
   "provider_label": "ANA（航空券のセール）",
   "check_type": "official_page_candidate",
-  "started_at": "2027-01-01T15:30:13.635394+09:00",
-  "completed_at": "2027-01-01T15:30:15.247753+09:00",
-  "official_fetched_at": "2027-01-01T15:30:15.247758+09:00",
+  "started_at": "2027-01-02T05:45:09.373206+09:00",
+  "completed_at": "2027-01-02T05:45:10.584528+09:00",
+  "official_fetched_at": "2027-01-02T05:45:10.584532+09:00",
   "source_results": [
     {
       "url": "https://www.ana.co.jp/ja/jp/domestic/theme/timesale/sale/",
@@ -56,5 +56,5 @@
   "error": "",
   "freshness_status": "fresh",
   "deep_dive": true,
-  "deep_dive_at": "2027-01-01T15:30:15.247753+09:00"
+  "deep_dive_at": "2027-01-02T05:45:10.584528+09:00"
 }
