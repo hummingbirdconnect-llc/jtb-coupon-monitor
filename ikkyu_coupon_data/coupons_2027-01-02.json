@@ -60,7 +60,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -125,7 +125,7 @@
       "checkout_end": "2027-03-02T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -190,7 +190,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -255,7 +255,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -319,7 +319,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -360,7 +360,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1198977",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "ホテルココ・グラン北千住",
       "hotel_url": "https://www.ikyu.com/00080664/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -383,7 +385,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -449,7 +451,7 @@
       "checkout_end": "2027-11-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -515,7 +517,7 @@
       "checkout_end": "2027-11-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -581,7 +583,7 @@
       "checkout_end": "2027-11-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -647,7 +649,7 @@
       "checkout_end": "2027-11-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -714,7 +716,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -780,7 +782,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -845,7 +847,7 @@
       "checkout_end": "2027-01-06T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -911,7 +913,7 @@
       "checkout_end": "2027-03-19T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -977,7 +979,7 @@
       "checkout_end": "2027-03-23T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1019,7 +1021,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1194395",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "ホテル イル・パラッツォ",
       "hotel_url": "https://www.ikyu.com/00000215/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -1042,7 +1046,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1107,7 +1111,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1172,7 +1176,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1237,7 +1241,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1302,7 +1306,7 @@
       "checkout_end": "2027-03-19T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1343,7 +1347,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1194773",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "オーセントホテル小樽",
       "hotel_url": "https://www.ikyu.com/00000216/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -1366,7 +1372,7 @@
       "checkout_end": "2027-03-25T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1408,7 +1414,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1194778",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "オーセントホテル小樽",
       "hotel_url": "https://www.ikyu.com/00000216/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -1431,7 +1439,7 @@
       "checkout_end": "2027-03-25T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1473,7 +1481,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1194790",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "オーセントホテル小樽",
       "hotel_url": "https://www.ikyu.com/00000216/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -1496,7 +1506,7 @@
       "checkout_end": "2027-03-25T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1538,7 +1548,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1194794",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "オーセントホテル小樽",
       "hotel_url": "https://www.ikyu.com/00000216/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -1561,7 +1573,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1602,7 +1614,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1177684",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "ベストウェスタン沖縄恩納ビーチ",
       "hotel_url": "https://www.ikyu.com/00030136/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -1625,7 +1639,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1692,7 +1706,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1759,7 +1773,7 @@
       "checkout_end": "2027-01-14T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1825,7 +1839,7 @@
       "checkout_end": "2027-12-24T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1891,7 +1905,7 @@
       "checkout_end": "2027-12-24T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -1957,7 +1971,7 @@
       "checkout_end": "2027-12-24T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2023,7 +2037,7 @@
       "checkout_end": "2027-12-24T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2090,7 +2104,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2155,7 +2169,7 @@
       "checkout_end": "2027-01-15T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2220,7 +2234,7 @@
       "checkout_end": "2027-01-15T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2285,7 +2299,7 @@
       "checkout_end": "2027-01-15T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2326,7 +2340,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1164834",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "メルキュール鳥取大山リゾート&スパ",
       "hotel_url": "https://www.ikyu.com/00003168/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -2349,7 +2365,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2391,7 +2407,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1179595",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "キンプトン新宿東京 by IHG",
       "hotel_url": "https://www.ikyu.com/00002760/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -2414,7 +2432,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2456,7 +2474,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1179604",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "キンプトン新宿東京 by IHG",
       "hotel_url": "https://www.ikyu.com/00002760/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -2479,7 +2499,7 @@
       "checkout_end": "2027-03-19T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2544,7 +2564,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2610,7 +2630,7 @@
       "checkout_end": "2027-01-29T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2676,7 +2696,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2743,7 +2763,7 @@
       "checkout_end": "2027-02-03T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2807,7 +2827,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2871,7 +2891,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2937,7 +2957,7 @@
       "checkout_end": "2027-02-24T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -2979,7 +2999,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1155037",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "ホテル阪神大阪",
       "hotel_url": "https://www.ikyu.com/00000486/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -3002,7 +3024,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3043,7 +3065,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1157031",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "唐津シーサイドホテル",
       "hotel_url": "https://www.ikyu.com/00001787/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -3066,7 +3090,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3132,7 +3156,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3199,7 +3223,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3265,7 +3289,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3330,7 +3354,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3396,7 +3420,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3462,7 +3486,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3528,7 +3552,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3594,7 +3618,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3660,7 +3684,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3726,7 +3750,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3792,7 +3816,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3858,7 +3882,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3924,7 +3948,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -3990,7 +4014,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4032,7 +4056,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1172669",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "巛-sen-湯河原",
       "hotel_url": "https://www.ikyu.com/00003027/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4055,7 +4081,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4096,7 +4122,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1177882",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "祝い宿 寿庵",
       "hotel_url": "https://www.ikyu.com/00001926/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4119,7 +4147,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4160,7 +4188,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1177934",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "オーベルジュほまち 三國湊",
       "hotel_url": "https://www.ikyu.com/00003174/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4183,7 +4213,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4224,7 +4254,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1185750",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "万葉の里 白雲荘",
       "hotel_url": "https://www.ikyu.com/00002058/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4247,7 +4279,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4314,7 +4346,7 @@
       "checkout_end": "2027-01-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4355,7 +4387,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1188812",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "ホテルグリーンパーク津",
       "hotel_url": "https://www.ikyu.com/00080221/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4378,7 +4412,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4445,7 +4479,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4486,7 +4520,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1190211",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "ANAクラウンプラザホテルグランコート名古屋 by IHG",
       "hotel_url": "https://www.ikyu.com/00000191/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4509,7 +4545,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4550,7 +4586,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1190214",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "ANAクラウンプラザホテルグランコート名古屋 by IHG",
       "hotel_url": "https://www.ikyu.com/00000191/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4573,7 +4611,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4615,7 +4653,9 @@
       "platform": "ikyu",
       "platform_manage_id": "1192988",
       "origin_provider": "ikkyu",
-      "shared_with": [],
+      "shared_with": [
+        "yahoo_travel"
+      ],
       "hotel_name": "山翠楼 SANSUIROU",
       "hotel_url": "https://www.ikyu.com/00000446/?discsort=1&lc=1&ppc=2&rc=1&st=1",
       "accommodation_ids": [
@@ -4638,7 +4678,7 @@
       "checkout_end": "2027-07-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4705,7 +4745,7 @@
       "checkout_end": "2027-03-02T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4770,7 +4810,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4837,7 +4877,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4901,7 +4941,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -4966,7 +5006,7 @@
       "checkout_end": "2027-11-18T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5032,7 +5072,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5098,7 +5138,7 @@
       "checkout_end": "2027-03-01T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5165,7 +5205,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5231,7 +5271,7 @@
       "checkout_end": "2027-02-28T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5295,7 +5335,7 @@
       "checkout_end": "2027-03-11T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5362,7 +5402,7 @@
       "checkout_end": "2027-03-12T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5427,7 +5467,7 @@
       "checkout_end": "2027-09-30T00:00:00+09:00",
       "day_use_exclude": false,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5494,7 +5534,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5561,7 +5601,7 @@
       "checkout_end": "2027-03-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5628,7 +5668,7 @@
       "checkout_end": "2027-04-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5695,7 +5735,7 @@
       "checkout_end": "2027-05-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5762,7 +5802,7 @@
       "checkout_end": "2027-06-30T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5829,7 +5869,7 @@
       "checkout_end": "2027-07-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5896,7 +5936,7 @@
       "checkout_end": "2027-08-31T00:00:00+09:00",
       "day_use_exclude": true,
       "is_hotel_group_coupon": false,
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5941,7 +5981,7 @@
       "ended_label": false,
       "search_url": "https://www.ikyu.com/tohoku/120240/",
       "raw_discount": "最大40,000円OFFクーポン",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -5986,7 +6026,7 @@
       "ended_label": false,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6031,7 +6071,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/tohoku/120220/",
       "raw_discount": "最大50%OFFクーポン",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6076,7 +6116,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6121,7 +6161,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6166,7 +6206,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6211,7 +6251,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6256,7 +6296,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6301,7 +6341,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6346,7 +6386,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6391,7 +6431,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6436,7 +6476,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/kyushu/350904/",
       "raw_discount": "最大60%OFFクーポン",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6481,7 +6521,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6526,7 +6566,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6571,7 +6611,7 @@
       "ended_label": true,
       "search_url": "",
       "raw_discount": "",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   },
   {
@@ -6616,7 +6656,7 @@
       "ended_label": true,
       "search_url": "https://www.ikyu.com/kyushu/350905/",
       "raw_discount": "最大60%OFFクーポン",
-      "sibling_checked_file": "coupons_2027-01-01.json"
+      "sibling_checked_file": "coupons_2027-01-02.json"
     }
   }
 ]
