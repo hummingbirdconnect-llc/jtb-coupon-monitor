@@ -1,28 +1,28 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "note": "本人が開いた代表ページから読んだ行。rep_to_rows.py が作る",
   "items": [
     {
       "kind": "セール",
       "title": "超PayPay祭 旅館・リゾートスペシャル",
       "discount": "",
-      "period": "2026年12月19日（土） 12:00〜2027年1月1日（金）12:00",
+      "period": "2026年12月19日（土）12:00〜2027年1月1日（金）12:00",
       "url": "https://travel.yahoo.co.jp/feature/timesale_chotoku_rr/search",
       "evidence": "本人が開いたページから読んだ開催期間"
     },
     {
       "kind": "セール",
       "title": "超得セール！ホテル・リゾートスペシャル",
-      "discount": "",
-      "period": "2027年1月9日（土）12:00〜2027年1月19日（火）12:00",
+      "discount": "期間は読めていません（画像の中にあることが多い）",
+      "period": "",
       "url": "https://travel.yahoo.co.jp/feature/timesale_chotoku_hr/search",
-      "evidence": "本人が開いたページから読んだ開催期間"
+      "evidence": "ページの文字に期間が無い。終わったセールの題が残っていることがある"
     },
     {
       "kind": "セール",
       "title": "超得セール！新春スペシャル",
       "discount": "",
-      "period": "2027年1月1日（金） 12:00〜2027年1月9日（土）12:00",
+      "period": "2027年1月1日（金）12:00〜2027年1月9日（土） 12:00",
       "url": "https://travel.yahoo.co.jp/feature/timesale_chotoku/search",
       "evidence": "本人が開いたページから読んだ開催期間"
     },
@@ -30,7 +30,7 @@
       "kind": "セール",
       "title": "Yahoo!トラベル - 誰でも10%お得キャンペーン実施中！",
       "discount": "",
-      "period": "2026年12月19日（土）12:00〜2027年1月1日（金）12:00",
+      "period": "2027年1月1日（金）12:00〜2027年1月9日（土）12:00",
       "url": "https://travel.yahoo.co.jp/campaign",
       "evidence": "本人が開いたページから読んだ開催期間"
     },
