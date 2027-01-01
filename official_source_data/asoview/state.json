@@ -1,7 +1,7 @@
 {
   "provider_id": "asoview",
-  "observed_hash": "6f19d4a9bb3f05eef245f449f1b665faa116211f4b02892ffeee630dbd2ebf06",
-  "last_checked_at": "2027-01-01T07:42:47.307003+09:00",
+  "observed_hash": "4ec570d6793912a47b481e79a1cc1c95d562aa256e4f77238287a01bd0a0d840",
+  "last_checked_at": "2027-01-01T16:04:15.715144+09:00",
   "sources": [
     {
       "url": "https://www.asoview.com/coupon/",
@@ -31,7 +31,21 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 3173,
-      "content_hash": "42bf95d2a79d3e72824e06f4e4ba96e95047db96e70b1b47e42b902056676880"
+      "content_hash": "a7dc3400ca1c6c11a9975fae8edf48cdebdbb260ef122f0c9e346a663360ac40"
+    },
+    {
+      "url": "https://www.asoview.com/note/8222/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "候補から追加: 【初めてのペイディで20%還元！】あと払いペイディでお得なキャンペーン実施中",
+      "source_role": "hint_added",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 2727,
+      "content_hash": "3d549ddeb620824a4440e18d1c35ed0c0638515e45dbfb19cb5b193b053a35ce"
     },
     {
       "url": "https://www.asoview.com/coupon/login",
@@ -48,10 +62,10 @@
       "content_hash": "6bb02621d63904ae7c43f6644803c22b1ee728d4280df02637ff8ffaa9d10624"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2027-01-01T07:42:47.308137+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "4ec570d6793912a47b481e79a1cc1c95d562aa256e4f77238287a01bd0a0d840",
+  "queued_candidate_id": "asoview-4ec570d6793912a4",
+  "queued_at": "2027-01-01T16:04:15.716490+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2027-01-01T09:11:19.248079+09:00",
   "last_audit_candidate_id": "asoview-6f19d4a9bb3f05ee",
   "processed_hash": "6f19d4a9bb3f05eef245f449f1b665faa116211f4b02892ffeee630dbd2ebf06",
