@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "b64f0dbfc85ae8c276684780e496fbc6af40fd4d51b4bcea54524daec0b5502f",
-  "last_checked_at": "2027-01-01T16:04:08.247579+09:00",
+  "observed_hash": "be2f869517daa72246919a2d180fc1b58c8d9b0002b4688561db2558a36c55e0",
+  "last_checked_at": "2027-01-02T06:22:24.516765+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -36,20 +36,6 @@
       "discovered_urls": [],
       "text_chars": 8501,
       "content_hash": "31e3f6c4d3ba6f838c2e890f35f5ec3473571dd6d6364190c08e8758f073429d"
-    },
-    {
-      "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
-      "ok": true,
-      "status_code": 200,
-      "fetch_method": "html",
-      "error": "",
-      "purpose": "候補から追加: お得なクーポン祭",
-      "source_role": "hint_added",
-      "include_in_audit": true,
-      "discovered_from": "",
-      "discovered_urls": [],
-      "text_chars": 12709,
-      "content_hash": "d0a58d1099aa3f7222f072e3820b046c0c0c20cdea326754eae62505108524db"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/blackfriday/",
@@ -146,8 +132,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 20820,
-      "content_hash": "fb2430962aace55b881172248c3e0bbfaf93ab22a937f9deef684a33ee462779"
+      "text_chars": 19519,
+      "content_hash": "0a4305b0416d3918285b599d443b4b7f4ff51d656395c9a01cecd00bb5bcd04a"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -160,8 +146,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 21582,
-      "content_hash": "55aac1cc2ea543e74b62d696ca7bab105007b2990e4bc5ccac860ace4dff92e6"
+      "text_chars": 21090,
+      "content_hash": "f67dac8034f8f7751b5d3631cdb7f33c19dadccf2a8913aff0ce0175b4402c29"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -174,8 +160,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 19576,
-      "content_hash": "d7bb83af2833ae9051430bd2847141aaa4ef031dd061aa67fe4d3180f5fc3cb4"
+      "text_chars": 20203,
+      "content_hash": "3113240e7ff0e05586932871a65b45fe5995bf6648c2cd70a336093634dd904f"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
@@ -190,6 +176,20 @@
       "discovered_urls": [],
       "text_chars": 3463,
       "content_hash": "cf6b728e11d15c6f195bf29365c0616f8b6d459268cd93403f661113bca1b5ab"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "RaCoupon公式一覧から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://travel.rakuten.co.jp/coupon/",
+      "discovered_urls": [],
+      "text_chars": 12709,
+      "content_hash": "d0a58d1099aa3f7222f072e3820b046c0c0c20cdea326754eae62505108524db"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
@@ -234,9 +234,9 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "b64f0dbfc85ae8c276684780e496fbc6af40fd4d51b4bcea54524daec0b5502f",
-  "queued_candidate_id": "rakuten_travel-b64f0dbfc85ae8c2",
-  "queued_at": "2027-01-01T16:04:08.256195+09:00",
+  "queued_hash": "be2f869517daa72246919a2d180fc1b58c8d9b0002b4688561db2558a36c55e0",
+  "queued_candidate_id": "rakuten_travel-be2f869517daa722",
+  "queued_at": "2027-01-02T06:22:24.521244+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2027-01-01T09:11:19.286211+09:00",
   "last_audit_candidate_id": "rakuten_travel-d343410588c1f47d",

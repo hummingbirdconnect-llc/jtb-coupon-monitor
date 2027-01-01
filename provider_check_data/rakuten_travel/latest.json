@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2027-01-01T16:03:58.889431+09:00",
-  "completed_at": "2027-01-01T16:04:08.242158+09:00",
-  "official_fetched_at": "2027-01-01T16:04:08.242162+09:00",
+  "started_at": "2027-01-02T06:22:11.570023+09:00",
+  "completed_at": "2027-01-02T06:22:24.513540+09:00",
+  "official_fetched_at": "2027-01-02T06:22:24.513547+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -39,20 +39,6 @@
       "discovered_urls": [],
       "text_chars": 8501,
       "content_hash": "31e3f6c4d3ba6f838c2e890f35f5ec3473571dd6d6364190c08e8758f073429d"
-    },
-    {
-      "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
-      "ok": true,
-      "status_code": 200,
-      "fetch_method": "html",
-      "error": "",
-      "purpose": "候補から追加: お得なクーポン祭",
-      "source_role": "hint_added",
-      "include_in_audit": true,
-      "discovered_from": "",
-      "discovered_urls": [],
-      "text_chars": 12709,
-      "content_hash": "d0a58d1099aa3f7222f072e3820b046c0c0c20cdea326754eae62505108524db"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/blackfriday/",
@@ -149,8 +135,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 20820,
-      "content_hash": "fb2430962aace55b881172248c3e0bbfaf93ab22a937f9deef684a33ee462779"
+      "text_chars": 19519,
+      "content_hash": "0a4305b0416d3918285b599d443b4b7f4ff51d656395c9a01cecd00bb5bcd04a"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -163,8 +149,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 21582,
-      "content_hash": "55aac1cc2ea543e74b62d696ca7bab105007b2990e4bc5ccac860ace4dff92e6"
+      "text_chars": 21090,
+      "content_hash": "f67dac8034f8f7751b5d3631cdb7f33c19dadccf2a8913aff0ce0175b4402c29"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -177,8 +163,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 19576,
-      "content_hash": "d7bb83af2833ae9051430bd2847141aaa4ef031dd061aa67fe4d3180f5fc3cb4"
+      "text_chars": 20203,
+      "content_hash": "3113240e7ff0e05586932871a65b45fe5995bf6648c2cd70a336093634dd904f"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
@@ -193,6 +179,20 @@
       "discovered_urls": [],
       "text_chars": 3463,
       "content_hash": "cf6b728e11d15c6f195bf29365c0616f8b6d459268cd93403f661113bca1b5ab"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "RaCoupon公式一覧から発見",
+      "source_role": "representative_discovered",
+      "include_in_audit": true,
+      "discovered_from": "https://travel.rakuten.co.jp/coupon/",
+      "discovered_urls": [],
+      "text_chars": 12709,
+      "content_hash": "d0a58d1099aa3f7222f072e3820b046c0c0c20cdea326754eae62505108524db"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
@@ -238,9 +238,9 @@
     }
   ],
   "failed_source_count": 0,
-  "configured_source_count": 13,
-  "hint_source_count": 11,
-  "discovered_source_count": 3,
+  "configured_source_count": 12,
+  "hint_source_count": 10,
+  "discovered_source_count": 4,
   "audit_source_count": 15,
   "manual_source_count": 0,
   "coverage_scope": "all_confirmed_deals",
@@ -251,12 +251,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "b64f0dbfc85ae8c276684780e496fbc6af40fd4d51b4bcea54524daec0b5502f",
+  "content_hash": "be2f869517daa72246919a2d180fc1b58c8d9b0002b4688561db2558a36c55e0",
   "data_date": "2027-01-01",
   "latest_file": "coupons_2027-01-01.json",
   "coupon_count": 65,
-  "audit_candidate_id": "rakuten_travel-b64f0dbfc85ae8c2",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-b64f0dbfc85ae8c2.json",
+  "audit_candidate_id": "rakuten_travel-be2f869517daa722",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-be2f869517daa722.json",
   "error": "",
   "freshness_status": "fresh"
 }

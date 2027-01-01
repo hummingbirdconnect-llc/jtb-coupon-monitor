@@ -1,24 +1,31 @@
 {
-  "completed_at": "2027-01-01T16:04:18.897689+09:00",
+  "completed_at": "2027-01-02T06:22:34.923970+09:00",
   "scope": "due",
   "provider_count": 8,
   "error_count": 0,
   "error_provider_ids": [],
   "needs_review_count": 0,
   "needs_review_provider_ids": [],
-  "codex_audit_candidate_count": 2,
+  "codex_audit_candidate_count": 3,
   "codex_audit_candidates": [
     {
-      "candidate_id": "rakuten_travel-b64f0dbfc85ae8c2",
-      "provider_id": "rakuten_travel",
-      "candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-b64f0dbfc85ae8c2.json",
+      "candidate_id": "jalan-fe13aaaa7454f78e",
+      "provider_id": "jalan",
+      "candidate_path": "codex_audit_queue/jalan/jalan-fe13aaaa7454f78e.json",
       "change_kind": "update",
       "status": "audit_pending"
     },
     {
-      "candidate_id": "asoview-4ec570d6793912a4",
+      "candidate_id": "rakuten_travel-be2f869517daa722",
+      "provider_id": "rakuten_travel",
+      "candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-be2f869517daa722.json",
+      "change_kind": "update",
+      "status": "audit_pending"
+    },
+    {
+      "candidate_id": "asoview-739e8693ae8a9ce7",
       "provider_id": "asoview",
-      "candidate_path": "codex_audit_queue/asoview/asoview-4ec570d6793912a4.json",
+      "candidate_path": "codex_audit_queue/asoview/asoview-739e8693ae8a9ce7.json",
       "change_kind": "update",
       "status": "audit_pending"
     }
@@ -30,65 +37,65 @@
       "provider_label": "JTB",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2027-01-01T15:50:54.619793+09:00",
-      "completed_at": "2027-01-01T16:02:20.742506+09:00",
-      "official_fetched_at": "2027-01-01T16:02:20.742506+09:00",
+      "started_at": "2027-01-02T06:08:44.112276+09:00",
+      "completed_at": "2027-01-02T06:20:21.146172+09:00",
+      "official_fetched_at": "2027-01-02T06:20:21.146172+09:00",
       "needs_review": false,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "freshness_status": "fresh",
       "coupon_count": 136,
-      "latest_file": "coupons_2027-01-01.json",
+      "latest_file": "coupons_2027-01-02.json",
       "ai_used": false,
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2027-01-01T16:02:20.742506+09:00"
+      "deep_dive_at": "2027-01-02T06:20:21.146172+09:00"
     },
     {
       "provider_id": "knt",
       "provider_label": "近畿日本ツーリスト",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2027-01-01T16:02:20.750884+09:00",
-      "completed_at": "2027-01-01T16:03:08.790711+09:00",
-      "official_fetched_at": "2027-01-01T16:03:08.790711+09:00",
+      "started_at": "2027-01-02T06:20:21.152232+09:00",
+      "completed_at": "2027-01-02T06:21:11.433517+09:00",
+      "official_fetched_at": "2027-01-02T06:21:11.433517+09:00",
       "needs_review": false,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "freshness_status": "fresh",
       "coupon_count": 18,
-      "latest_file": "coupons_2027-01-01.json",
+      "latest_file": "coupons_2027-01-02.json",
       "ai_used": false,
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2027-01-01T16:03:08.790711+09:00"
+      "deep_dive_at": "2027-01-02T06:21:11.433517+09:00"
     },
     {
       "provider_id": "jalpack",
       "provider_label": "JALパック",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2027-01-01T16:03:08.792140+09:00",
-      "completed_at": "2027-01-01T16:03:50.609668+09:00",
-      "official_fetched_at": "2027-01-01T16:03:50.609668+09:00",
+      "started_at": "2027-01-02T06:21:11.434850+09:00",
+      "completed_at": "2027-01-02T06:22:01.466170+09:00",
+      "official_fetched_at": "2027-01-02T06:22:01.466170+09:00",
       "needs_review": false,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "freshness_status": "fresh",
       "coupon_count": 23,
-      "latest_file": "coupons_2027-01-01.json",
+      "latest_file": "coupons_2027-01-02.json",
       "ai_used": false,
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2027-01-01T16:03:50.609668+09:00"
+      "deep_dive_at": "2027-01-02T06:22:01.466170+09:00"
     },
     {
       "provider_id": "jalan",
       "provider_label": "じゃらん",
       "check_type": "official_page_candidate",
-      "started_at": "2027-01-01T16:03:50.611652+09:00",
-      "completed_at": "2027-01-01T16:03:58.886456+09:00",
-      "official_fetched_at": "2027-01-01T16:03:58.886461+09:00",
+      "started_at": "2027-01-02T06:22:01.467628+09:00",
+      "completed_at": "2027-01-02T06:22:11.566764+09:00",
+      "official_fetched_at": "2027-01-02T06:22:11.566770+09:00",
       "source_results": [
         {
           "url": "https://www.jalan.net/jalancponsum/",
@@ -198,20 +205,6 @@
           "content_hash": "009eb75b3ef711b70accb71eff3a97f2697bd8bd18cc8fc4b2ae752994ce830b"
         },
         {
-          "url": "https://www.jalan.net/theme/PointUpCampaign_202611_02/",
-          "ok": true,
-          "status_code": 200,
-          "fetch_method": "html",
-          "error": "",
-          "purpose": "候補から追加: 早ければ早いほどお得！ポイントアップ特典",
-          "source_role": "hint_added",
-          "include_in_audit": true,
-          "discovered_from": "",
-          "discovered_urls": [],
-          "text_chars": 6868,
-          "content_hash": "1ef81b4e6a9bfec8ac15967ba2c1de3460df9f180afdd3697161a008c055e847"
-        },
-        {
           "url": "https://www.jalan.net/theme/furusato_coupon2016/",
           "ok": true,
           "status_code": 200,
@@ -283,23 +276,25 @@
         }
       ],
       "failed_source_count": 0,
-      "configured_source_count": 8,
-      "hint_source_count": 1,
+      "configured_source_count": 7,
+      "hint_source_count": 0,
       "discovered_source_count": 5,
-      "audit_source_count": 12,
+      "audit_source_count": 11,
       "manual_source_count": 7,
       "coverage_scope": "curated_representative",
       "count_scope_label": "代表クーポン",
       "count_scope_detail": "代表的な公式クーポンページのみ。個別宿クーポン約1,000件は集計対象外。",
       "ai_used": false,
-      "codex_audit_required": false,
+      "codex_audit_required": true,
       "wp_review_eligible": false,
-      "status": "unchanged",
-      "change_kind": "unchanged",
+      "status": "audit_pending",
+      "change_kind": "update",
+      "content_hash": "fe13aaaa7454f78e0a1265dc0a359fce03f792e52532f9dbeb41e263ddc2122c",
       "data_date": "2027-01-01",
       "latest_file": "coupons_2027-01-01.json",
       "coupon_count": 30,
-      "content_hash": "01274a1aa1f6b29791467aa41ac300851ebc4a316f2d444842c1c4ecdbe99d5d",
+      "audit_candidate_id": "jalan-fe13aaaa7454f78e",
+      "audit_candidate_path": "codex_audit_queue/jalan/jalan-fe13aaaa7454f78e.json",
       "error": "",
       "freshness_status": "fresh"
     },
@@ -307,9 +302,9 @@
       "provider_id": "rakuten_travel",
       "provider_label": "楽天トラベル",
       "check_type": "official_page_candidate",
-      "started_at": "2027-01-01T16:03:58.889431+09:00",
-      "completed_at": "2027-01-01T16:04:08.242158+09:00",
-      "official_fetched_at": "2027-01-01T16:04:08.242162+09:00",
+      "started_at": "2027-01-02T06:22:11.570023+09:00",
+      "completed_at": "2027-01-02T06:22:24.513540+09:00",
+      "official_fetched_at": "2027-01-02T06:22:24.513547+09:00",
       "source_results": [
         {
           "url": "https://travel.rakuten.co.jp/coupon/",
@@ -344,20 +339,6 @@
           "discovered_urls": [],
           "text_chars": 8501,
           "content_hash": "31e3f6c4d3ba6f838c2e890f35f5ec3473571dd6d6364190c08e8758f073429d"
-        },
-        {
-          "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
-          "ok": true,
-          "status_code": 200,
-          "fetch_method": "html",
-          "error": "",
-          "purpose": "候補から追加: お得なクーポン祭",
-          "source_role": "hint_added",
-          "include_in_audit": true,
-          "discovered_from": "",
-          "discovered_urls": [],
-          "text_chars": 12709,
-          "content_hash": "d0a58d1099aa3f7222f072e3820b046c0c0c20cdea326754eae62505108524db"
         },
         {
           "url": "https://travel.rakuten.co.jp/special/blackfriday/",
@@ -454,8 +435,8 @@
           "include_in_audit": true,
           "discovered_from": "",
           "discovered_urls": [],
-          "text_chars": 20820,
-          "content_hash": "fb2430962aace55b881172248c3e0bbfaf93ab22a937f9deef684a33ee462779"
+          "text_chars": 19519,
+          "content_hash": "0a4305b0416d3918285b599d443b4b7f4ff51d656395c9a01cecd00bb5bcd04a"
         },
         {
           "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -468,8 +449,8 @@
           "include_in_audit": true,
           "discovered_from": "",
           "discovered_urls": [],
-          "text_chars": 21582,
-          "content_hash": "55aac1cc2ea543e74b62d696ca7bab105007b2990e4bc5ccac860ace4dff92e6"
+          "text_chars": 21090,
+          "content_hash": "f67dac8034f8f7751b5d3631cdb7f33c19dadccf2a8913aff0ce0175b4402c29"
         },
         {
           "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -482,8 +463,8 @@
           "include_in_audit": true,
           "discovered_from": "",
           "discovered_urls": [],
-          "text_chars": 19576,
-          "content_hash": "d7bb83af2833ae9051430bd2847141aaa4ef031dd061aa67fe4d3180f5fc3cb4"
+          "text_chars": 20203,
+          "content_hash": "3113240e7ff0e05586932871a65b45fe5995bf6648c2cd70a336093634dd904f"
         },
         {
           "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
@@ -498,6 +479,20 @@
           "discovered_urls": [],
           "text_chars": 3463,
           "content_hash": "cf6b728e11d15c6f195bf29365c0616f8b6d459268cd93403f661113bca1b5ab"
+        },
+        {
+          "url": "https://travel.rakuten.co.jp/coupon/special/matsuri/",
+          "ok": true,
+          "status_code": 200,
+          "fetch_method": "html",
+          "error": "",
+          "purpose": "RaCoupon公式一覧から発見",
+          "source_role": "representative_discovered",
+          "include_in_audit": true,
+          "discovered_from": "https://travel.rakuten.co.jp/coupon/",
+          "discovered_urls": [],
+          "text_chars": 12709,
+          "content_hash": "d0a58d1099aa3f7222f072e3820b046c0c0c20cdea326754eae62505108524db"
         },
         {
           "url": "https://travel.rakuten.co.jp/special/membership/diamond-platinum/",
@@ -543,9 +538,9 @@
         }
       ],
       "failed_source_count": 0,
-      "configured_source_count": 13,
-      "hint_source_count": 11,
-      "discovered_source_count": 3,
+      "configured_source_count": 12,
+      "hint_source_count": 10,
+      "discovered_source_count": 4,
       "audit_source_count": 15,
       "manual_source_count": 0,
       "coverage_scope": "all_confirmed_deals",
@@ -556,12 +551,12 @@
       "wp_review_eligible": false,
       "status": "audit_pending",
       "change_kind": "update",
-      "content_hash": "b64f0dbfc85ae8c276684780e496fbc6af40fd4d51b4bcea54524daec0b5502f",
+      "content_hash": "be2f869517daa72246919a2d180fc1b58c8d9b0002b4688561db2558a36c55e0",
       "data_date": "2027-01-01",
       "latest_file": "coupons_2027-01-01.json",
       "coupon_count": 65,
-      "audit_candidate_id": "rakuten_travel-b64f0dbfc85ae8c2",
-      "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-b64f0dbfc85ae8c2.json",
+      "audit_candidate_id": "rakuten_travel-be2f869517daa722",
+      "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-be2f869517daa722.json",
       "error": "",
       "freshness_status": "fresh"
     },
@@ -569,9 +564,9 @@
       "provider_id": "asoview",
       "provider_label": "アソビュー",
       "check_type": "official_page_candidate",
-      "started_at": "2027-01-01T16:04:08.257584+09:00",
-      "completed_at": "2027-01-01T16:04:15.714314+09:00",
-      "official_fetched_at": "2027-01-01T16:04:15.714320+09:00",
+      "started_at": "2027-01-02T06:22:24.522255+09:00",
+      "completed_at": "2027-01-02T06:22:31.966919+09:00",
+      "official_fetched_at": "2027-01-02T06:22:31.966925+09:00",
       "source_results": [
         {
           "url": "https://www.asoview.com/coupon/",
@@ -601,7 +596,7 @@
           "discovered_from": "",
           "discovered_urls": [],
           "text_chars": 3173,
-          "content_hash": "a7dc3400ca1c6c11a9975fae8edf48cdebdbb260ef122f0c9e346a663360ac40"
+          "content_hash": "d8ec77da65b9f9be7e6136455f414ffef4829d74d5da8841779dda419291b85b"
         },
         {
           "url": "https://www.asoview.com/note/8222/",
@@ -646,12 +641,12 @@
       "wp_review_eligible": false,
       "status": "audit_pending",
       "change_kind": "update",
-      "content_hash": "4ec570d6793912a47b481e79a1cc1c95d562aa256e4f77238287a01bd0a0d840",
+      "content_hash": "739e8693ae8a9ce7b3a011fe8f86b6ff8711b2d525a3deff522a466f3e062d2d",
       "data_date": "2027-01-01",
       "latest_file": "coupons_2027-01-01.json",
       "coupon_count": 28,
-      "audit_candidate_id": "asoview-4ec570d6793912a4",
-      "audit_candidate_path": "codex_audit_queue/asoview/asoview-4ec570d6793912a4.json",
+      "audit_candidate_id": "asoview-739e8693ae8a9ce7",
+      "audit_candidate_path": "codex_audit_queue/asoview/asoview-739e8693ae8a9ce7.json",
       "error": "",
       "freshness_status": "fresh"
     },
@@ -659,9 +654,9 @@
       "provider_id": "tobu_top_tours",
       "provider_label": "東武トップツアーズ",
       "check_type": "official_page_candidate",
-      "started_at": "2027-01-01T16:04:15.717399+09:00",
-      "completed_at": "2027-01-01T16:04:17.578039+09:00",
-      "official_fetched_at": "2027-01-01T16:04:17.578043+09:00",
+      "started_at": "2027-01-02T06:22:31.968986+09:00",
+      "completed_at": "2027-01-02T06:22:33.847562+09:00",
+      "official_fetched_at": "2027-01-02T06:22:33.847568+09:00",
       "source_results": [
         {
           "url": "https://tobutoptours.jp/members_new/coupon/",
@@ -718,19 +713,19 @@
       "provider_label": "るるぶトラベル",
       "check_type": "official_monitor",
       "status": "success",
-      "started_at": "2027-01-01T16:04:17.579515+09:00",
-      "completed_at": "2027-01-01T16:04:18.893376+09:00",
-      "official_fetched_at": "2027-01-01T16:04:18.893376+09:00",
+      "started_at": "2027-01-02T06:22:33.848774+09:00",
+      "completed_at": "2027-01-02T06:22:34.920517+09:00",
+      "official_fetched_at": "2027-01-02T06:22:34.920517+09:00",
       "needs_review": false,
-      "data_date": "2027-01-01",
+      "data_date": "2027-01-02",
       "freshness_status": "fresh",
       "coupon_count": 107,
-      "latest_file": "coupons_2027-01-01.json",
+      "latest_file": "coupons_2027-01-02.json",
       "ai_used": false,
       "wp_review_eligible": false,
       "error": "",
       "deep_dive": true,
-      "deep_dive_at": "2027-01-01T16:04:18.893376+09:00"
+      "deep_dive_at": "2027-01-02T06:22:34.920517+09:00"
     }
   ]
 }

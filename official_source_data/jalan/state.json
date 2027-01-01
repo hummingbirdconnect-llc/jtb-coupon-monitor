@@ -1,7 +1,7 @@
 {
   "provider_id": "jalan",
-  "observed_hash": "01274a1aa1f6b29791467aa41ac300851ebc4a316f2d444842c1c4ecdbe99d5d",
-  "last_checked_at": "2027-01-01T16:03:58.888225+09:00",
+  "observed_hash": "fe13aaaa7454f78e0a1265dc0a359fce03f792e52532f9dbeb41e263ddc2122c",
+  "last_checked_at": "2027-01-02T06:22:11.567673+09:00",
   "sources": [
     {
       "url": "https://www.jalan.net/jalancponsum/",
@@ -111,20 +111,6 @@
       "content_hash": "009eb75b3ef711b70accb71eff3a97f2697bd8bd18cc8fc4b2ae752994ce830b"
     },
     {
-      "url": "https://www.jalan.net/theme/PointUpCampaign_202611_02/",
-      "ok": true,
-      "status_code": 200,
-      "fetch_method": "html",
-      "error": "",
-      "purpose": "候補から追加: 早ければ早いほどお得！ポイントアップ特典",
-      "source_role": "hint_added",
-      "include_in_audit": true,
-      "discovered_from": "",
-      "discovered_urls": [],
-      "text_chars": 6868,
-      "content_hash": "1ef81b4e6a9bfec8ac15967ba2c1de3460df9f180afdd3697161a008c055e847"
-    },
-    {
       "url": "https://www.jalan.net/theme/furusato_coupon2016/",
       "ok": true,
       "status_code": 200,
@@ -195,10 +181,10 @@
       "content_hash": "763c52695dcbff9075a1fe60f40e15cb1fe0cd38843a9e79d882200ba238f933"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2027-01-01T06:23:25.943482+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "fe13aaaa7454f78e0a1265dc0a359fce03f792e52532f9dbeb41e263ddc2122c",
+  "queued_candidate_id": "jalan-fe13aaaa7454f78e",
+  "queued_at": "2027-01-02T06:22:11.569047+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2027-01-01T09:11:19.257864+09:00",
   "last_audit_candidate_id": "jalan-01274a1aa1f6b297",
   "processed_hash": "01274a1aa1f6b29791467aa41ac300851ebc4a316f2d444842c1c4ecdbe99d5d",
