@@ -2,9 +2,9 @@
   "provider_id": "rakuten_travel",
   "provider_label": "楽天トラベル",
   "check_type": "official_page_candidate",
-  "started_at": "2027-01-02T12:37:04.893919+09:00",
-  "completed_at": "2027-01-02T12:37:18.934267+09:00",
-  "official_fetched_at": "2027-01-02T12:37:18.934273+09:00",
+  "started_at": "2027-01-02T16:08:50.506995+09:00",
+  "completed_at": "2027-01-02T16:09:08.479167+09:00",
+  "official_fetched_at": "2027-01-02T16:09:08.479173+09:00",
   "source_results": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -39,6 +39,48 @@
       "discovered_urls": [],
       "text_chars": 8501,
       "content_hash": "31e3f6c4d3ba6f838c2e890f35f5ec3473571dd6d6364190c08e8758f073429d"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/special/sales/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "大型季節セール本体LP（新春SALE・最大30%OFFクーポン等）",
+      "source_role": "official_source",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 41326,
+      "content_hash": "5935114e699601d14fa9362f83e66e39f1d18181ca8a6c63c18bb4f9ee4a59e1"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/special/prj/202003/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "全国ご当地クーポン・大型自治体割特集ハブ",
+      "source_role": "official_source",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 1916,
+      "content_hash": "7760aca744aabfa3d9037e4033243742589603ee15ed3f40391753095e53ec28"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/special/special-offers/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "最高級宿スペシャルオファー（最大30%OFF）",
+      "source_role": "official_source",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 9754,
+      "content_hash": "c3a29b0543cc7a0a6e69e89fdfda8066f9279ae7ae6404f3377a6c019454682d"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/blackfriday/",
@@ -135,8 +177,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 19477,
-      "content_hash": "453bf8aa3e4ac5016d8c3d76479feb9fdee282b034acf88296c04575c1b35c58"
+      "text_chars": 18218,
+      "content_hash": "ced6e992789b2ba3a7d5da45d0253d4807f6864bea2677564a94f00c0e539a4f"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -149,8 +191,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 20700,
-      "content_hash": "bddb131e27cab2d64864474ff47d34f5413d5d8fae00921d8a890c0aba557ff8"
+      "text_chars": 21852,
+      "content_hash": "f3d8a277c5ecd155c4575d136e97eaa801ee5579af1cbca4cd9fc8b8e2110024"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -163,8 +205,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 19147,
-      "content_hash": "cf3b4aa72cf0e39b5b973484551c0db12de690e7ed35682a9ef3d09c634b0d1e"
+      "text_chars": 20127,
+      "content_hash": "107e16df2e76cf6243abb715c0a3e0c5fb4c63471b5fd2144606f9bdf1525fa3"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
@@ -252,10 +294,10 @@
     }
   ],
   "failed_source_count": 0,
-  "configured_source_count": 13,
+  "configured_source_count": 16,
   "hint_source_count": 11,
   "discovered_source_count": 4,
-  "audit_source_count": 16,
+  "audit_source_count": 19,
   "manual_source_count": 0,
   "coverage_scope": "all_confirmed_deals",
   "count_scope_label": "クーポン",
@@ -265,12 +307,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "86c84c33dd2cbdd2d84c780365578166c515fc3b9ff415b177c58c918a3dc726",
+  "content_hash": "6fff166312c6bab3c54b7ab7ed04c2b6fc21483661d5954a827b581034f7f084",
   "data_date": "2027-01-02",
   "latest_file": "coupons_2027-01-02.json",
   "coupon_count": 66,
-  "audit_candidate_id": "rakuten_travel-86c84c33dd2cbdd2",
-  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-86c84c33dd2cbdd2.json",
+  "audit_candidate_id": "rakuten_travel-6fff166312c6bab3",
+  "audit_candidate_path": "codex_audit_queue/rakuten_travel/rakuten_travel-6fff166312c6bab3.json",
   "error": "",
   "freshness_status": "fresh"
 }

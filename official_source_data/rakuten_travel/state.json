@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "86c84c33dd2cbdd2d84c780365578166c515fc3b9ff415b177c58c918a3dc726",
-  "last_checked_at": "2027-01-02T12:37:18.940121+09:00",
+  "observed_hash": "6fff166312c6bab3c54b7ab7ed04c2b6fc21483661d5954a827b581034f7f084",
+  "last_checked_at": "2027-01-02T16:09:08.486727+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -36,6 +36,48 @@
       "discovered_urls": [],
       "text_chars": 8501,
       "content_hash": "31e3f6c4d3ba6f838c2e890f35f5ec3473571dd6d6364190c08e8758f073429d"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/special/sales/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "大型季節セール本体LP（新春SALE・最大30%OFFクーポン等）",
+      "source_role": "official_source",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 41326,
+      "content_hash": "5935114e699601d14fa9362f83e66e39f1d18181ca8a6c63c18bb4f9ee4a59e1"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/special/prj/202003/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "全国ご当地クーポン・大型自治体割特集ハブ",
+      "source_role": "official_source",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 1916,
+      "content_hash": "7760aca744aabfa3d9037e4033243742589603ee15ed3f40391753095e53ec28"
+    },
+    {
+      "url": "https://travel.rakuten.co.jp/special/special-offers/",
+      "ok": true,
+      "status_code": 200,
+      "fetch_method": "html",
+      "error": "",
+      "purpose": "最高級宿スペシャルオファー（最大30%OFF）",
+      "source_role": "official_source",
+      "include_in_audit": true,
+      "discovered_from": "",
+      "discovered_urls": [],
+      "text_chars": 9754,
+      "content_hash": "c3a29b0543cc7a0a6e69e89fdfda8066f9279ae7ae6404f3377a6c019454682d"
     },
     {
       "url": "https://travel.rakuten.co.jp/special/blackfriday/",
@@ -132,8 +174,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 19477,
-      "content_hash": "453bf8aa3e4ac5016d8c3d76479feb9fdee282b034acf88296c04575c1b35c58"
+      "text_chars": 18218,
+      "content_hash": "ced6e992789b2ba3a7d5da45d0253d4807f6864bea2677564a94f00c0e539a4f"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -146,8 +188,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 20700,
-      "content_hash": "bddb131e27cab2d64864474ff47d34f5413d5d8fae00921d8a890c0aba557ff8"
+      "text_chars": 21852,
+      "content_hash": "f3d8a277c5ecd155c4575d136e97eaa801ee5579af1cbca4cd9fc8b8e2110024"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -160,8 +202,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 19147,
-      "content_hash": "cf3b4aa72cf0e39b5b973484551c0db12de690e7ed35682a9ef3d09c634b0d1e"
+      "text_chars": 20127,
+      "content_hash": "107e16df2e76cf6243abb715c0a3e0c5fb4c63471b5fd2144606f9bdf1525fa3"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
@@ -248,9 +290,9 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "86c84c33dd2cbdd2d84c780365578166c515fc3b9ff415b177c58c918a3dc726",
-  "queued_candidate_id": "rakuten_travel-86c84c33dd2cbdd2",
-  "queued_at": "2027-01-02T12:37:18.948885+09:00",
+  "queued_hash": "6fff166312c6bab3c54b7ab7ed04c2b6fc21483661d5954a827b581034f7f084",
+  "queued_candidate_id": "rakuten_travel-6fff166312c6bab3",
+  "queued_at": "2027-01-02T16:09:08.497569+09:00",
   "last_audit_status": "pending",
   "last_audited_at": "2027-01-02T09:15:56.474417+09:00",
   "last_audit_candidate_id": "rakuten_travel-f67e1a335436ae32",
