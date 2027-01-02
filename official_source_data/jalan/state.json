@@ -181,14 +181,14 @@
       "content_hash": "763c52695dcbff9075a1fe60f40e15cb1fe0cd38843a9e79d882200ba238f933"
     }
   ],
-  "queued_hash": "fe13aaaa7454f78e0a1265dc0a359fce03f792e52532f9dbeb41e263ddc2122c",
-  "queued_candidate_id": "jalan-fe13aaaa7454f78e",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2027-01-02T06:22:11.569047+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2027-01-01T09:11:19.257864+09:00",
-  "last_audit_candidate_id": "jalan-01274a1aa1f6b297",
-  "processed_hash": "01274a1aa1f6b29791467aa41ac300851ebc4a316f2d444842c1c4ecdbe99d5d",
-  "last_processed_at": "2027-01-01T09:11:19.257864+09:00",
+  "last_audit_status": "processed",
+  "last_audited_at": "2027-01-02T09:15:56.400765+09:00",
+  "last_audit_candidate_id": "jalan-fe13aaaa7454f78e",
+  "processed_hash": "fe13aaaa7454f78e0a1265dc0a359fce03f792e52532f9dbeb41e263ddc2122c",
+  "last_processed_at": "2027-01-02T09:15:56.400765+09:00",
   "last_changed_at": "2027-01-01T09:11:19.257864+09:00",
   "latest_file": "coupons_2027-01-01.json",
   "semantic_hash": "9a5b4868a751cacfaf61eff82b395ae61abe5c6f4ebfd2f36c750032db9fb209"

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "candidate_id": "jalan-fe13aaaa7454f78e",
+  "provider_id": "jalan",
+  "page_summary": "じゃらんの代表公開ページ11件（クーポンフェス、ふるさとキャンペーン、大江戸温泉物語、じゃらんパック選べるクーポン、スペシャルウィーク、お得な10日間）の本文を確認。",
+  "change_summary": "前回終了済みだったポイントアップ特典（PointUpCampaign_202611_02）のURLが取得対象から外れたのみで、残る11ページのクーポン・セール情報に変化なし。",
+  "recommendation": "ignore",
+  "priority": 0,
+  "uncertainty_reasons": [],
+  "audit_notes": "coverage_scope=curated_representative。残る11URLの本文は前回（jalan-01274a1aa1f6b297）と完全一致しており、すでに配布終了済みの PointUpCampaign_202611_02 のみが取得リストから外れたため、既存掲載データを維持する ignore とした。",
+  "deals": []
+}

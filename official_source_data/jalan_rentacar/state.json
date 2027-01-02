@@ -94,15 +94,15 @@
       "content_hash": "36cb08eaca727cd1afcdb32012ab8f4016b2034bbd0eea3e1697016aae41a58d"
     }
   ],
-  "queued_hash": "b17ef008f315d977dd690800284013a1ed0cc260c53ebcd6ff2eeb99e1309908",
-  "queued_candidate_id": "jalan_rentacar-b17ef008f315d977",
+  "queued_hash": "",
+  "queued_candidate_id": "",
   "queued_at": "2027-01-02T05:45:13.546067+09:00",
-  "last_audit_status": "pending",
-  "last_audited_at": "2026-12-02T18:05:26.295642+09:00",
-  "last_audit_candidate_id": "jalan_rentacar-6df0d5937966926d",
-  "processed_hash": "6df0d5937966926db60c308e7ca83fc589d36ff8493fc12f18eb0867f6eb3ea4",
-  "last_processed_at": "2026-12-02T18:05:26.295642+09:00",
-  "last_changed_at": "2026-12-02T18:05:26.295642+09:00",
-  "latest_file": "coupons_2026-12-02.json",
-  "semantic_hash": "ed65e846bce932c92e5395ebc6eda807a18fe85a43ecbec885a97e87ae9a6861"
+  "last_audit_status": "processed",
+  "last_audited_at": "2027-01-02T09:15:56.434380+09:00",
+  "last_audit_candidate_id": "jalan_rentacar-b17ef008f315d977",
+  "processed_hash": "b17ef008f315d977dd690800284013a1ed0cc260c53ebcd6ff2eeb99e1309908",
+  "last_processed_at": "2027-01-02T09:15:56.434380+09:00",
+  "last_changed_at": "2027-01-02T09:15:56.434380+09:00",
+  "latest_file": "coupons_2027-01-02.json",
+  "semantic_hash": "42efb825d9b38901019e0ad7db1d24f45baef080ae3cf28b0f13adf05f0116f3"
 }

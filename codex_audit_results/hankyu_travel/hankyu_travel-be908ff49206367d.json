@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "candidate_id": "hankyu_travel-be908ff49206367d",
+  "provider_id": "hankyu_travel",
+  "page_summary": "阪急交通社の公式4URLすべてでシステムメンテナンス案内（終了予定：2027年1月3日）および福たびフェア2027の開始延期告知を確認。",
+  "change_summary": "全4ページがシステムメンテナンス画面（htw005）に切り替わっており、お誕生日クーポン等の掲載内容や夏たび2026・89まつりの表示を確認できない。また12月22日から予定されていた福たびフェア2027はウェブサイトメンテナンス終了次第開始へ延期。",
+  "recommendation": "hold",
+  "priority": 80,
+  "uncertainty_reasons": [
+    "公式4ページすべてがシステムメンテナンス中（メンテナンス終了日：2027年1月3日予定）のため、クーポン一覧や各キャンペーンの最新内容・実施状況を確認できない",
+    "福たびフェア2027はウェブサイトメンテナンスが終了次第開始へ延期されており、新たな開催期間が未確定"
+  ],
+  "audit_notes": "coupon/・fukutabi/・natsutabi/・hankyu_matsuri/ はいずれも同一のメンテナンス画面を返している。福たびフェア2027の延期告知は特典額・年つき期間が無いため unpublishable として記録し、候補全体は hold にする。",
+  "deals": [
+    {
+      "title": "福たびフェア2027",
+      "campaign_type": "coupon",
+      "status": "upcoming",
+      "classification": "unpublishable",
+      "discount": null,
+      "coupon_code": null,
+      "booking_start": null,
+      "booking_end": null,
+      "travel_start": null,
+      "travel_end": null,
+      "eligibility": "12月22日（火）から予定していた福たびフェア2027は、ウェブ予約が対象のため、ウェブサイトメンテナンスが終了次第開始予定（特典額・年つき開催期間の記載なし）",
+      "official_url": "https://www.hankyu-travel.com/fukutabi/",
+      "evidence_quote": "＜福たびフェア2027のお知らせ＞ 12月22日（火）から予定していた福たびフェア2027は、ウェブ予約が対象のため、ウェブサイトメンテナンスが終了次第、開始とさせていただきます。",
+      "confidence": "low"
+    }
+  ]
+}
