@@ -375,7 +375,7 @@
           "discovery_path_patterns": [
             "^/camp/[A-Za-z0-9_-]+/?$",
             "^/coupon/special/[A-Za-z0-9_-]+/?$",
-            "^/special/(supersale|blackfriday|sale|campaign|membership/[A-Za-z0-9_-]+)/?$"
+            "^/special/(supersale|blackfriday|sales?|campaign|membership/[A-Za-z0-9_-]+)/?$"
           ],
           "max_discovered_links": 6
         },
@@ -391,11 +391,26 @@
             "event.travel.rakuten.co.jp"
           ],
           "discovery_path_patterns": [
-            "^/special/(supersale|blackfriday|sale|campaign|seasonal|gw|summer|autumn|winter|newyear|spring)[A-Za-z0-9_-]*/?$",
+            "^/special/(supersale|blackfriday|sales?|campaign|seasonal|gw|summer|autumn|winter|newyear|spring)[A-Za-z0-9_-]*/?$",
             "^/camp/[A-Za-z0-9_-]+/?$",
             "^/coupon/special/[A-Za-z0-9_-]+/?$"
           ],
           "max_discovered_links": 6
+        },
+        {
+          "url": "https://travel.rakuten.co.jp/special/sales/",
+          "fetch_method": "auto",
+          "purpose": "大型季節セール本体LP（新春SALE・最大30%OFFクーポン等）"
+        },
+        {
+          "url": "https://travel.rakuten.co.jp/special/prj/202003/",
+          "fetch_method": "auto",
+          "purpose": "全国ご当地クーポン・大型自治体割特集ハブ"
+        },
+        {
+          "url": "https://travel.rakuten.co.jp/special/special-offers/",
+          "fetch_method": "auto",
+          "purpose": "最高級宿スペシャルオファー（最大30%OFF）"
         }
       ],
       "article_paths": ["../vault_blog/ウェルトリップ/会社別/楽天トラベル/note/楽天トラベル_P_クーポン完全ガイド_SWELL_HTML.html"],
