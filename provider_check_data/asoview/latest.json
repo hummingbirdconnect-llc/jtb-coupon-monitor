@@ -2,9 +2,9 @@
   "provider_id": "asoview",
   "provider_label": "アソビュー",
   "check_type": "official_page_candidate",
-  "started_at": "2027-01-02T07:42:26.351547+09:00",
-  "completed_at": "2027-01-02T07:42:33.780954+09:00",
-  "official_fetched_at": "2027-01-02T07:42:33.780960+09:00",
+  "started_at": "2027-01-02T12:37:18.950279+09:00",
+  "completed_at": "2027-01-02T12:37:26.760564+09:00",
+  "official_fetched_at": "2027-01-02T12:37:26.760570+09:00",
   "source_results": [
     {
       "url": "https://www.asoview.com/coupon/",
@@ -34,7 +34,7 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 3173,
-      "content_hash": "9e892bc8f9e18d8eed91b0249945c3fcff47bd0c4c41bc05cd400cff06591de0"
+      "content_hash": "3730478da9b6d76e45d21512fc13f14de7dfd3ee8236805edef7ffd870ec6e53"
     },
     {
       "url": "https://www.asoview.com/note/8222/",
@@ -48,7 +48,7 @@
       "discovered_from": "",
       "discovered_urls": [],
       "text_chars": 2727,
-      "content_hash": "3d549ddeb620824a4440e18d1c35ed0c0638515e45dbfb19cb5b193b053a35ce"
+      "content_hash": "86d15c1b526717a343f4bcff6bf3bf74048ac1382fcd37b60b9d3fa48d2a9d4d"
     },
     {
       "url": "https://www.asoview.com/coupon/login",
@@ -79,12 +79,12 @@
   "wp_review_eligible": false,
   "status": "audit_pending",
   "change_kind": "update",
-  "content_hash": "419f0e37bfbbc877db1d2c1a06d0d04789f2b7a37ea7c533511f85db29cad910",
-  "data_date": "2027-01-01",
-  "latest_file": "coupons_2027-01-01.json",
-  "coupon_count": 28,
-  "audit_candidate_id": "asoview-419f0e37bfbbc877",
-  "audit_candidate_path": "codex_audit_queue/asoview/asoview-419f0e37bfbbc877.json",
+  "content_hash": "77ac73a05ae52f86bf2b6750c5c3f4c45aff61c4020ae896fd29c4231093899c",
+  "data_date": "2027-01-02",
+  "latest_file": "coupons_2027-01-02.json",
+  "coupon_count": 29,
+  "audit_candidate_id": "asoview-77ac73a05ae52f86",
+  "audit_candidate_path": "codex_audit_queue/asoview/asoview-77ac73a05ae52f86.json",
   "error": "",
   "freshness_status": "fresh"
 }

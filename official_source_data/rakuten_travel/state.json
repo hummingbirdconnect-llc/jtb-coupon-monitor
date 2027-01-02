@@ -1,7 +1,7 @@
 {
   "provider_id": "rakuten_travel",
-  "observed_hash": "f67e1a335436ae32a8e5792f169e89cfc9db9e27d1aa9e9139736557818824b6",
-  "last_checked_at": "2027-01-02T07:43:37.456899+09:00",
+  "observed_hash": "86c84c33dd2cbdd2d84c780365578166c515fc3b9ff415b177c58c918a3dc726",
+  "last_checked_at": "2027-01-02T12:37:18.940121+09:00",
   "sources": [
     {
       "url": "https://travel.rakuten.co.jp/coupon/",
@@ -132,8 +132,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 19519,
-      "content_hash": "0a4305b0416d3918285b599d443b4b7f4ff51d656395c9a01cecd00bb5bcd04a"
+      "text_chars": 19477,
+      "content_hash": "453bf8aa3e4ac5016d8c3d76479feb9fdee282b034acf88296c04575c1b35c58"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-_____1-0-2-6",
@@ -146,8 +146,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 21090,
-      "content_hash": "f67dac8034f8f7751b5d3631cdb7f33c19dadccf2a8913aff0ce0175b4402c29"
+      "text_chars": 20700,
+      "content_hash": "bddb131e27cab2d64864474ff47d34f5413d5d8fae00921d8a890c0aba557ff8"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/search/japan_0-0-____12_25-0-2-5",
@@ -160,8 +160,8 @@
       "include_in_audit": true,
       "discovered_from": "",
       "discovered_urls": [],
-      "text_chars": 20203,
-      "content_hash": "3113240e7ff0e05586932871a65b45fe5995bf6648c2cd70a336093634dd904f"
+      "text_chars": 19147,
+      "content_hash": "cf3b4aa72cf0e39b5b973484551c0db12de690e7ed35682a9ef3d09c634b0d1e"
     },
     {
       "url": "https://coupon.travel.rakuten.co.jp/coupon/hotel/29677/",
@@ -248,10 +248,10 @@
       "content_hash": "e9e98bec288a63702af140bd0dd6388d315bf96531f49ad7df58f0000f3dd5ec"
     }
   ],
-  "queued_hash": "",
-  "queued_candidate_id": "",
-  "queued_at": "2027-01-02T07:43:37.461989+09:00",
-  "last_audit_status": "processed",
+  "queued_hash": "86c84c33dd2cbdd2d84c780365578166c515fc3b9ff415b177c58c918a3dc726",
+  "queued_candidate_id": "rakuten_travel-86c84c33dd2cbdd2",
+  "queued_at": "2027-01-02T12:37:18.948885+09:00",
+  "last_audit_status": "pending",
   "last_audited_at": "2027-01-02T09:15:56.474417+09:00",
   "last_audit_candidate_id": "rakuten_travel-f67e1a335436ae32",
   "processed_hash": "f67e1a335436ae32a8e5792f169e89cfc9db9e27d1aa9e9139736557818824b6",
